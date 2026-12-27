@@ -1,0 +1,11 @@
+partdown 2
+part "プラス側の接点" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp
+  sketch plate_plan on xy(-26) { p = rect(8, 8.6, corner: 0.8) }
+  plate = extrude(plate_plan, 0.3)
+  sketch bump_plan on xy(-25.8) { b = circle(d: 3) }
+  bump = extrude(bump_plan, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

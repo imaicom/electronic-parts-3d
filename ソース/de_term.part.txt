@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by turn
+  // 間隔 23、中心から上へ 7、胴の後ろへ 4.5 (図面)。径 4.8 とねじ穴は採寸
+  sketch plan on xy(-23) { t = repeat(circle(d: 4.8), at: [[-11.5, 7], [11.5, 7]]) }
+  terminals = extrude(plan, 4.5, down: true)
+  sketch bore_plan on xy(-24) { b = repeat(circle(d: 2.6), at: [[-11.5, 7], [11.5, 7]]) }
+  bores = cut(bore_plan, depth: 3.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "ガラス (後ろ)" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#2b3138"
+  made by "glass cutting"
+  // 30 x 19.5 x 0.55 (図面)
+  sketch plan on xy(4.05) { p = rect(30, 19.5) }
+  glass = extrude(plan, 0.55)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

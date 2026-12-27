@@ -1,0 +1,15 @@
+partdown 2
+assembly "3.5mm ステレオミニジャック MJ-073H (パネル取付)" {
+  param panel: length = 2 in 0.5..2 "取り付ける板の厚さ (図面 最大2.0)"
+  use body = part("mj073_body.part")
+  use sleeve = part("mj073_sleeve.part")
+  use lug_a = part("mj073_lug.part", side: 1)
+  use lug_b = part("mj073_lug.part", side: -1)
+  use lug_s = part("mj073_lug_s.part")
+  use nut = part("mj073_nut.part", panel: panel)
+  joint j1 = fixed(body.o, sleeve.o, same_way: true)
+  joint j2 = fixed(body.o, lug_a.o, same_way: true)
+  joint j3 = fixed(body.o, lug_b.o, same_way: true)
+  joint j4 = fixed(body.o, lug_s.o, same_way: true)
+  joint j5 = fixed(body.o, nut.o, same_way: true)
+}

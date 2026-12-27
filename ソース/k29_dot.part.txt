@@ -1,0 +1,9 @@
+partdown 2
+part "黒い点" {
+  material "Paint" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by paint
+  sketch plan on xy(13.2) { d = circle(d: 0.9, center: [5, 0]) }
+  dot = extrude(plan, 0.29)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

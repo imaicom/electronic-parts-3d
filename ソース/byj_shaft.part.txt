@@ -1,0 +1,13 @@
+partdown 2
+part "出力軸" {
+  material "360 brass"
+  color "#cfae62"
+  made by turn then machine
+  // φ5、突出10、二面幅3 が先から6 (図面)
+  sketch round_plan on xy { r = circle(d: 5) }
+  shaft = extrude(round_plan, 10)
+  sketch flat_plan on xy(10) { flats = rect(6, 3) }
+  flats = cut(flat_plan, depth: 6, outside: true)
+  tip = chamfer(edges(shaft.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "樹脂 (青)" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#4a93cf"
+  made by mold
+  // 原点はリード2本の中央、つばの下面。φ5.0、つば φ5.9、高さ 8.7、つばの厚さ 1.0 (図面)
+  sketch half on xz { h = path([0, 0], line([2.95, 0]), line([2.95, 1]), line([2.5, 1]), line([2.5, 6.2]), arc([0, 8.7], center: [0, 6.2], way: ccw)) }
+  lens = revolve(half, axis: y)
+  // 平らな面はカソード側。位置2.5は採寸
+  sketch flat_plan on xy(1) { flat = rect(1, 7, center: [3, 0]) }
+  flat = cut(flat_plan, depth: 1)
+  sketch seat_plan on xy(3) { seats = rect(0.5, 0.5, center: [-1.27, 0]) + rect(0.5, 0.5, center: [1.27, 0]) }
+  seats = cut(seat_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "レバー可動範囲 (設計用。実物にはない)" {
+  material "Air" (density: 0.0000012 g/mm3)
+  color "#e8a03a"
+  // 傾き最大のときレバー先端が通る範囲。中心は基板から5.9 (採寸)
+  param tilt: angle = 23 in 10..25 "傾き (図面 46度 max. の半分)"
+  let r = 13.05
+  let ex = r * sin(tilt) + 2 * cos(tilt)
+  let ez = r * cos(tilt) - 2 * sin(tilt)
+  let big = sqrt(r * r + 4)
+  let c = 5.4
+  sketch half on xz { half = path([0, c], line([(c + 2 * sin(tilt)) * tan(tilt) + 2 * cos(tilt), c]), line([ex, ez]), arc([0, big], center: [0, 0], way: ccw)) }
+  envelope = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, -5.9], z: [0, 0, 1], x: [1, 0, 0])
+}

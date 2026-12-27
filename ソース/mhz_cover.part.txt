@@ -1,0 +1,20 @@
+partdown 2
+part "金色のカバー" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfa63f"
+  made by stamp then bend
+  // 26×19.7、下の面から8.6 (図面)
+  // rough: 板厚0.4、側面のへこみと右下のフィルターの位置は図からの採寸
+  sketch plan on xy { c = rect(26, 19.7) }
+  box = extrude(plan, 8.6)
+  soft = fillet(edges(box.end), 0.4)
+  sketch in_plan on xy(8.2) { i = rect(25.2, 18.9) }
+  inside = cut(in_plan, depth: 9)
+  sketch ear_plan on xy(1.3) { e = rect(34, 13.5) }
+  ears = cut(ear_plan, depth: 2)
+  sketch notch_plan on xy(8.6) { n = rect(6.9, 1.4, center: [0.3, -9.85]) }
+  notch = cut(notch_plan, depth: 3.1)
+  sketch filter_plan on xy(8.6) { f = rect(7.4, 11.4, center: [8.7, -3.6]) }
+  filter_seat = cut(filter_plan, depth: 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,21 @@
+partdown 2
+part "ケース" {
+  material "DAP" (density: 0.0017 g/mm3)
+  color "#c5221f"
+  made by injection_mold
+  // 原点は軸の中心、ケースの上面 (パネルの裏が当たる側)。12.70 x 6.86 x 8.89 (図面)。端子の列が X
+  sketch plan on xy(-8.89) { o = rect(12.7, 6.86, corner: 0.2) }
+  block = extrude(plan, 8.49)
+  sketch step_plan on xy(-0.4) { s = rect(10.2, 8) }
+  step = cut(step_plan, depth: 0.01)
+  // 金属の枠が入る段。形は図と写真から採寸
+  sketch front_plan on xz(3.43) { f = rect(10.2, 7.2, center: [0, -4]) }
+  front = cut(front_plan, depth: 0.35)
+  sketch back_plan on xz(-3.08) { f = rect(10.2, 7.2, center: [0, -4]) }
+  back = cut(back_plan, depth: 0.35)
+  sketch room_plan on xy(-0.4) { r = circle(d: 4.4) }
+  room = cut(room_plan, depth: 5.6)
+  sketch slot_plan on xy(-8.89) { s = repeat(rect(2.03, 0.76), at: [[-4.7, 0], [0, 0], [4.7, 0]]) }
+  slots = cut(slot_plan, depth: 1.5, from: -1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

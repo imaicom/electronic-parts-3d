@@ -1,0 +1,10 @@
+partdown 2
+part "下のガラス" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#1a1d24"
+  made by cut
+  // 25.70×22.20、基板の表から1.5 (図面 2.70−1.20)。ガラス2枚の厚さの配分は推定
+  sketch plan on xy(1.25) { g = rect(25.7, 22.2) }
+  glass = extrude(plan, 0.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

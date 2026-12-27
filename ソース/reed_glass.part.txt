@@ -1,0 +1,15 @@
+partdown 2
+part "ガラス管" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#b9d2cf"
+  made by "glass sealing"
+  // 原点は管の中央、基板面 (管を基板に寝かせた姿勢)。長さ10、φ1.8 はどちらも最大値 (図面)
+  // rough: くびれ、空洞、角の丸みは図から採寸
+  sketch half on xz(0) { h = polygon([[-5, 0.9], [-5, 1.3], [-4.5, 1.8], [-3.75, 1.8], [-3.4, 1.62], [-3.05, 1.8], [3.05, 1.8], [3.4, 1.62], [3.75, 1.8], [4.5, 1.8], [5, 1.3], [5, 0.9]]) - polygon([[-3.4, 0.9], [-3.4, 1.2], [-3.1, 1.5], [3.1, 1.5], [3.4, 1.2], [3.4, 0.9]]) }
+  tube = revolve(half, axis: [[0, 0.9], [1, 0.9]])
+  sketch left_plan on yz(-2.5) { l = circle(d: 0.47, center: [0, 1.14]) }
+  left_seat = cut(left_plan, depth: 3.5)
+  sketch right_plan on yz(6) { r = circle(d: 0.47, center: [0, 0.66]) }
+  right_seat = cut(right_plan, depth: 3.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 2
+part "円盤" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // φ16.0×2.8、90歯、基板から1.4 上 (図面)。上の面のくぼみと溝は図と写真から採寸
+  sketch plan on xy(1.4) { d = circle(r: 7.72) + spin(polygon([[7.5, -0.26], [8, 0], [7.5, 0.26]]), count: 90) }
+  disc = extrude(plan, 2.8)
+  sketch dish_plan on xy(4.2) { d = circle(r: 5.5) - circle(r: 1.75) }
+  dish = cut(dish_plan, depth: 0.35)
+  sketch arrow_plan on xy(3.85) { a = polygon([[1.05, 1.6], [1.6, 1.05], [2.75, 2.2], [2.2, 2.75]]) }
+  arrow = cut(arrow_plan, depth: 0.6)
+  sketch hub_plan on xy(1.1) { h = circle(r: 4.6) }
+  hub = extrude(hub_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

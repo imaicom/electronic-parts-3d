@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by stamp
+  param x: length = 2.25 in -2.3..2.3 "位置 (図面 間隔4.5)"
+  param y: length = 0 in -2.1..2.1 "位置 (図面 間隔2)"
+  // 0.3 x 0.6、基板面から下へ 3.7 (図面)
+  sketch plan on xy { p = rect(0.3, 0.6, center: [x, y]) }
+  pin = extrude(plan, 3.7, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

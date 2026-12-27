@@ -1,0 +1,11 @@
+partdown 2
+part "操作部" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#202124"
+  made by injection_mold
+  // 幅 9.2、左右合わせて 30 度動く。倒した時の先端が板の表面から 5.2 (図面)。断面の形はこれに合わせた
+  sketch side_plan on xz { p = polygon([[-5.8, 4.14], [0, 2.6], [5.8, 4.14], [7.2, 0.8], [6, -1.5], [-6, -1.5], [-7.2, 0.8]]) }
+  rocker = extrude(side_plan, 9.2, both: true)
+  frame tilt = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

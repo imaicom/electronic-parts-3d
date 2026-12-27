@@ -1,0 +1,14 @@
+partdown 2
+assembly "有機ELキャラクター 16文字×2行 SO1602AWWB-UC-WB-U" {
+  use pcb = part("so16_pcb.part")
+  use lands = part("so16_lands.part")
+  use bezel = part("so16_bezel.part")
+  use glass = part("so16_glass.part")
+  use cells = part("so16_cells.part")
+  use parts = part("so16_parts.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, bezel.o, same_way: true)
+  joint j3 = fixed(pcb.o, glass.o, same_way: true)
+  joint j4 = fixed(pcb.o, cells.o, same_way: true)
+  joint j5 = fixed(pcb.o, parts.o, same_way: true)
+}

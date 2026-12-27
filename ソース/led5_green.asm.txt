@@ -1,0 +1,8 @@
+partdown 2
+assembly "5mm LED 抵抗内蔵 黄緑" {
+  use lens = part("led5_lens_g.part")
+  use anode = part("led5_lead.part", x: -1.27, out: 26)
+  use cathode = part("led5_lead.part", x: 1.27, out: 24.5)
+  joint j1 = fixed(lens.o, anode.o, same_way: true)
+  joint j2 = fixed(lens.o, cathode.o, same_way: true)
+}

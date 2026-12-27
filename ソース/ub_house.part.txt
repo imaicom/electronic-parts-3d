@@ -1,0 +1,20 @@
+partdown 2
+part "樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#eceae4"
+  made by injection_mold
+  // 色は白 (WH)。舌 5.60×3.18 (図面)。舌の高さの位置と先端、底のみぞは採寸
+  sketch body_plan on xz(-0.3) { s = rect(11.4, 10.1, center: [0, 5.35]) }
+  body = extrude(body_plan, 15.6, down: true)
+  sketch foot_plan on xy(0.4) { s = rect(11.4, 9.4, center: [0, 11.2]) }
+  foot = extrude(foot_plan, 0.4, down: true)
+  sketch cave_plan on xz(-0.3) { s = polygon([[-4.3, 1.28], [4.3, 1.28], [4.3, 7.775], [2.875, 9.2], [-2.875, 9.2], [-4.3, 7.775]]) }
+  cave = cut(cave_plan, depth: 9.7)
+  sketch tongue_plan on xz(-1.8) { s = rect(5.6, 3.18, center: [0, 5.44]) }
+  tongue = extrude(tongue_plan, 8.4, down: true)
+  sketch rail_plan on xz(-6.4) { s = rect(0.8, 1, center: [-3.6, 0]) + rect(0.8, 1, center: [3.6, 0]) }
+  rails = cut(rail_plan, depth: 9.6)
+  sketch slots_plan on xy(2.4) { s = repeat(rect(0.62, 0.27), at: [[1.25, 15.11], [-1.25, 15.11], [-1.25, 13.11], [1.25, 13.11]]) }
+  slots = cut(slots_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

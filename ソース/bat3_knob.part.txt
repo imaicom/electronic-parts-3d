@@ -1,0 +1,15 @@
+partdown 2
+part "スイッチのつまみ" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#0f1011"
+  made by injection_mold
+  // 形と動く量は写真からの推定
+  sketch base_plan on xy(1.5) { b = rect(5.6, 11.8, center: [26.1, 6.5]) }
+  base = extrude(base_plan, 1.2)
+  sketch knob_plan on xy(0.3) { k = rect(3.8, 4.6, center: [26.1, 6.5]) }
+  knob = extrude(knob_plan, 1.4)
+  sketch grip_plan on xy(0.7) { g = repeat(rect(3.8, 0.4), at: [[26.1, 5], [26.1, 5.75], [26.1, 6.5], [26.1, 7.25], [26.1, 8]]) }
+  grips = cut(grip_plan, depth: 0.4)
+  frame slide = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 2
+assembly "波動スイッチ DS-850K-S-ON-K" {
+  use body = part("ds850_case.part")
+  use clip_a = part("ds850_clip.part", side: 1)
+  use clip_b = part("ds850_clip.part", side: -1)
+  use t1 = part("ds850_term.part", x: -6)
+  use t2 = part("ds850_term.part", x: 0)
+  joint j1 = fixed(body.o, clip_a.o, same_way: true)
+  joint j2 = fixed(body.o, clip_b.o, same_way: true)
+  joint j3 = fixed(body.o, t1.o, same_way: true)
+  joint j4 = fixed(body.o, t2.o, same_way: true)
+  use rocker = part("ds850_rocker.part")
+  frame pivot = place(origin: [0, 0, -0.3], z: [0, -1, 0], x: [1, 0, 0])
+  // 必ずどちらかに倒れている
+  joint tilt = revolute(pivot, rocker.tilt, same_way: true, limit: -15..15 deg, at: 15 deg)
+}

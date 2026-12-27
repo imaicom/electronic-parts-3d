@@ -1,0 +1,19 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6b054"
+  made by stamp then bend
+  // 間隔 2.50 / 2.00 / 2.50、幅 0.60、厚さ 0.25、基板の下へ 3.20、固定足から 2.70 (図面)
+  // rough: 舌の下に見える接点は簡略形。樹脂の中のつながりは省略
+  sketch pins_plan on xy(2.4) { s = repeat(rect(0.6, 0.25), at: [[-3.5, 13], [-1, 13], [1, 13], [3.5, 13]]) }
+  pins = extrude(pins_plan, 5.6, down: true)
+  sketch con0_plan on yz(-4) { s = polygon([[1.6, 4.4], [1.6, 4.2], [3, 3.75], [4.2, 3.95], [8.5, 4.15], [8.5, 4.4]]) }
+  con0 = extrude(con0_plan, 1)
+  sketch con1_plan on yz(-1.5) { s = polygon([[1.6, 4.4], [1.6, 4.2], [3, 3.75], [4.2, 3.95], [8.5, 4.15], [8.5, 4.4]]) }
+  con1 = extrude(con1_plan, 1)
+  sketch con2_plan on yz(0.5) { s = polygon([[1.6, 4.4], [1.6, 4.2], [3, 3.75], [4.2, 3.95], [8.5, 4.15], [8.5, 4.4]]) }
+  con2 = extrude(con2_plan, 1)
+  sketch con3_plan on yz(3) { s = polygon([[1.6, 4.4], [1.6, 4.2], [3, 3.75], [4.2, 3.95], [8.5, 4.15], [8.5, 4.4]]) }
+  con3 = extrude(con3_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

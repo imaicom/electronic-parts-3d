@@ -1,0 +1,23 @@
+partdown 2
+part "つまみ ABS-28" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は軸の中心と下の面。外径15、全高15.7、ローレットの上端14.5、下から3.85に軸受けの面、内径12.8 (図面)
+  // rough: ローレットの数、上の円の径、穴の深さは図からの採寸と推定
+  sketch side_plan on xy { g = circle(r: 7.2) + spin(polygon([[7.0, -0.24], [7.5, -0.12], [7.5, 0.12], [7.0, 0.24]]), count: 54) }
+  side = extrude(side_plan, 14.5)
+  sketch top_plan on xy(14.5) { t = circle(r: 7.05) }
+  top = extrude(top_plan, 1.2)
+  top_rim = fillet(edges(top.end), 0.35)
+  sketch hollow_plan on xy(12.5) { h = circle(d: 12.8) - circle(r: 3.95) - rect(13, 1.1) - rect(1.1, 13) }
+  hollow = cut(hollow_plan, depth: 12.5)
+  sketch mouth_plan on xy(3.85) { m = circle(d: 12.8) }
+  mouth = cut(mouth_plan, depth: 3.85)
+  // 軸の穴 φ6、18山 (図面)
+  sketch bore_plan on xy(13) { b = circle(r: 3) - spin(polygon([[3.2, -0.3], [2.72, 0], [3.2, 0.3]]), count: 18) }
+  bore = cut(bore_plan, depth: 13)
+  sketch line_plan on xy(15.7) { l = rect(1, 4, center: [0, -4.6]) }
+  line_groove = cut(line_plan, depth: 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "BME280 センサー" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c3c1b8"
+  made by stamp
+  // 中心は左から8、下から5.159 (図面)。2.5×2.5×0.93 はセンサーの標準寸法
+  sketch p0 on xy(1) { r = rect(2.5, 2.5, center: [0, 0.159]) }
+  b0 = extrude(p0, 0.93)
+  sketch vent_plan on xy(1.9300000000000002) { v = circle(d: 0.4, center: [0.6, 0.76]) }
+  vent = cut(vent_plan, depth: 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

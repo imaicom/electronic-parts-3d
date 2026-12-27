@@ -1,0 +1,10 @@
+partdown 2
+part "スイッチの押し腕" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#e6dfc3"
+  made by injection_mold
+  // rough: 枠の窓から出る部分だけ。形は採寸と推定
+  sketch arm_plan on yz { arm = polygon([[-6.7, 5.1], [-7.9, 5.1], [-8.9, 4.7], [-9.4, 4.7], [-9.4, 5.6], [-7.6, 7.2], [-7.6, 8.7], [-6.7, 8.7]]) }
+  arm = extrude(arm_plan, 3.4, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

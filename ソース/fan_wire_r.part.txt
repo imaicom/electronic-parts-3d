@@ -1,0 +1,9 @@
+partdown 2
+part "リード線 赤 Vcc" {
+  material "PVC wire" (density: 0.004 g/mm3)
+  color "#b3261e"
+  made by mold
+  // 図面: AWG30 φ0.7。rough: 長さと取り回しは推定
+  wire = tube(along: spline([[-3.448, -3.643, -0.19], [-10.880, -10.334, -0.19], [-19.054, -17.695, -0.19], [-23.433, -21.799, -0.19], [-27.811, -25.903, -0.19]]), d: 0.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

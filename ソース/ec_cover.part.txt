@@ -1,0 +1,19 @@
+partdown 2
+part "金具" {
+  material "304 stainless"
+  color "#c9ccd1"
+  made by stamp then bend
+  // 上面 7.0、幅 12.4、筒 φ6.8、筒の先まで 5.0 (図面)。板厚0.5と筒の段は採寸
+  sketch top_plan on xy(6.5) { t = rect(12.4, 13.2, corner: 1) - circle(d: 5.6) - repeat(circle(d: 0.8), at: [[-4.1, -5.1], [4.1, -5.1], [-4.1, 5.1], [4.1, 5.1]]) }
+  top = extrude(top_plan, 0.5)
+  sketch boss_half on xz { b = polygon([[2.8, 6.8], [3.4, 6.8], [3.4, 10.3], [3.17, 10.5], [3.17, 12], [2.8, 12]]) }
+  boss = revolve(boss_half, axis: y)
+  sketch skirt_plan on yz(5.7) { s = rect(10.8, 4.8, center: [0, 4.2]) - rect(2, 1.6, center: [3, 2.4]) - rect(2, 1.6, center: [-3, 2.4]) }
+  skirt_r = extrude(skirt_plan, 0.5)
+  sketch skirt_plan2 on yz(-6.2) { s = rect(10.8, 4.8, center: [0, 4.2]) - rect(2, 1.6, center: [3, 2.4]) - rect(2, 1.6, center: [-3, 2.4]) }
+  skirt_l = extrude(skirt_plan2, 0.5)
+  // 固定の足 幅2.0、最も広い所 14.0 (図面)。曲がりと長さ3.3は採寸
+  sketch lug_plan on xz { l = stroke([[5.95, 4], [6.75, 2.6], [6.75, 1.6], [6, 0.3], [6, -3.3]], width: 0.5) + stroke([[-5.95, 4], [-6.75, 2.6], [-6.75, 1.6], [-6, 0.3], [-6, -3.3]], width: 0.5) }
+  lugs = extrude(lug_plan, 2, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,8 @@
+partdown 2
+assembly "電源用microB USBコネクター MRUSB-2B-D14NI-S306" {
+  use shell = part("uq_shell.part")
+  use house = part("uq_house.part")
+  use pin = part("uq_pin.part")
+  joint j1 = fixed(shell.o, house.o, same_way: true)
+  joint j2 = fixed(shell.o, pin.o, same_way: true)
+}

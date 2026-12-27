@@ -1,0 +1,12 @@
+partdown 2
+part "HX711" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // SO-16 の標準寸法 9.9×3.9。位置は図から採寸
+  sketch p0 on xy(1.7) { r = rect(3.9, 9.9, center: [-1, 0]) }
+  b0 = extrude(p0, 1.45)
+  sketch dot_plan on xy(3.15) { d = circle(d: 0.6, center: [0.3, -4.3]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

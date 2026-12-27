@@ -1,0 +1,15 @@
+partdown 2
+part "軸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#202124"
+  made by injection_mold
+  // φ6.0、取付面から20、D 4.5 が先から12、先の溝1.0 (図面)。首と溝の深さは図から採寸
+  sketch shaft_half on xz { r = polygon([[0, -5], [3, -5], [3, 18.9], [2.4, 20], [0, 20]]) }
+  shaft = revolve(shaft_half, axis: y)
+
+  sketch flat_plan on xy(20.1) { f = rect(7, 3, center: [0, 3]) }
+  flat = cut(flat_plan, depth: 12.1)
+  sketch slot_plan on xy(20.1) { s = rect(1, 7) }
+  slot = cut(slot_plan, depth: 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

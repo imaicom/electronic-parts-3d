@@ -1,0 +1,10 @@
+partdown 2
+part "ラッチ" {
+  material "65Mn spring steel" (density: 0.00785 g/mm3)
+  color "#aeb4b9"
+  made by stamp then bend then coat
+  // rough: 形は推定 (図面は正面の見え方だけ)
+  sketch side on yz { strip = stroke([[14, 9.5], [3.2, 9.5], [2.2, 8.2], [1.4, 9.1]], width: 0.35) }
+  strip = extrude(side, 2.4, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

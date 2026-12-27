@@ -1,0 +1,14 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // 長さ4.5、幅2、厚さ0.5。スイッチの2本は間隔9.4 (図面)。LED の＋は中心から4.55、−は4.2 (図の左右の割り当ては採寸)
+  sketch plan on xy(-19.6) { t = repeat(rect(2, 0.5), at: [[0, -4.7], [0, 4.7]]) + repeat(rect(0.5, 2), at: [[-4.55, 0], [4.2, 0]]) }
+  terms = extrude(plan, 4.5, down: true)
+  sketch hole_x on yz(8) { h = circle(d: 1, center: [0, -22.6]) }
+  holes_a = cut(hole_x, depth: 16)
+  sketch hole_y on xz { h = circle(d: 1, center: [0, -22.6]) }
+  holes_b = cut(hole_y, depth: 16, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

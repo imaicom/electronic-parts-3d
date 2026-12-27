@@ -1,0 +1,44 @@
+partdown 2
+part "ケース" {
+  material "ABS"
+  color "#26272b"
+  made by injection_mold
+  // 原点は取付穴2つの中央、取付面。レンズは上 (+Z)、コネクタは手前 (-Y)
+  param pitch: length = 37 in 36.7..37.3 "取付穴の間隔 (図面 37)"
+  param width: length = 29.5 in 29.2..29.8 "本体の幅 (図面 29.5)"
+  param hole_d: length = 3.2 in 3..3.4 "取付穴 (図面 φ3.2)"
+  sketch body_plan on xy { outline = rect(width, 13) }
+  body = extrude(body_plan, 7.2)
+  sketch upper_plan on body.top { upper = rect(width, 8.4) }
+  upper = extrude(upper_plan, 4.3)
+  // レンズ枠 7.5 / 4.15 / 16.3、高さ7.2 (図面)
+  sketch lens_plan on upper.end {
+    emitter = rect(7.5, 7.2, center: [-10.25, 0])
+    detector = rect(16.3, 7.2, center: [5.8, 0])
+  }
+  lens_frames = extrude(lens_plan, 2)
+  // 取付耳 厚さ1.5、R3.75 (図面)
+  sketch ears_plan on xy {
+    round_r = circle(r: 3.75, center: [pitch / 2, 0])
+    round_l = circle(r: 3.75, center: [-pitch / 2, 0])
+    bar = rect(pitch, 7.5)
+  }
+  ears = extrude(ears_plan, 1.5)
+  // 耳の付け根の斜めの補強。ねじ頭のまわりは丸く逃げる
+  sketch rib_plan on xz { ribs = polygon([[-pitch / 2, 1], [pitch / 2, 1], [pitch / 2, 1.5], [width / 2, 5.25], [-width / 2, 5.25], [-pitch / 2, 1.5]]) }
+  ribs = extrude(rib_plan, 7.5, both: true)
+  sketch clear_plan on xy(6) { heads = repeat(circle(r: 3.74), at: [[pitch / 2, 0], [-pitch / 2, 0]]) }
+  head_room = cut(clear_plan, depth: 4.5)
+  mount_holes = hole(ears.bottom, at: [[pitch / 2, 0], [-pitch / 2, 0]], d: hole_d)
+  // レンズがはまる穴
+  // rough: 光学部の深さは推定
+  sketch eye_plan on lens_frames.end {
+    left_eye = circle(d: 6.2, center: [-10.25, 0])
+    right_eye = rect(14.9, 6, center: [5.8, 0])
+  }
+  eyes = cut(eye_plan, depth: 2.5)
+  // 基板とコネクタが入る切欠き (幅10.3は採寸、奥行は推定)
+  sketch notch_plan on xy(7.2) { notch = rect(10.3, 4, center: [0, -5.9]) }
+  notch = cut(notch_plan, depth: 7.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

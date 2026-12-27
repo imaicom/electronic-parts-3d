@@ -1,0 +1,41 @@
+partdown 2
+part "金具" {
+  material "304 stainless"
+  color "#c6c4bd"
+  made by stamp then bend
+  param width: length = 7.3 in 7.1..7.5 "幅 (図面 7.3±0.2)"
+  param depth: length = 6 in 5.8..6.2 "奥行 (図面 6.0±0.2)"
+  param leg_pitch: length = 7 in 6.8..7.2 "足の間隔 (図面 7.0±0.2)"
+  let t = 0.3
+  let front_y = -2.33
+  // 上から見てコの字に曲げた板金
+  sketch plan on xy(0.8) {
+    outer = rect(width, depth, center: [0, front_y + depth / 2], corner: [0.5, 0.5, 0, 0])
+    inner = rect(width - 2 * t, depth, center: [0, front_y + depth / 2 + t], corner: [0.2, 0.2, 0, 0])
+    outline = outer - inner
+  }
+  wrap = extrude(plan, 3.5)
+  // 側板の後ろ側だけ基板まで下がる
+  sketch side_leg on yz { drop = polygon([[2, 0], [front_y + depth, 0], [front_y + depth, 1.2], [2, 1.2]], corner: 0) }
+  drop_r = extrude(side_leg, t, from: width / 2 - t)
+  drop_l = extrude(side_leg, t, from: -width / 2)
+  // 後ろ上の角の丸み
+  back_round = fillet(edges(wrap.top, wrap.back), 0.3)
+  // 前面の中央は基板に当たる爪
+  sketch front_tab on xz(-front_y - t) { tab = rect(1.2, 1.2, center: [0, 0.6]) }
+  front_stop = extrude(front_tab, t)
+  // ボタンと樹脂の突起が出る窓
+  sketch window_plan on xz(3) {
+    mid_window = rect(3.3, 1.85, center: [0, 2.53])
+    left_window = rect(0.9, 2.1, center: [-2.6, 2.53])
+    right_window = rect(0.9, 2.1, center: [2.6, 2.53])
+  }
+  windows = cut(window_plan, depth: 1.5)
+  // rough: 外へふくらむ足の曲げ位置は図から採寸
+  let cx = leg_pitch / 2
+  sketch foot_r on xz(-2) { foot = stroke([[cx, 0.6], [cx, 0], [4.09, -1.2], [cx, -2.0], [cx, -2.9]], width: t) }
+  leg_r = extrude(foot_r, 1, down: true)
+  sketch foot_l on xz(-2) { foot = stroke([[-cx, 0.6], [-cx, 0], [-4.09, -1.2], [-cx, -2.0], [-cx, -2.9]], width: t) }
+  leg_l = extrude(foot_l, 1, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

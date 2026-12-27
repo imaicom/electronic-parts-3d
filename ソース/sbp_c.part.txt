@@ -1,0 +1,16 @@
+partdown 2
+part "チップ部品" {
+  material "Ceramic" (density: 0.004 g/mm3)
+  color "#a58a63"
+  made by sinter
+  // rough: 数と位置は写真から採寸
+  sketch p0 on xy(11.5) { r = rect(2, 0.9, center: [-0.2, -1.45]) }
+  b0 = extrude(p0, 1.25)
+  sketch p1 on xy(9.6) { r = rect(1.6, 0.8, center: [0.3, -1.4]) }
+  b1 = extrude(p1, 0.8)
+  sketch p2 on xy(11.6) { r = rect(1.6, 0.5, center: [0, 1.25]) }
+  b2 = extrude(p2, 0.8)
+  sketch p3 on xy(7.2) { r = rect(0.8, 0.5, center: [3.2, 1.25]) }
+  b3 = extrude(p3, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

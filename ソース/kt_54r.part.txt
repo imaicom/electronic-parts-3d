@@ -1,0 +1,17 @@
+partdown 2
+part "ネジ端子 PCB-54R(M3)" {
+  material "360 brass"
+  color "#c4c6c8"
+  made by stamp then bend
+  // 原点は前の足の中心、基板面。横 7.7×7、奥行11.5、板厚0.8、全高11.2、足の間隔5・前の面から5・下へ3.4、ねじ穴の中心は 4.25 と 3.5 (図面)
+  // rough: 曲げの丸み、つばの径 4.6 と長さ 1.2 は図からの採寸。ねじ山は省略 (穴は呼び径 3)
+  sketch plate_plan on xy(0.8) { s = polygon([[0.4, 6.5], [0.4, -3.6], [0.1, -4.5], [-0.8, -5], [-7.3, -5], [-7.3, -4.2], [-1, -4.2], [-0.55, -3.95], [-0.4, -3.5], [-0.4, 6.5]]) }
+  plate = extrude(plate_plan, 7)
+  sketch foot_plan on yz(-0.4) { s = rect(8.1, 1, center: [2.45, 0.5]) + rect(1.5, 2.75, center: [0, -1.275]) + circle(d: 1.5, center: [0, -2.65]) + rect(1.5, 2.75, center: [5, -1.275]) + circle(d: 1.5, center: [5, -2.65]) }
+  foot = extrude(foot_plan, 0.8)
+  sketch boss_plan on xz(4.3) { s = circle(d: 4.6, center: [-3.85, 4.3]) }
+  boss = extrude(boss_plan, 1.3, down: true)
+  sketch bore_plan on xz(5.1) { s = circle(d: 3, center: [-3.85, 4.3]) }
+  bore = cut(bore_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

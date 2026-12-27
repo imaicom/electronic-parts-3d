@@ -1,0 +1,13 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#cfae62"
+  made by "etching"
+  // 幅0.9、奥行は上面0.45・裏面0.85 (図面)。原点は基板の縁の中央
+  // rough: 半円の溝の径と、裏の銅箔の厚み0.05は推定
+  sketch plan on xy { outline = rect(0.45, 0.9, center: [0.225, 0]) - circle(d: 0.5) }
+  pad = extrude(plan, 0.8)
+  sketch foil_plan on xy { foil = rect(0.85, 0.9, center: [0.425, 0]) - circle(d: 0.5) }
+  foil = extrude(foil_plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

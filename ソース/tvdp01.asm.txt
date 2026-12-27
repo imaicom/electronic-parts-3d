@@ -1,0 +1,16 @@
+partdown 2
+assembly "タクトスイッチ TVDP01-G73BB" {
+  use base = part("tvdp01_base.part")
+  use cover = part("tvdp01_cover.part")
+  use stem = part("tvdp01_stem.part")
+  use leg1 = part("tvdp01_leg.part", side: -1, y: 2.25)
+  use leg2 = part("tvdp01_leg.part", side: 1, y: 2.25)
+  use leg3 = part("tvdp01_leg.part", side: -1, y: -2.25)
+  use leg4 = part("tvdp01_leg.part", side: 1, y: -2.25)
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, stem.o, same_way: true)
+  joint j3 = fixed(base.o, leg1.o, same_way: true)
+  joint j4 = fixed(base.o, leg2.o, same_way: true)
+  joint j5 = fixed(base.o, leg3.o, same_way: true)
+  joint j6 = fixed(base.o, leg4.o, same_way: true)
+}

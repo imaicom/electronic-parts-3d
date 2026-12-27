@@ -1,0 +1,8 @@
+partdown 2
+assembly "電池ホルダー CH224-2032LF" {
+  use body = part("ch224_body.part")
+  use cathode = part("ch224_cathode.part")
+  use anode = part("ch224_anode.part")
+  joint c1 = fixed(body.o, cathode.o, same_way: true)
+  joint c2 = fixed(body.o, anode.o, same_way: true)
+}

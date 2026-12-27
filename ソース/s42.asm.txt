@@ -1,0 +1,6 @@
+partdown 2
+assembly "つまみ S-42 Dカット" {
+  use body = part("s42_body.part")
+  use dot = part("s42_dot.part")
+  joint j1 = fixed(body.o, dot.o, same_way: true)
+}

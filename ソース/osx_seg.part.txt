@@ -1,0 +1,10 @@
+partdown 2
+part "光る窓" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#d5d4ce"
+  made by cast
+  // 1.74×5、ピッチ2.54 の10個 (図面)
+  sketch plan on xy(7.65) { s = repeat(rect(1.74, 5), at: [[-11.43, 0], [-8.89, 0], [-6.35, 0], [-3.81, 0], [-1.27, 0], [1.27, 0], [3.81, 0], [6.35, 0], [8.89, 0], [11.43, 0]]) }
+  segments = extrude(plan, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

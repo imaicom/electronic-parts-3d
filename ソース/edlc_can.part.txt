@@ -1,0 +1,10 @@
+partdown 2
+part "金属の缶" {
+  material "304 stainless"
+  color "#c4c7ca"
+  made by "deep drawing"
+  // 原点は2本の足の中央、基板面。φ18.7、足を含む厚さ5.1、高さ20 (図面)
+  sketch plan on xz(2.35) { c = circle(d: 18.1, center: [0, 10.65]) }
+  can = extrude(plan, 4.7, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

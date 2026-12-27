@@ -1,0 +1,10 @@
+partdown 2
+part "回転子の軸" {
+  material "304 stainless"
+  color "#8d9296"
+  made by turn
+  // φ1 は推定
+  sketch plan on xy(-18.4) { p = circle(d: 1) }
+  pin = extrude(plan, 18.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

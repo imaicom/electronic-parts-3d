@@ -1,0 +1,10 @@
+partdown 2
+part "チップ抵抗の電極" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#d9d9d6"
+  made by plate
+  // 両端の電極
+  sketch p0 on xy(1.6) { r = rect(0.5, 0.22, center: [-3.2, 4.81]) + rect(0.5, 0.22, center: [-3.2, 5.59]) + rect(0.5, 0.22, center: [3.2, 4.81]) + rect(0.5, 0.22, center: [3.2, 5.59]) + rect(0.5, 0.22, center: [-3.4, -6.49]) + rect(0.5, 0.22, center: [-3.4, -5.71]) + rect(0.5, 0.22, center: [-1.9, -6.49]) + rect(0.5, 0.22, center: [-1.9, -5.71]) + rect(0.5, 0.22, center: [2.9, -6.49]) + rect(0.5, 0.22, center: [2.9, -5.71]) }
+  b0 = extrude(p0, 0.35)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

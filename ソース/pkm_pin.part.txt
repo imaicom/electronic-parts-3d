@@ -1,0 +1,10 @@
+partdown 2
+part "足" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#d6d3c8"
+  made by draw
+  // φ0.5、間隔 5.0、長さ 22 (図面)
+  sketch plan on xy(1.9) { p = repeat(circle(d: 0.5), at: [[-2.5, 0], [2.5, 0]]) }
+  pins = extrude(plan, 23.9, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "可変抵抗の端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  param y: length = 0 in -2.5..2.5 "左右の位置 (図面 ピッチ2.5)"
+  // 中心から8.73、突出2.9 (図面)。幅と厚みは採寸
+  sketch blade_plan on yz(8.58) { blade = polygon([[y - 0.35, 0], [y - 0.35, -2.4], [y - 0.2, -2.9], [y + 0.2, -2.9], [y + 0.35, -2.4], [y + 0.35, 0]]) }
+  blade = extrude(blade_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

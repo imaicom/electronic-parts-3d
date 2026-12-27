@@ -1,0 +1,29 @@
+partdown 2
+part "PH ベース サイド型" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#f3f5f0"
+  made by injection_mold
+  // 原点は基板に入るピン列の中央、基板面。相手側の口は手前 (-Y)
+  param poles: count = 2 in 2..16 "極数"
+  let b = (poles - 1) * 2 + 3.9
+  // 口の面からピンまで6.25、本体6.0、足まで7.6、高さ4.8 (図面)
+  sketch side on yz { outline = polygon([[-6.25, 0], [-0.25, 0], [-0.25, 4.8], [-6.25, 4.8]]) }
+  block = extrude(side, b, both: true)
+  // 左右の足 (幅0.92は採寸)
+  sketch leg_plan on yz { leg = polygon([[-0.5, 0], [1.35, 0], [1.35, 2.1], [-0.25, 3.8], [-0.5, 3.8]]) }
+  leg_l = extrude(leg_plan, 0.92, from: -b / 2)
+  leg_r = extrude(leg_plan, 0.92, from: b / 2 - 0.92)
+  // rough: 内側の壁の厚みは推定。深さ4.2は採寸
+  sketch room_plan on block.front { room = rect(b - 1.3, 3.1, center: [0, 2.2]) }
+  room = cut(room_plan, depth: 4.2)
+  sketch notch_plan on yz { notch = slot(from: [-7, 2.83], to: [-4.79, 2.83], width: 1.08) }
+  notches = cut(notch_plan)
+  // 上面の開口と抜け止めの窓 (採寸)
+  sketch mouth_plan on xy(6) { mouth = rect(max(0.48, b - 5.3), 5.2, center: [0, -4.65]) }
+  mouth = cut(mouth_plan, depth: 2.4)
+  sketch window_plan on xy(6) { windows = repeat(rect(0.93, 2, center: [0, -3.25]), at: [[-b / 2 + 1.24, 0], [b / 2 - 1.24, 0]]) }
+  windows = cut(window_plan, depth: 2.4)
+  pin_holes = hole(room.floor, at: row(from: [-(poles - 1), 3.1], to: [poles - 1, 3.1], count: poles), d: 0.72)
+  frame pins = axis(pin_holes, at: room.floor)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

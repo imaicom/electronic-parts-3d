@@ -1,0 +1,10 @@
+partdown 2
+part "レバースイッチ" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by stamp
+  // 全長 36.5、輪 φ9.3、穴 φ4.5 (図面 S-1)。幅 6 と厚さ 0.4 は推定。原点は輪の中心、+X へ伸びる
+  sketch plan on xy { l = circle(d: 9.3) + slot(from: [3, 0], to: [28.85, 0], width: 6) - circle(d: 4.5) - slot(from: [14.6, 0], to: [25.85, 0], width: 2.6) }
+  lever = extrude(plan, 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

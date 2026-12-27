@@ -1,0 +1,12 @@
+partdown 2
+part "反対側の軸受け" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#484b51"
+  made by injection_mold
+  // -X 側の出っ張り。先端は中心から8.1 (全幅18.2から)。高さは推定
+  sketch face on yz(-8.1) { outline = rect(5.9, 5, center: [0, 5.9], corner: 0.4) - rect(1.6, 6, center: [0, 5.9]) }
+  body = extrude(face, 1.525)
+  sketch link_plan on yz(-7.3) { link = rect(4, 2.4, center: [0, 5.9]) }
+  link = extrude(link_plan, 0.725)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

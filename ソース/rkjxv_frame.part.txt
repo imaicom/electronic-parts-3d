@@ -1,0 +1,26 @@
+partdown 2
+part "金属枠" {
+  material "1018 steel"
+  color "#d3d1c9"
+  made by stamp then bend
+  param size: length = 13.15 in 12.9..13.4 "枠の幅 (図面 13.15)"
+  param height: length = 11.2 in 11..11.4 "枠の上面 (図面 11.2)"
+  let t = 0.5
+  let h = size / 2
+  sketch box_plan on xy(2) { outline = rect(size, size, corner: 0.6) - rect(size - 2 * t, size - 2 * t) }
+  walls = extrude(box_plan, height - 2)
+  sketch top_plan on xy(height - t) { top = rect(size, size, corner: 0.6) - circle(d: 11.1) }
+  roof = extrude(top_plan, t)
+  top_edge = fillet(edges(roof.top, walls.sides, convex), 0.4)
+  // rough: 側面の窓の形は推定。可変抵抗の軸とスイッチの押し腕が通る
+  sketch side_x on yz { window = rect(8, 6.4, center: [0, 5.9]) }
+  window_x = cut(side_x)
+  sketch side_y on xz { window = rect(8, 6.4, center: [0, 5.9]) }
+  window_y = cut(side_y)
+  // 固定足 4本。幅1、長さ2.6 (図面)
+  sketch feet_r_plan on yz(h - t) { feet = repeat(path([-0.5, 2.4], line([-0.5, -2.3]), line([-0.2, -2.6]), line([0.2, -2.6]), line([0.5, -2.3]), line([0.5, 2.4])), at: [[-5, 0], [5, 0]]) }
+  feet_r = extrude(feet_r_plan, t)
+  sketch feet_l_plan on yz(-h) { feet = repeat(path([-0.5, 2.4], line([-0.5, -2.3]), line([-0.2, -2.6]), line([0.2, -2.6]), line([0.5, -2.3]), line([0.5, 2.4])), at: [[-5, 0], [5, 0]]) }
+  feet_l = extrude(feet_l_plan, t)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

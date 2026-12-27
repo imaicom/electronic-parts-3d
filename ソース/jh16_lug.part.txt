@@ -1,0 +1,13 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // ピッチ5、軸から13、先は本体の後ろの端から4.0 (図面)。基板穴が φ1.2 なので先の幅を1.0 と推定
+  param x: length = 0 in -5..5 "左右の位置"
+  sketch side_plan on yz(x) { s = polygon([[-8.8, -3], [-8.8, -3.4], [-12.8, -3.4], [-12.8, -9.3], [-13.2, -9.3], [-13.2, -3]]) }
+  lug = extrude(side_plan, 2.6, both: true)
+  sketch tip_plan on yz(x) { s = polygon([[-12.8, -9.3], [-12.8, -13.3], [-13.2, -13.3], [-13.2, -9.3]]) }
+  tip = extrude(tip_plan, 1, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

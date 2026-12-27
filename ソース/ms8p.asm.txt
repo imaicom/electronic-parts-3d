@@ -1,0 +1,10 @@
+partdown 2
+assembly "押しボタンスイッチ 8MS8P1B05VS2QES" {
+  use body = part("ms8_body.part")
+  use frame = part("ms8_frame.part")
+  use plunger = part("ms8_plunger.part")
+  use pins = part("ms8_pins.part")
+  joint j1 = fixed(body.o, frame.o, same_way: true)
+  joint j2 = fixed(body.o, plunger.o, same_way: true)
+  joint j3 = fixed(body.o, pins.o, same_way: true)
+}

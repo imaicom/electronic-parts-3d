@@ -1,0 +1,19 @@
+partdown 2
+assembly "XLRコネクタ MPJ-8004-3P" {
+  use body = part("xlr_body.part")
+  use pin1 = part("xlr_contact.part", x: 3.81, cx: 4, back: 12.7)
+  use pin2 = part("xlr_contact.part", x: -3.81, cx: -4, back: 13.33)
+  use pin3 = part("xlr_contact.part", x: 0, cx: 0, cz: -4.2, back: 17.15)
+  use ground = part("xlr_ground.part")
+  use push = part("xlr_push.part")
+  use latch = part("xlr_latch.part")
+  // 原点は中央の軸の真下、パネル側の先端、基板面
+  frame seat = place(origin: [0, 0, 13], z: [0, 0, 1], x: [1, 0, 0])
+  joint placed_body = fixed(seat, body.o, same_way: true)
+  joint a = fixed(body.o, pin1.o, same_way: true)
+  joint b = fixed(body.o, pin2.o, same_way: true)
+  joint c = fixed(body.o, pin3.o, same_way: true)
+  joint d = fixed(body.o, ground.o, same_way: true)
+  joint e = fixed(body.o, push.o, same_way: true)
+  joint f = fixed(body.o, latch.o, same_way: true)
+}

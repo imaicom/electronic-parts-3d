@@ -1,0 +1,11 @@
+partdown 2
+assembly "パネル用押しボタンスイッチ PS21B-3 赤" {
+  param panel: length = 1.5 in 0.5..5 "取り付ける板の厚さ"
+  use body = part("ps21_body.part")
+  use button = part("ps21_button.part")
+  use terms = part("ps21_terms.part")
+  use nut = part("ps21_nut.part", panel: panel)
+  joint j1 = fixed(body.o, button.o, same_way: true)
+  joint j2 = fixed(body.o, terms.o, same_way: true)
+  joint j3 = fixed(body.o, nut.o, same_way: true)
+}

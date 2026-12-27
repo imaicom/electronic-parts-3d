@@ -1,0 +1,14 @@
+partdown 2
+part "ヘッダーの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  param x: length = 12.7 in -13..13 "列の位置"
+  // rough: 高さ2.54は一般的なピンヘッダーの寸法
+  sketch plan on xy(-2.54) {
+    row_plan = repeat(polygon([[-1.24, -0.65], [-0.65, -1.27], [0.65, -1.27], [1.24, -0.65], [1.24, 0.65], [0.65, 1.27], [-0.65, 1.27], [-1.24, 0.65]]), at: row(from: [x, -22.84], to: [x, 22.88], count: 19)) + rect(1.2, 45.72, center: [x, 0.02])
+    outline = row_plan - repeat(rect(0.66, 0.66), at: row(from: [x, -22.84], to: [x, 22.88], count: 19))
+  }
+  strip = extrude(plan, 2.54)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

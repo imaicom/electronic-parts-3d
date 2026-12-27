@@ -1,0 +1,12 @@
+partdown 2
+part "PCA9306" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // XQFN8 (SOT902-2) の標準寸法 1.6×1.6×0.5。足のない形。位置は写真から採寸
+  sketch p0 on xy(1) { r = rect(1.6, 1.6, center: [0, -0.95]) }
+  b0 = extrude(p0, 0.5)
+  sketch dot_plan on xy(1.5) { d = circle(d: 0.3, center: [-0.45, -0.5]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

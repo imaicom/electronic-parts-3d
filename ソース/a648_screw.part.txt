@@ -1,0 +1,12 @@
+partdown 2
+part "止めねじ" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#8d9094"
+  made by turn
+  // M3 とみた推定。軸を押さえる手前で止めてある
+  sketch plan on yz(3.3) { s = circle(d: 2.9, center: [0, 6]) - rect(0.5, 4, center: [0, 6]) }
+  slotted = extrude(plan, 3)
+  sketch core on yz(3.3) { s = circle(d: 2.9, center: [0, 6]) }
+  core_part = extrude(core, 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,8 @@
+partdown 2
+assembly "ロータリーDIPスイッチ 10ポジション 軸付き ERD210RSZ" {
+  use body = part("erd_body.part", hole: 4)
+  use pins = part("erd_pins.part")
+  use rotor = part("erd_shaft.part")
+  joint j1 = fixed(body.o, pins.o, same_way: true)
+  joint turn = revolute(body.o, rotor.o, same_way: true, limit: 0..324 deg, at: 0 deg)
+}

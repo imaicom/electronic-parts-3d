@@ -1,0 +1,12 @@
+partdown 2
+part "端子2 (ばね)" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp then bend
+  // 前面から 7.8、幅 1、下へ 3.7 (図面)。板厚0.3とばねの長さは採寸・推定
+  sketch leg_plan on xy(4.3) { l = rect(1, 0.3, center: [0, 7.8]) }
+  leg = extrude(leg_plan, 8, down: true)
+  sketch leaf_plan on xy(4.25) { l = rect(4.2, 6, center: [0, 5.4]) }
+  leaf = extrude(leaf_plan, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

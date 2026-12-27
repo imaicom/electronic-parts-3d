@@ -1,0 +1,16 @@
+partdown 2
+assembly "キャラクター液晶 20文字×4行 SC2004CSWB-XA-GB-G" {
+  use pcb = part("sc20_pcb.part")
+  use lands = part("sc20_lands.part")
+  use bezel = part("sc20_bezel.part")
+  use light = part("sc20_light.part")
+  use glass = part("sc20_glass.part")
+  use cells = part("sc20_cells.part")
+  use cob = part("sc20_cob.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, bezel.o, same_way: true)
+  joint j3 = fixed(pcb.o, light.o, same_way: true)
+  joint j4 = fixed(pcb.o, glass.o, same_way: true)
+  joint j5 = fixed(pcb.o, cells.o, same_way: true)
+  joint j6 = fixed(pcb.o, cob.o, same_way: true)
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "つまみ CS-54" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中心。長さ26 が Y、幅11.55 が X、高さ10、溝 4×1 (図面)
+  // rough: 横から見た曲線は図から採寸。溝の深さ4.5 は推定
+  sketch side_plan on yz { s = polygon([[10.4, 0], [13, 3.8], [10.6, 8.9], [9.9, 9.7], [9, 10], [8.1, 9.75], [7.2, 9], [6, 7.7], [4.6, 6.6], [3, 5.85], [1.5, 5.55], [0.45, 5.5], [-0.45, 5.5], [-1.5, 5.55], [-3, 5.85], [-4.6, 6.6], [-6, 7.7], [-7.2, 9], [-8.1, 9.75], [-9, 10], [-9.9, 9.7], [-10.6, 8.9], [-13, 3.8], [-10.4, 0]]) }
+  body = extrude(side_plan, 11.35, both: true)
+  sketch groove_plan on xz { g = rect(12, 6, center: [0, 3]) - rect(10.75, 5.2, center: [0, 2.6]) }
+  line_groove = cut(groove_plan, depth: 0.9, both: true)
+  sketch slot_plan on xy(4.5) { s = rect(1, 4) }
+  slot = cut(slot_plan, depth: 4.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

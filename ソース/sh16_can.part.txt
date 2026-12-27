@@ -1,0 +1,10 @@
+partdown 2
+part "金属カバー" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by stamp
+  // 原点は軸の中心と取付面。φ17、取付面の後ろ 9.3 (図面)。板厚は推定
+  sketch can_half on xz { r = polygon([[0, -9.3], [7.9, -9.3], [8.5, -8.7], [8.5, -3.1], [8.1, -3.1], [8.1, -8.5], [7.7, -8.9], [0, -8.9]]) }
+  can = revolve(can_half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

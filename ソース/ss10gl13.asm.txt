@@ -1,0 +1,16 @@
+partdown 2
+assembly "マイクロスイッチ SS-10GL13" {
+  use body = part("ss_body.part")
+  use dot = part("ss_dot.part")
+  use button = part("ss_button.part")
+  use lever = part("ss_lever.part")
+  use com = part("ss_term.part", x: -8.25)
+  use no = part("ss_term.part", x: 0.55)
+  use nc = part("ss_term.part", x: 7.85)
+  joint j1 = fixed(body.o, dot.o, same_way: true)
+  joint j2 = fixed(body.o, button.o, same_way: true)
+  joint j3 = fixed(body.o, lever.o, same_way: true)
+  joint j4 = fixed(body.o, com.o, same_way: true)
+  joint j5 = fixed(body.o, no.o, same_way: true)
+  joint j6 = fixed(body.o, nc.o, same_way: true)
+}

@@ -1,0 +1,22 @@
+partdown 2
+part "ケース 18650x1本 表面実装 BHC-18650-3-SMT" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。77 x 21 x 20.3、端の板 3、側壁の高さ 13、切り欠き 10.5 
+  sketch plan on yz(-35.6) { outline = polygon([[-10.5, 0], [10.5, 0], [10.5, 20.3], [-10.5, 20.3]], corner: [0.4, 0.4, 1.9, 1.9]) }
+  block = extrude(plan, 71.2)
+  sketch room_plan0 on yz(35.5) { r = polygon([[-9.65, 21.3], [-9.65, 1], [9.65, 1], [9.65, 21.3]]) }
+  room0 = cut(room_plan0, depth: 71)
+  sketch low_a on xz(21) { l = polygon([[-35.8, 21.3], [-35.8, 10.5], [-12, 10.5], [-12, 13], [12, 13], [12, 10.5], [35.8, 10.5], [35.8, 21.3]]) }
+  lowa = cut(low_a, depth: 42)
+  sketch end_a on yz(-38.5) { outline = polygon([[-10.5, 0], [10.5, 0], [10.5, 20.3], [-10.5, 20.3]], corner: [0.4, 0.4, 2, 2]) }
+  enda = extrude(end_a, 3)
+  sketch end_b on yz(35.5) { outline = polygon([[-10.5, 0], [10.5, 0], [10.5, 20.3], [-10.5, 20.3]], corner: [0.4, 0.4, 2, 2]) }
+  endb = extrude(end_b, 3)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 2.5), at: [[-27, 0], [27, 0]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  sketch slot_plan0 on xy(1) { s = rect(30, 7, center: [0, 0], corner: 0.6) }
+  slot0 = cut(slot_plan0, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

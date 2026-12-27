@@ -1,0 +1,12 @@
+partdown 2
+part "金属の枠" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // 板厚0.35と下端の形は採寸
+  sketch u_plan on yz(-5.05) { u = polygon([[-3.43, -7.5], [-3.08, -7.5], [-3.08, -0.4], [3.08, -0.4], [3.08, -7.5], [3.43, -7.5], [3.43, 0], [-3.43, 0]]) }
+  u = extrude(u_plan, 10.1)
+  sketch hole_plan on xy { h = circle(d: 4.4) }
+  opening = cut(hole_plan, depth: 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

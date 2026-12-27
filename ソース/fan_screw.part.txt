@@ -1,0 +1,11 @@
+partdown 2
+part "ねじ" {
+  material "1018 steel"
+  color "#d5d8db"
+  made by turn then thread
+  sketch half on xz { s = polygon([[0, 4.03], [1, 4.03], [0.8, 4.4], [0, 4.45]]) }
+  head = revolve(half, axis: y)
+  sketch rod_plan on xy(1.2) { rod = circle(d: 1.05) }
+  rod = extrude(rod_plan, 2.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

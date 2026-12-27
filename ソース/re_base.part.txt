@@ -1,0 +1,37 @@
+partdown 2
+part "樹脂ベース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#dcd8c8"
+  made by injection_mold
+  param left: length = 6.5 in 6..7 "左端まで (図面 6.5)"
+  param right: length = 7.27 in 7..7.5 "右端まで (図面 7.3)"
+  sketch plan on xy(0.16) { outline = polygon([[-left, -5.4], [right, -5.4], [right, 5.4], [-left, 5.4]], corner: 0.3) }
+  block = extrude(plan, 5.94)
+  top_edges = chamfer(edges(block.top, block.sides), 0.15)
+  // 四隅の足は基板に接する
+  sketch feet_plan on xy { feet = repeat(rect(0.8, 0.8), at: [[-6.0, -4.9], [-6.0, 4.9], [6.77, -4.9], [6.77, 4.9]]) }
+  feet = extrude(feet_plan, 0.5)
+  // 位置決めボス (図面 φ2, φ1.5, 間隔4.5, 突出1.15)
+  sketch pegs_plan on xy(-1.15) {
+    big = circle(d: 2)
+    small = circle(d: 1.5, center: [-4.5, 0])
+  }
+  pegs = extrude(pegs_plan, 1.5)
+  peg_rims = chamfer(edges(pegs.start, pegs.sides), 0.12)
+  // rough: 内部のくぼみは推定 (図面は外形のみ)
+  sketch well_plan on xy(6.1) { well = circle(d: 9.9) }
+  well = cut(well_plan, depth: 3.5)
+  sketch core_plan on xy(6.1) { core = circle(d: 3) }
+  core = cut(core_plan, depth: 5.7)
+  // 左右の端子が出る溝
+  sketch slot_l on xz { slots = rect(1.4, 0.21, center: [-left + 0.3, 3.15]) }
+  slots_l0 = cut(slot_l, depth: 0.86, both: true)
+  slots_l1 = repeat(slots_l0, at: [[0, 0, 0], [0, 2.5, 0], [0, -2.5, 0]])
+  sketch slot_r on xz(2.5) { slots = rect(1.4, 0.26, center: [right - 0.3, 1.5]) }
+  slots_r0 = cut(slot_r, depth: 0.86, both: true)
+  slots_r1 = repeat(slots_r0, at: [[0, 0, 0], [0, 5, 0]])
+  // 右端の切欠き。深さは推定
+  sketch notch_plan on xy(6.1) { notch = rect(1, 4, center: [6.9, 0]) }
+  notch = cut(notch_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

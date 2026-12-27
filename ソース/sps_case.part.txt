@@ -1,0 +1,19 @@
+partdown 2
+part "ケース" {
+  material "ABS"
+  color "#e9e9e6"
+  made by injection_mold
+  // 原点は本体の中央、取付面。64 x 12.8 x 12.8、耳の厚さ 3.6、穴の間隔 52.6 (図面)。上の箱の長さ 43.4 は採寸
+  param pitch: length = 52.6 in 52..53 "取付穴の間隔 (図面)"
+  sketch base_plan on xy { base = rect(64, 12.8, corner: 0.8) }
+  base = extrude(base_plan, 3.6)
+  sketch box_plan on xy(3) { box = rect(43.4, 12.8, corner: 0.8) }
+  box = extrude(box_plan, 9.8)
+  rims = fillet(edges(box.end), 0.8)
+  // rough: 穴の径と座は図と写真から採寸
+  sketch hole_plan on xy(3.6) { h = circle(d: 3.6, center: [-pitch / 2, 0]) + circle(d: 3.6, center: [pitch / 2, 0]) }
+  mounts = cut(hole_plan, depth: 3.6)
+  sketch seat_plan on xy(3.6) { h = circle(d: 6.4, center: [-pitch / 2, 0]) + circle(d: 6.4, center: [pitch / 2, 0]) }
+  seats = cut(seat_plan, depth: 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

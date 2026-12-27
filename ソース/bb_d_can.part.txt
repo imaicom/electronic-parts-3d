@@ -1,0 +1,12 @@
+partdown 2
+part "単1電池 (金属)" {
+  material "電池" (density: 0.0028 g/mm3)
+  color "#d0d3d6"
+  made by "deep drawing"
+  // 大きさの目安。最大 φ34.2 x 61.5
+  sketch plan on xy(-30.75) { c = circle(d: 33.7) }
+  can = extrude(plan, 60)
+  sketch nub_plan on xy(29.15) { n = circle(d: 9.5) }
+  nub = extrude(nub_plan, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

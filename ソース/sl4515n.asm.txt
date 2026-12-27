@@ -1,0 +1,10 @@
+partdown 2
+assembly "スライドボリューム B10kΩ SL4515N-B103L15CM" {
+  use frame = part("sl45_frame.part")
+  use board = part("sl45_board.part")
+  use pins = part("sl45_pins.part")
+  use lever = part("sl45_lever.part")
+  joint j1 = fixed(frame.o, board.o, same_way: true)
+  joint j2 = fixed(frame.o, pins.o, same_way: true)
+  joint slide = prismatic(frame.x, lever.x, same_way: true, limit: -22.5..22.5 mm, at: -10 mm)
+}

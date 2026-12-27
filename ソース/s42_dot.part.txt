@@ -1,0 +1,10 @@
+partdown 2
+part "白い点" {
+  material "Paint" (density: 0.0012 g/mm3)
+  color "#f2f2ee"
+  made by paint
+  // φ1 (図面)
+  sketch plan on xy(18.2) { d = circle(d: 1, center: [3.6, 0]) }
+  dot = extrude(plan, 0.35)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

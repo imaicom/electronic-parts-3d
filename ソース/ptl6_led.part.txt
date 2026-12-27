@@ -1,0 +1,10 @@
+partdown 2
+part "赤色LEDの窓" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#ff4a1c"
+  made by cast
+  // 位置と大きさは図と商品写真から採寸
+  sketch plan on xz { w = rect(3.2, 3, center: [0, 12.7]) }
+  window = extrude(plan, 2.05, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,8 @@
+partdown 2
+assembly "表面実装用USBコネクター microBメス ZX62-B-5PA(33)" {
+  use shell = part("uz_shell.part")
+  use house = part("uz_house.part")
+  use pin = part("uz_pin.part")
+  joint j1 = fixed(shell.o, house.o, same_way: true)
+  joint j2 = fixed(shell.o, pin.o, same_way: true)
+}

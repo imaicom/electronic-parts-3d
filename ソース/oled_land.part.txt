@@ -1,0 +1,12 @@
+partdown 2
+part "取付穴のランド" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#cfd2d5"
+  made by "etch"
+  param x: length = 10.25 in -10.25..10.25 "位置"
+  param y: length = 11.5 in -11.5..11.5 "位置"
+  // rough: 外径は写真からの推定
+  sketch plan on xy(1.2) { l = circle(d: 3.8, center: [x, y]) - circle(d: 2.8, center: [x, y]) }
+  land = extrude(plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

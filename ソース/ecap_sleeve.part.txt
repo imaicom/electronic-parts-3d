@@ -1,0 +1,19 @@
+partdown 2
+part "本体 (スリーブ)" {
+  material "Aluminium 1100" (density: 0.0016 g/mm3)
+  color "#1a1b20"
+  made by "impact extrusion" then "heat-shrink sleeving"
+  param dia: length = 6.3 in 4..18 "直径 φD (カタログの呼び)"
+  param len: length = 11 in 5..40 "長さ L (カタログの呼び)"
+  let r = dia / 2
+  // rough: 封口のくびれの位置と深さ、角の丸みは商品写真に合わせた推定
+  let zg = 0.2 * dia + 0.5
+  let gw = 0.05 * dia + 0.25
+  let gd = 0.035 * dia + 0.05
+  sketch half on xz { h = polygon([[0, 0.4], [0.36 * dia, 0.4], [0.36 * dia, 0], [r, 0], [r, zg - gw], [r - gd, zg], [r, zg + gw], [r, len], [0.4 * dia, len], [0.4 * dia, len - 0.3], [0, len - 0.3]], corner: [0, 0, 0, 0.05 * dia, 0.1, 0.1, 0.1, 0.05 * dia, 0, 0, 0]) }
+  can = revolve(half, axis: y)
+  // − 側の帯が入る浅い座
+  sketch band_plan on xy(zg + gw + 0.3) { band = (circle(d: dia + 2) - circle(r: r - 0.1)) & rect(dia, 0.5 * dia, center: [dia / 2, 0]) }
+  band = cut(band_plan, from: gw + zg + 0.3 - len + 0.08 * dia, depth: len - zg - gw - 0.3 - 0.08 * dia)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

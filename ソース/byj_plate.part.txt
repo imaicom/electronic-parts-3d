@@ -1,0 +1,19 @@
+partdown 2
+part "前の板" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp
+  param pitch: length = 35 in 34.8..35.2 "取付穴の間隔 (図面 35±0.2)"
+  // 耳 R3.5、穴 φ4.2 (図面)。板厚0.8は採寸。下の舌の大きさは商品写真から採寸
+  sketch plan on xy(-0.8) {
+    disc = circle(d: 28, center: [0, -8])
+    ears = rect(pitch, 7, center: [0, -8]) + circle(r: 3.5, center: [-pitch / 2, -8]) + circle(r: 3.5, center: [pitch / 2, -8])
+    tongue = rect(12.6, 9, center: [0, -19.1])
+    holes = circle(d: 4.2, center: [-pitch / 2, -8]) + circle(d: 4.2, center: [pitch / 2, -8])
+    outline = disc + ears + tongue - holes
+  }
+  plate = extrude(plan, 0.8)
+  // rough: 歯車の軸のかしめ跡。位置は写真から
+  pips = hole(plate.end, at: [[5.3, -2.7], [0, -8], [5.6, -8.5], [2.5, -12.6]], d: 1, depth: 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

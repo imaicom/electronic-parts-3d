@@ -1,0 +1,16 @@
+partdown 2
+assembly "スライドスイッチ SS12D01G4" {
+  use base = part("ssw_base.part")
+  use shell = part("ssw_frame.part")
+  use t1 = part("ssw_term.part", x: -2.5)
+  use t2 = part("ssw_term.part", x: 0)
+  use t3 = part("ssw_term.part", x: 2.5)
+  joint j1 = fixed(base.o, shell.o, same_way: true)
+  joint j2 = fixed(base.o, t1.o, same_way: true)
+  joint j3 = fixed(base.o, t2.o, same_way: true)
+  joint j4 = fixed(base.o, t3.o, same_way: true)
+  // 動く距離は 2 (図面)
+  use knob = part("ssw_knob.part")
+  frame rail = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint slide = prismatic(rail, knob.slide, same_way: true, limit: -1..1 mm, at: -1 mm)
+}

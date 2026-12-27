@@ -1,0 +1,16 @@
+partdown 2
+part "中のチップ" {
+  material "Silicon" (density: 0.00233 g/mm3)
+  color "#4a3a33"
+  made by "dicing"
+  param x: length = -0.25 in -2..2 "中心"
+  param y: length = -0.5 in -2..2 "中心"
+  param w: length = 0.9 in 0.1..1 "幅"
+  param l: length = 0.7 in 0.1..1 "奥行"
+  param z0: length = 0.8 in 0.2..1 "底の高さ"
+  param t: length = 0.15 in 0.05..0.2 "厚さ"
+  // rough: 位置と大きさは写真と図からの推定。見分けるための形
+  sketch plan on xy(z0) { c = rect(w, l, center: [x, y]) }
+  chip = extrude(plan, t)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,17 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#bf2a22"
+  made by cnc_router
+  // 原点は基板の中心、裏面。画面が +Z、ピンヘッダーが -Y。50x86x1.6 (図面)
+  sketch plan on xy { outline = rect(50, 86) }
+  board = extrude(plan, 1.6)
+  // 取付穴 φ3.2、間隔 44 x 76.08、上端と右端から 3.0 (図面)
+  mount = hole(board.end, at: [[-22, 40], [22, 40], [-22, -36.08], [22, -36.08]], d: 3.2)
+  // ピンの穴。J4 (SD用 4P) は空き穴。径は採寸
+  pins = hole(board.end, at: row(from: [-16.51, -41], to: [16.51, -41], count: 14), d: 1)
+  sd_pins = hole(board.end, at: row(from: [-3.81, 40], to: [3.81, 40], count: 4), d: 1)
+  // 液晶の位置決めの切欠き。採寸
+  pegs = hole(board.end, at: [[-24.45, 36.15], [24.45, 36.15], [-24.45, -32.1], [24.45, -32.1]], d: 1.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

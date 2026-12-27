@@ -1,0 +1,12 @@
+partdown 2
+part "足" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // 0.7×0.3、前後の間隔4.5、先は下の面から3.5、いちばん広い所の幅7.9 (図面)
+  sketch side_plan on xz { a = stroke([[3.25, 0.9], [3.25, 0], [3.8, -1.8], [3.25, -3.5]], width: 0.3) + stroke([[-3.25, 0.9], [-3.25, 0], [-3.8, -1.8], [-3.25, -3.5]], width: 0.3) }
+  long = extrude(side_plan, 5.2, both: true)
+  sketch gap_plan on yz(5) { g = rect(3.8, 8, center: [0, -1]) }
+  gap = cut(gap_plan, depth: 10)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

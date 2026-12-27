@@ -1,0 +1,12 @@
+partdown 2
+part "マイナス側のばね" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by "wire forming"
+  // 電池の向きに沿った座標。原点は部屋の中央
+  sketch plate_plan on xy(25.7) { p = rect(8, 8.6, corner: 0.8) }
+  plate = extrude(plate_plan, 0.3)
+  // 線の太さ 0.6 は姉妹品 BH-431-1A の図面。電池で縮んだ長さ
+  coil = tube(along: helix(d: 6.4, pitch: 1.15, turns: 4.5, about: place(origin: [0, 0, 20.25], z: [0, 0, 1], x: [1, 0, 0])), d: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,9 @@
+partdown 2
+part "単3電池 (外装)" {
+  material "PET" (density: 0.00138 g/mm3)
+  color "#3d7f63"
+  made by "shrink sleeve"
+  sketch plan on xy(-24.8) { s = circle(d: 14.5) - circle(d: 14) }
+  sleeve = extrude(plan, 48.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

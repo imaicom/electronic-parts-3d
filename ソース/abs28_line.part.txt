@@ -1,0 +1,10 @@
+partdown 2
+part "指示線" {
+  material "Paint" (density: 0.0012 g/mm3)
+  color "#f2f2ee"
+  made by paint
+  // 幅1、長さ4 の白い線 (図面)
+  sketch plan on xy(15.45) { l = rect(1, 4, center: [0, -4.6]) }
+  line = extrude(plan, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

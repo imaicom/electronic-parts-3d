@@ -1,0 +1,10 @@
+partdown 2
+assembly "3.5mmステレオミニジャック ST-005-G" {
+  use body = part("st5_body.part")
+  use sleeve = part("st5_cover.part")
+  use sig_a = part("st5_term.part", side: 1)
+  use sig_b = part("st5_term.part", side: -1)
+  joint j1 = fixed(body.o, sleeve.o, same_way: true)
+  joint j2 = fixed(body.o, sig_a.o, same_way: true)
+  joint j3 = fixed(body.o, sig_b.o, same_way: true)
+}

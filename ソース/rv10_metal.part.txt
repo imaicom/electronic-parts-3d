@@ -1,0 +1,12 @@
+partdown 2
+part "金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by stamp then bend
+  // 固定の足2本 間隔10.0、幅1.0、厚さ0.3、長さ2.5、軸から2.5 (図面)。板の形は図から採寸
+  sketch plan on xy { b = circle(r: 4.4) + rect(10.3, 1.6, center: [0, 2.5]) }
+  plate = extrude(plan, 0.4)
+  sketch leg_plan on xy { l = repeat(rect(0.3, 1), at: [[-5, 2.5], [5, 2.5]]) }
+  legs = extrude(leg_plan, 2.5, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "micro USB" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp then bend
+  // 幅 7.45、前へ 0.94 出る (図から採寸)。高さ2.6は推定
+  sketch plan on xz(25.07) { s = polygon([[-3.7, 4.2], [3.7, 4.2], [3.7, 2.6], [2.9, 1.6], [-2.9, 1.6], [-3.7, 2.6]], corner: 0.3) }
+  shell = extrude(plan, 6.6, down: true)
+  sketch mouth_plan on xz(25.07) { s = polygon([[-3.4, 3.9], [3.4, 3.9], [3.4, 2.72], [2.78, 1.9], [-2.78, 1.9], [-3.4, 2.72]]) }
+  mouth = cut(mouth_plan, depth: 5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

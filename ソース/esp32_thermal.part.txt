@@ -1,0 +1,10 @@
+partdown 2
+part "放熱パッド" {
+  material "360 brass"
+  color "#cfae62"
+  made by "etching"
+  // 0.9角が3×3、間隔0.5 (図面)
+  sketch plan on xy { outline = rect(0.9, 0.9) }
+  pad = extrude(plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

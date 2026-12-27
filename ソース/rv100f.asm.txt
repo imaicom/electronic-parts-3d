@@ -1,0 +1,12 @@
+partdown 2
+assembly "円盤型ボリューム 10kΩB RV100F-30-6K3B-B10K-B301" {
+  use metal = part("rv10_metal.part")
+  use base = part("rv10_base.part")
+  use terms = part("rv10_terms.part")
+  use pin = part("rv10_pin.part")
+  use disc = part("rv10_disc.part")
+  joint j1 = fixed(metal.o, base.o, same_way: true)
+  joint j2 = fixed(metal.o, terms.o, same_way: true)
+  joint j3 = fixed(metal.o, pin.o, same_way: true)
+  joint turn = revolute(metal.o, disc.o, same_way: true, limit: -135..135 deg, at: 0 deg)
+}

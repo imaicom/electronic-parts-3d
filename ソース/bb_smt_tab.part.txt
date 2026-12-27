@@ -1,0 +1,10 @@
+partdown 2
+part "表面実装の端子" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp
+  // 大きさは写真からの推定
+  sketch plan on xy { p = rect(3.5, 5, center: [1.75, 0]) }
+  tab = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

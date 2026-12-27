@@ -1,0 +1,24 @@
+partdown 2
+part "ケース 単5x2本 リード線 BH-521A" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。38 x 27.6 x 14、端の板 2、側壁の高さ 13、切り欠き 9.8 
+  sketch plan on yz(-17.1) { outline = polygon([[-13.8, 0], [13.8, 0], [13.8, 14], [-13.8, 14]], corner: [0.4, 0.4, 3, 3]) }
+  block = extrude(plan, 34.2)
+  sketch room_plan0 on yz(17) { r = polygon([[-13, 15], [-13, 1], [-0.35, 1], [-0.35, 6], [0.35, 6], [0.35, 1], [13, 1], [13, 15]]) }
+  room0 = cut(room_plan0, depth: 34)
+  sketch low_a on xz(27.6) { l = polygon([[-17.3, 15], [-17.3, 13], [-4.4, 13], [-4.4, 9.8], [4.4, 9.8], [4.4, 13], [17.3, 13], [17.3, 15]]) }
+  lowa = cut(low_a, depth: 55.2)
+  sketch end_a on yz(-19) { outline = polygon([[-13.8, 0], [13.8, 0], [13.8, 14], [-13.8, 14]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(17) { outline = polygon([[-13.8, 0], [13.8, 0], [13.8, 14], [-13.8, 14]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  endb = extrude(end_b, 2)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 2.3), at: [[-7.4, -4], [-7.4, 4], [7.4, -4], [7.4, 4]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  sketch exit_plan0 on yz(19.01) { w = circle(d: 1.5, center: [2.4, 2.6]) }
+  exit0 = cut(exit_plan0, depth: 2.02)
+  sketch exit_plan1 on yz(19.01) { w = circle(d: 1.5, center: [-2.4, 2.6]) }
+  exit1 = cut(exit_plan1, depth: 2.02)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

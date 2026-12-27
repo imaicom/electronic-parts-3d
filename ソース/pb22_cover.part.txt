@@ -1,0 +1,15 @@
+partdown 2
+part "上のふた" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 高さ5の上側1と、前後へ下りる爪。穴は軸の大きさに 0.1 を足した
+  sketch plan on xy(4) { p = rect(5.8, 5.8) - rect(3.1, 3.8) }
+  top = extrude(plan, 1)
+  rim = fillet(edges(top.end), 0.3)
+  sketch front_plan on xz(2.55) { s = rect(3.2, 3.8, center: [0, 2.2]) }
+  front_leg = extrude(front_plan, 0.35)
+  sketch back_plan on xz(-2.9) { s = rect(3.2, 3.8, center: [0, 2.2]) }
+  back_leg = extrude(back_plan, 0.35)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "取付金具とねじ" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by turn
+  // ねじ M7×0.75 長さ6.5、廻り止め 2.8×1.2 高さ2 中心から7.8 (図面)。金具の形は図から採寸。ねじ山は輪で簡略化
+  sketch plate_plan on xy(-1.8) { p = (circle(r: 8.3) & rect(17, 12.4, center: [0, 2.2])) - circle(r: 2.6) }
+  plate = extrude(plate_plan, 1.8)
+  sketch bush_half on xz { r = polygon([[2.6, -1.8], [3.2, -1.8], [3.27, 0], [3.5, 0.6], [3.27, 0.975], [3.5, 1.35], [3.27, 1.725], [3.5, 2.1], [3.27, 2.475], [3.5, 2.85], [3.27, 3.225], [3.5, 3.6], [3.27, 3.975], [3.5, 4.35], [3.27, 4.725], [3.5, 5.1], [3.27, 5.475], [3.5, 5.85], [3.27, 6.225], [3.27, 6.5], [2.6, 6.5]]) }
+  bush = revolve(bush_half, axis: y)
+
+  sketch tab_plan on xy(-1.8) { t = rect(2.8, 1.2, center: [0, 7.8]) }
+  tab = extrude(tab_plan, 3.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

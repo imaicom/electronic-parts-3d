@@ -1,0 +1,10 @@
+partdown 2
+part "制御ICの樹脂" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#0c0c0e"
+  made by cast
+  // 黒い樹脂の範囲は図のハッチング部。厚さは推定
+  sketch plan on xy(4.4) { c = rect(41.2, 5.4, center: [0, -7.1]) }
+  coat = extrude(plan, 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

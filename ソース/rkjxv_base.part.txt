@@ -1,0 +1,24 @@
+partdown 2
+part "樹脂ベース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#484b51"
+  made by injection_mold
+  sketch plan on xy { outline = rect(12.05, 12.05) }
+  block = extrude(plan, 10.6)
+  // rough: 内部は、レバーと受けが動く空間だけ
+  sketch room_plan on block.top { room = circle(d: 11.5) }
+  room = cut(room_plan, depth: 9.6)
+  // 位置決めボス 2本。間隔8.6、突出0.75 (図面)
+  sketch boss_plan on xy(-0.75) { bosses = repeat(circle(d: 1.5), at: [[-4.3, 0], [4.3, 0]]) }
+  bosses = extrude(boss_plan, 1)
+  // 受けの軸が入る穴。高さ5.9は図から採寸
+  sketch axle_x on yz { axle = circle(d: 2, center: [0, 5.9]) }
+  axle_x_holes = cut(axle_x)
+  sketch axle_y on xz { axle = circle(d: 2, center: [0, 5.9]) }
+  axle_y_holes = cut(axle_y)
+  frame tilt_y = place(origin: [0, 0, 5.9], z: [1, 0, 0], x: [0, 1, 0])
+  frame tilt_x = place(origin: [0, 0, 5.9], z: [0, 1, 0], x: [1, 0, 0])
+  frame vr1 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame vr2 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,8 @@
+partdown 2
+assembly "基板取付用USBコネクター Bメス 5075BR-04-WH" {
+  use shell = part("ub_shell.part")
+  use house = part("ub_house.part")
+  use pin = part("ub_pin.part")
+  joint j1 = fixed(shell.o, house.o, same_way: true)
+  joint j2 = fixed(shell.o, pin.o, same_way: true)
+}

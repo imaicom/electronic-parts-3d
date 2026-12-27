@@ -1,0 +1,10 @@
+partdown 2
+assembly "赤色7セグメントLED C-551SRD-NW B/W" {
+  use body = part("c551srd_body.part")
+  use face = part("c551srd_face.part")
+  use seg = part("c551srd_seg.part")
+  use pins = part("c551srd_pins.part")
+  joint j1 = fixed(body.o, face.o, same_way: true)
+  joint j2 = fixed(body.o, seg.o, same_way: true)
+  joint j3 = fixed(body.o, pins.o, same_way: true)
+}

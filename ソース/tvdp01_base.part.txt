@@ -1,0 +1,25 @@
+partdown 2
+part "樹脂ベース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#222327"
+  made by injection_mold
+  param size: length = 6 in 5.9..6.1 "幅と奥行 (図面 6.0±0.1)"
+  // 本体。下の0.5は四隅の足
+  sketch plan on xy(0.5) { outline = rect(size, size, corner: 0.3) }
+  block = extrude(plan, 2.68)
+  sketch feet_plan on xy { feet = repeat(rect(1.9, 1.6), at: [[-1.95, -2.1], [1.95, -2.1], [-1.95, 2.1], [1.95, 2.1]]) }
+  feet = extrude(feet_plan, 0.6)
+  // 金属カバーを留めるかしめ (径と高さは図から採寸)
+  sketch post_plan on xy(3.1) { posts = repeat(circle(d: 1), at: [[-2.18, -2.18], [2.18, -2.18], [-2.18, 2.18], [2.18, 2.18]]) }
+  posts = extrude(post_plan, 0.5)
+  sketch head_plan on xy(3.5) { heads = repeat(circle(d: 1.25), at: [[-2.18, -2.18], [2.18, -2.18], [-2.18, 2.18], [2.18, 2.18]]) }
+  heads = extrude(head_plan, 0.4)
+  head_round = fillet(edges(heads.end), 0.25)
+  // 軸の台座。金属カバーの丸窓から出る
+  sketch collar_plan on block.top { collar = circle(d: 3.44) }
+  collar = extrude(collar_plan, 1.12)
+  // rough: 内部の接点とばねは省略。軸が入る穴だけ
+  sketch well_plan on collar.end { well = rect(1.7, 1.7) }
+  well = cut(well_plan, depth: 1.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

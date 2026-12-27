@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // 本体の後ろへ8 (図面)、頭の幅2.4、長さ3.6 の輪、首の幅1.2 (図面)。並ぶ円の半径は図から採寸
+  param r: length = 10 in 3..11 "中心からの距離"
+  param a: angle = 0 deg in 0..360 deg "向き"
+  sketch plan on yz(r) { t = rect(1.2, 4.8, center: [0, -14.9]) + rect(2.4, 3.6, center: [0, -18.7], corner: 1) - rect(1.2, 2.2, center: [0, -18.7], corner: 0.55) }
+  term = extrude(plan, 0.5, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [cos(a), 0 - sin(a), 0])
+}

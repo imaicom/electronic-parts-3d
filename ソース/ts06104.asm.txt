@@ -1,0 +1,10 @@
+partdown 2
+assembly "タクトスイッチ 6mm角 表面実装 高さ4.3mm TS-06104" {
+  use base = part("ts61_base.part")
+  use cover = part("ts61_cover.part")
+  use stem = part("ts61_stem.part")
+  use legs = part("ts61_legs.part")
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, stem.o, same_way: true)
+  joint j3 = fixed(base.o, legs.o, same_way: true)
+}

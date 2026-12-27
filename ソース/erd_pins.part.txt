@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // 6本、ピッチ2.54、列の間7.62、幅0.6、厚さ0.25、長さ3.5 (図面)。くの字の曲がりは採寸
+  sketch side_plan on xz { a = stroke([[3.81, 0.4], [3.81, -0.4], [4.2, -1.7], [3.75, -3.4]], width: 0.25) + stroke([[-3.81, 0.4], [-3.81, -0.4], [-4.2, -1.7], [-3.75, -3.4]], width: 0.25) }
+  long = extrude(side_plan, 5.68, both: true)
+  sketch gap_plan on yz(5) { g = repeat(rect(1.94, 8), at: [[-1.27, -1], [1.27, -1]]) }
+  gap = cut(gap_plan, depth: 10)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "フレキ" {
+  material "Polyimide" (density: 0.00142 g/mm3)
+  color "#1a1a1c"
+  made by "etch"
+  // rough: 形、幅、裏へ回る長さは図から採寸
+  sketch side on yz { p = polygon([[-6, 2.05], [-8.6, 2.05], [-11.55, 1.5], [-11.55, 0], [-4.5, 0], [-4.5, -0.15], [-11.7, -0.15], [-11.7, 1.6], [-8.6, 2.2], [-6, 2.2]]) }
+  flex = extrude(side, 8.5, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

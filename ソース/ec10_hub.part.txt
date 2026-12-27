@@ -1,0 +1,15 @@
+partdown 2
+part "回る筒" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#2a2b2e"
+  made by injection_mold
+  // 外径 2.98、六角穴 対辺1.73 深さ1.7、その先は φ2.2 (図面)。長さ4.2 は図から採寸。3度の傾きは省略
+  sketch plan on xz { h = circle(d: 2.98, center: [0, 9]) }
+  tube = extrude(plan, 6.8, both: true)
+  sketch hex_plan on xz { h = polygon([[0.999, 9], [0.499, 9.865], [-0.499, 9.865], [-0.999, 9], [-0.499, 8.135], [0.499, 8.135]]) }
+  hex = cut(hex_plan, depth: 10, both: true)
+  sketch trim_plan on xy(20) { t = rect(20, 6, center: [0, -3.8]) }
+  trim = cut(trim_plan, depth: 20)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame a = place(origin: [0, 0, 9], z: [0, 1, 0], x: [1, 0, 0])
+}

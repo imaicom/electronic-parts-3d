@@ -1,0 +1,19 @@
+partdown 2
+part "樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1f2124"
+  made by injection_mold
+  // 舌 6.69 x 0.70、先端は口から 0.35、根元の厚い所 1.20 (図面)
+  sketch tongue_plan on xz(-0.35) { t = rect(6.69, 0.7, center: [0, 1.68], corner: 0.2) }
+  tongue = extrude(tongue_plan, 5, down: true)
+  sketch root_plan on xz(-3.3) { r = rect(6.69, 1.2, center: [0, 1.68]) }
+  root = extrude(root_plan, 2, down: true)
+  sketch block_plan on xz(-4.8) { b = rect(8.34, 2.56, center: [0, 1.68], corner: 1.27) }
+  block = extrude(block_plan, 2.55, down: true)
+  sketch floor_plan on xy(0.1) { f = rect(7.2, 1.49, center: [0, 6.605]) }
+  floor = extrude(floor_plan, 1)
+  // 位置決め φ0.50、間隔 5.78、前から 6.28 (図面)。長さは採寸
+  sketch peg_plan on xy(0.5) { p = circle(d: 0.5, center: [-2.89, 6.28]) + circle(d: 0.5, center: [2.89, 6.28]) }
+  pegs = extrude(peg_plan, 1.2, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "板ばねの接点" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp then bend
+  // 厚さ0.3 (図面)。曲がり方と幅は推定。原点は壁の面、+Z が電池の側
+  sketch side on xz { s = stroke([[-5, 0.16], [-2.5, 0.16], [0, 1.65], [4, 0.16]], width: 0.3) }
+  leaf = extrude(side, 8, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

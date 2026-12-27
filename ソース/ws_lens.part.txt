@@ -1,0 +1,11 @@
+partdown 2
+part "透明樹脂" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#f0e7c0"
+  made by "dispensing"
+  sketch bowl on xz { h = polygon([[0, 0.8], [1.7, 0.8], [2, 1.6], [0, 1.6]]) }
+  lens = revolve(bowl, axis: y)
+  sketch chip_plan on xy(0.95) { chips = rect(0.9, 0.7, center: [-0.25, -0.5]) + repeat(rect(0.3, 0.3), at: [[-0.6, 0.6], [0, 0.75], [0.7, 0.4]]) }
+  chip_seats = cut(chip_plan, depth: 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

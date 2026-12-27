@@ -1,0 +1,18 @@
+partdown 2
+part "ケース CR2032x2個 ふた・スイッチ付き CH01-2032-AS" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。52 x 23.5、穴 φ1.6 とまわりの φ4.0 は端から 29.0、間隔 14.5 (図面)。高さの分け方は推定
+  sketch plan on xy { o = rect(40.25, 23.5, center: [5.875, 0], corner: 0.6) + circle(d: 23.5, center: [-14.25, 0]) }
+  block = extrude(plan, 4.4)
+  sketch room_plan on xy(4.4) { r = circle(d: 20.5, center: [-14.4, 0]) + circle(d: 20.5, center: [6.3, 0]) + rect(3, 8, center: [-4, 0]) + rect(6.6, 20.5, center: [21.2, 0]) }
+  room = cut(room_plan, depth: 3.7)
+  sketch hole_plan on xy(4.4) { h = repeat(circle(d: 1.6), at: [[-3, 7.25], [-3, -7.25]]) }
+  holes = cut(hole_plan, depth: 5)
+  sketch cb_plan on xy(4.4) { h = repeat(circle(d: 4), at: [[-3, 7.25], [-3, -7.25]]) }
+  cbore = cut(cb_plan, depth: 0.8)
+  sketch exit_plan on yz(26.01) { e = repeat(circle(d: 1.5), at: [[-6.4, 2.3], [-8.2, 2.3]]) + rect(4.6, 1.8, center: [2.5, 2.5]) }
+  exits = cut(exit_plan, depth: 1.52)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

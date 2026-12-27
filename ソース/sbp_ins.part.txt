@@ -1,0 +1,10 @@
+partdown 2
+part "ピンの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1d1e20"
+  made by injection_mold
+  // rough: L形ピンヘッダ。基板の裏側の面に沿わせた概略
+  sketch plan on xy(-2.6) { i = (rect(7.62, 2.5, center: [0, 0.8])) - rect(0.64, 0.64, center: [-2.54, 1.27]) - rect(0.64, 0.64, center: [0, 1.27]) - rect(0.64, 0.64, center: [2.54, 1.27]) }
+  ins = extrude(plan, 2.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

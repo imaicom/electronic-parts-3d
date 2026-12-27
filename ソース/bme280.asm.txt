@@ -1,0 +1,20 @@
+partdown 2
+assembly "温湿度・気圧センサーモジュール AE-BME280" {
+  use pcb = part("bme_pcb.part")
+  use lands = part("bme_lands.part")
+  use ic = part("bme_ic.part")
+  use r = part("bme_r.part")
+  use re = part("bme_re.part")
+  use c = part("bme_c.part")
+  use ce = part("bme_ce.part")
+  use ins = part("bme_ins.part")
+  use pin = part("bme_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, r.o, same_way: true)
+  joint j4 = fixed(pcb.o, re.o, same_way: true)
+  joint j5 = fixed(pcb.o, c.o, same_way: true)
+  joint j6 = fixed(pcb.o, ce.o, same_way: true)
+  joint j7 = fixed(pcb.o, ins.o, same_way: true)
+  joint j8 = fixed(pcb.o, pin.o, same_way: true)
+}

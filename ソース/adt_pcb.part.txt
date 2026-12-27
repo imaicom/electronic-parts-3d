@@ -1,0 +1,10 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1f8a45"
+  made by route then drill
+  // 原点は基板の中心、裏の面。15×11、端子穴 4-φ0.8 (図面)。穴の位置は図から採寸、厚さは推定
+  sketch plan on xy { b = rect(15, 11, center: [0, 0]) - repeat(circle(d: 0.8), at: [[5.16, -3.81], [5.16, -1.27], [5.16, 1.27], [5.16, 3.81]]) }
+  board = extrude(plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

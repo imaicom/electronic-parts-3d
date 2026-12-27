@@ -1,0 +1,12 @@
+partdown 2
+part "つまみ" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#eceae4"
+  made by injection_mold
+  // 奥行1.9、基板から先まで6.6 (図面)。幅は図から採寸
+  param x: length = 0 in -4..4 "左右の位置"
+  sketch plan on xy(3.25) { k = rect(1.25, 1.9, center: [x, 0]) }
+  knob = extrude(plan, 3.35)
+  frame y = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

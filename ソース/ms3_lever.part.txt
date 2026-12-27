@@ -1,0 +1,10 @@
+partdown 2
+part "レバー" {
+  material "360 brass"
+  color "#c9ccd1"
+  made by turn
+  // 先端 φ2.54、ブッシュから 9.40 (図面)。根元の細さは採寸。中央 (OFF) の姿勢
+  sketch half on xz { r = path([0, 8.8], line([0.9, 8.8]), line([0.95, 14.2]), line([1.27, 22.36]), arc([0, 23.63], center: [0, 22.36], way: ccw)) }
+  lever = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

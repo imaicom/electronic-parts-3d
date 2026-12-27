@@ -1,0 +1,22 @@
+partdown 2
+part "樹脂 2mm 1x10" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は列の中央、基板面。図面 2209S
+  param poles: count = 10 in 2..40 "列の数"
+  param pitch: length = 2 "間隔 (図面)"
+  sketch plan on xy { outline = rect(poles * pitch + 0.5, 2.4) }
+  block = extrude(plan, 4.3)
+  // 差し込み口。口の広がりは推定
+  sketch mouth0 on xy(4.3) { m = repeat(rect(1.4, 1.4, center: [0, 0]), at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles)) }
+  mouths0 = cut(mouth0, depth: 0.45)
+  sketch hole0 on xy(4.3) { m = repeat(rect(0.7, 0.7, center: [0, 0]), at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles)) }
+  holes0 = cut(hole0, depth: 2.90)
+  slots0 = hole(block.start, at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles), d: 0.57, depth: 1.6)
+  frame pins0 = axis(slots0, at: block.start)
+  // 底の逃げ (採寸)
+  sketch relief_plan on xy { r = rect(poles * pitch + 2, 1.4) }
+  relief = cut(relief_plan, depth: 0.4, from: -0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

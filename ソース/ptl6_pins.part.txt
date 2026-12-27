@@ -1,0 +1,10 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // 穴 φ1.1 が6か所。−X 側に +Y から 2 / 1 / L / E (間隔2.5)、+X 側に 3 と B。間隔70.0、幅0.6、厚さ0.4、長さ3.5 (図面)
+  sketch plan on xy(-10.5) { p = repeat(rect(0.4, 0.6), at: [[-35, 3.75], [-35, 1.25], [-35, -1.25], [-35, -3.75], [35, 1.25], [35, -3.75]]) }
+  pins = extrude(plan, 3.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

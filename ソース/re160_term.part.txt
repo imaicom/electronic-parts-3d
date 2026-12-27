@@ -1,0 +1,11 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // 軸から10.5、ピッチ5、幅0.8、先は本体の下 3.1 (図面)。板厚は推定
+  param x: length = 0 in -5..5 "左右の位置"
+  sketch side_plan on yz(x) { s = polygon([[-9, -4.2], [-10.75, -4.2], [-10.75, -9.6], [-10.25, -9.6], [-10.25, -4.7], [-9, -4.7]]) }
+  pin = extrude(side_plan, 0.8, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

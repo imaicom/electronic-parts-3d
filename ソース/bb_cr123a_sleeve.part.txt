@@ -1,0 +1,9 @@
+partdown 2
+part "CR123A電池 (外装)" {
+  material "PET" (density: 0.00138 g/mm3)
+  color "#3f6f9c"
+  made by "shrink sleeve"
+  sketch plan on xy(-16.85) { s = circle(d: 17) - circle(d: 16.5) }
+  sleeve = extrude(plan, 32.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

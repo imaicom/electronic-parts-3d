@@ -1,0 +1,10 @@
+partdown 2
+assembly "つまみ 22mm K-90-S" {
+  use body = part("k90_body.part")
+  use line = part("k90_line.part")
+  use insert = part("k90_insert.part")
+  use screw = part("k90_screw.part")
+  joint j1 = fixed(body.o, line.o, same_way: true)
+  joint j2 = fixed(body.o, insert.o, same_way: true)
+  joint j3 = fixed(body.o, screw.o, same_way: true)
+}

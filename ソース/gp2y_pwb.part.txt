@@ -1,0 +1,13 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#cdbd84"
+  made by cnc_router
+  // 幅10.1、厚さ1.2、取付面から3.3 (図面)
+  sketch plan on xy(3.3) { outline = rect(10.1, 8.45, center: [0, -8.175]) }
+  board = extrude(plan, 1.2)
+  // コネクタのピン穴。口の面から6.25 (S3B-PH の図面)
+  pin_holes = hole(board.top, at: [[-2, -6.15], [0, -6.15], [2, -6.15]], d: 0.75)
+  frame seat = place(origin: [0, -6.15, 4.5], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

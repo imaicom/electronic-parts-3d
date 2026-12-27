@@ -1,0 +1,12 @@
+partdown 2
+part "半固定抵抗" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9cbcc"
+  made by stamp
+  // rough: 時間の調整用。3.2角、位置は写真から採寸
+  sketch plan on xz { v = rect(3.2, 3.4, center: [0, 8]) }
+  body = extrude(plan, 1.2, down: true)
+  sketch cross_plan on xz(-0.8) { c = rect(1.8, 0.4, center: [0, 8]) + rect(0.4, 1.8, center: [0, 8]) }
+  cross = cut(cross_plan, depth: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

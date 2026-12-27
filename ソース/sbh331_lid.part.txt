@@ -1,0 +1,18 @@
+partdown 2
+part "ふた 単3x3本 ふた・スイッチ付き SBH-331AS" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 長さ 66.5 (爪を除く)、厚さ 8.1。板厚と爪の幅は推定
+  sketch plan on xy(10.6) { o = rect(66.5, 48, center: [1, 0], corner: [0, 1, 1, 0]) }
+  lid = extrude(plan, 8.1)
+  sketch inside_plan on xy(10.6) { i = rect(66.2, 46.3, center: [0.3, 0], corner: 0.3) }
+  inside = cut(inside_plan, depth: 6.6, from: -6.6)
+  sketch latch_plan on xy(15.8) { l = rect(2.4, 5.3, center: [-33.05, -12]) + rect(2.4, 5.3, center: [-33.05, 12]) }
+  latch = extrude(latch_plan, 1.9)
+  sketch tab_plan on yz(32.75) { t = rect(12, 4.2, center: [0, 8.9]) }
+  tab = extrude(tab_plan, 1.5)
+  sketch screw_plan on xy(18.7) { s = circle(d: 2.5, center: [27.15, 0]) }
+  screw_hole = cut(screw_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

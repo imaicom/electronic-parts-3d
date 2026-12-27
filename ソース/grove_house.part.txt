@@ -1,0 +1,24 @@
+partdown 2
+part "樹脂" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#f0f2ea"
+  made by injection_mold
+  // 原点は4本の足の中央、基板の面。幅10、奥行8、高さ5、口から足まで 7.9、後ろの突起 1.5 (図面)。口が −Y
+  // rough: 中の部屋、切欠き、足の溝は図と写真からの採寸
+  sketch side_plan on yz { s = rect(8, 5, center: [-3.9, 2.5]) }
+  block = extrude(side_plan, 10, both: true)
+  sketch wedge_plan on yz { w = polygon([[0, 0], [1.6, 0], [1.6, 0.44], [0, 1.05]]) + rect(2.1, 0.75, center: [0.55, 4.625]) }
+  foot_l = extrude(wedge_plan, 1.1, from: -5)
+  foot_r = extrude(wedge_plan, 1.1, from: 3.9)
+  sketch room_plan on xz(7.9) { r = rect(8.4, 3.4, center: [0, 2.5]) }
+  room = cut(room_plan, depth: 6.4)
+  sketch top_plan on xy(5) { t = rect(6.46, 3.85, center: [0, -6.075]) }
+  top_notch = cut(top_plan, depth: 1.5)
+  sketch low_plan on xy(1) { t = rect(6.36, 1.3, center: [0, -7.35]) }
+  low_notch = cut(low_plan, depth: 1)
+  sketch slot_plan on xy(2.9) { g = rect(0.9, 0.95, center: [-3, -0.275]) + rect(0.9, 0.95, center: [-1, -0.275]) + rect(0.9, 0.95, center: [1, -0.275]) + rect(0.9, 0.95, center: [3, -0.275]) }
+  slots = cut(slot_plan, depth: 2.9)
+  sketch pin_plan on xz(2) { p = rect(0.5, 0.32, center: [-3, 2.5]) + rect(0.5, 0.32, center: [-1, 2.5]) + rect(0.5, 0.32, center: [1, 2.5]) + rect(0.5, 0.32, center: [3, 2.5]) }
+  pin_hole = cut(pin_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

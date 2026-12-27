@@ -1,0 +1,10 @@
+partdown 2
+part "光る輪" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#1f4f8f"
+  made by injection_mold
+  // rough: 幅と深さは図から採寸。色は消灯時の見た目に合わせた推定
+  sketch half on xz { r = polygon([[5.25, -4], [6.2, -4], [6.2, 1.4], [5.25, 1.4]]) }
+  ring = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

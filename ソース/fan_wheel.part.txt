@@ -1,0 +1,21 @@
+partdown 2
+part "羽根車 (17枚)" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#4a4d50"
+  made by injection_mold
+  param blades: count = 17 in 9..21 "羽根の枚数 (正面図で数えた 17)"
+  param tip_r: length = 19.12 in 17..19.3 "羽根の外径の半分 (側面図から逆算 19.12)"
+  // 羽根は、中心から 10.92 離れた直線。角度 10.55 deg と幅 0.53 は採寸
+  sketch blade_plan on xy(0.89) {
+    bar = turn(rect(15.7, 0.53, center: [7.85, -10.92]), 10.55 deg)
+    outline = (spin(bar, count: blades) + circle(r: 9)) & circle(r: tip_r)
+  }
+  blades_solid = extrude(blade_plan, 2.52)
+  sketch hub_plan on xz { hub = polygon([[0, 0.45], [10.3, 0.45], [10.3, 0.85], [10.95, 0.85], [10.95, 3.41], [10.7, 4.15], [10.1, 4.59], [0, 4.59]]) }
+  hub = revolve(hub_plan, axis: y)
+  // 正面の穴 3+3 (採寸)
+  small = hole(hub.top, at: ring(center: [0, 0], d: 17.8, count: 3), d: 1.3, depth: 0.6)
+  large = hole(hub.top, at: ring(center: [0, 0], d: 6.8, count: 3), d: 2.1, depth: 0.8, countersink_d: 2.7)
+  // rough: 内部のモータは図面に無いので省略 (中実で表現)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

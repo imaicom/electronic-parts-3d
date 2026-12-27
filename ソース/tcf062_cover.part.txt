@@ -1,0 +1,18 @@
+partdown 2
+part "金属カバー" {
+  material "304 stainless"
+  color "#d0cec8"
+  made by stamp then bend
+  // 天板 6.3×5.9。前後のつばを含めて 6.4 (図面 6.4)
+  sketch plate_plan on xy(2.05) {
+    plate = rect(6.3, 5.9, corner: 0.2)
+    flanges = rect(3.4, 6.4, corner: 0.2)
+    window = circle(d: 3.15)
+    outline = plate + flanges - window
+  }
+  plate = extrude(plate_plan, 0.22)
+  // rough: 前後の爪の長さと幅は図から採寸
+  sketch lugs_plan on plate.bottom { lugs = repeat(rect(3.4, 0.22), at: [[0, -3.09], [0, 3.09]]) }
+  lugs = extrude(lugs_plan, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

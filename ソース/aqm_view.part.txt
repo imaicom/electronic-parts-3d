@@ -1,0 +1,9 @@
+partdown 2
+part "画面" {
+  material "PET" (density: 0.00138 g/mm3)
+  color "#6d9a8b"
+  made by "die cutting"
+  sketch plan on xy(5.15) { p = rect(27, 10.5, center: [0, 3], corner: 0.6) }
+  view = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

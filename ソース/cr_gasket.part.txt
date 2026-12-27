@@ -1,0 +1,10 @@
+partdown 2
+part "ガスケット" {
+  material "PP" (density: 0.0009 g/mm3)
+  color "#2a2c30"
+  made by injection_mold
+  // rough: 太さは推定
+  sketch half on xz { h = polygon([[9.25, 0.6], [9.55, 0.6], [9.55, 2.75], [9.25, 2.75]]) }
+  ring = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 2
+part "接点 オス" {
+  material "360 brass"
+  color "#d9b44a"
+  made by turn
+  // rough: ピンの太さ 2.0 と長さは採寸と推定。十字のすり割り (図面の絵)
+  sketch plan on xy(-0.4) { c = repeat(circle(d: 2.6), at: [[-2.5, 0], [2.5, 0]]) }
+  root = extrude(plan, 5)
+  sketch pin_plan on xy(4.6) { c = repeat(circle(d: 2), at: [[-2.5, 0], [2.5, 0]]) }
+  pin = extrude(pin_plan, 5.2)
+  sketch slit_plan on xy(9.8) { s = rect(2.2, 0.3, center: [-2.5, 0]) + rect(0.3, 2.2, center: [-2.5, 0]) + rect(2.2, 0.3, center: [2.5, 0]) + rect(0.3, 2.2, center: [2.5, 0]) }
+  slit = cut(slit_plan, depth: 4)
+  sketch cup_plan on xy(-0.4) { c = (repeat(circle(d: 2.6), at: [[-2.5, 0], [2.5, 0]]) - repeat(circle(d: 1.7), at: [[-2.5, 0], [2.5, 0]])) & rect(5, 4, center: [0, 0]) }
+  cups = extrude(cup_plan, 2.5, down: true)
+  sketch well_plan on xy(0.8) { w = repeat(circle(d: 1.7), at: [[-2.5, 0], [2.5, 0]]) }
+  wells = cut(well_plan, depth: 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

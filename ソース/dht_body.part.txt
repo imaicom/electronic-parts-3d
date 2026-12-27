@@ -1,0 +1,16 @@
+partdown 2
+part "DHT11 の外箱" {
+  material "ABS"
+  color "#1f9bd8"
+  made by injection_mold
+  // 原点は4本の足の並びの中心、箱の下の面。幅12.50、高さ16.00、厚さ6.00、足は背面から2.55 (図面)。窓が −Y
+  // rough: 窓の大きさと位置は図からの採寸
+  sketch plan on xy { b = rect(12.5, 6, center: [0, -0.45]) }
+  body = extrude(plan, 16)
+  soft = fillet(edges(body.end), 0.5)
+  sketch room_plan on xz(2.35) { r = rect(10.9, 13.4, center: [0, 8]) }
+  room = cut(room_plan, depth: 3.7)
+  sketch win_plan on xz(3.45) { w = repeat(rect(1.5, 1.5), at: [[-2.4, 7.7], [-2.4, 10.2], [-2.4, 12.6], [0, 7.7], [0, 10.2], [0, 12.6], [2.4, 7.7], [2.4, 10.2], [2.4, 12.6]]) + rect(1.5, 1.7, center: [-2.4, 15.35]) + rect(1.5, 1.7, center: [0, 15.35]) + rect(1.5, 1.7, center: [2.4, 15.35]) + rect(1.8, 1.4, center: [-5.55, 2.7]) + rect(1.8, 1.4, center: [-5.55, 7.7]) + rect(1.8, 1.4, center: [-5.55, 10.2]) + rect(1.8, 1.4, center: [5.55, 2.7]) + rect(1.8, 1.4, center: [5.55, 7.7]) + rect(1.8, 1.4, center: [5.55, 10.2]) }
+  windows = cut(win_plan, depth: 1.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

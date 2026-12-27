@@ -1,0 +1,21 @@
+partdown 2
+part "金属の枠" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by stamp then bend
+  // 原点は取付面 (上の面) の中心。レバーが X に45動く。60×9×5.5、M2 のねじ穴の間隔56 (図面)
+  // 差し込みの爪は φ1.7 の穴 4か所 (+Y 側が ±23.9、−Y 側が ±25.1)。先は 本体の下 6.5+3 (図面)
+  // rough: 板厚0.5、溝の幅2.9 と長さ52.2、爪の形は図から採寸
+  sketch plan on xy(-5.5) { b = rect(60, 9, corner: 0.5) }
+  shell = extrude(plan, 5.5)
+  sketch in_plan on xy(-0.5) { i = rect(59, 8) }
+  inside = cut(in_plan, depth: 5)
+  sketch slot_plan on xy { s = rect(52.2, 2.9) }
+  slot = cut(slot_plan, depth: 0.5)
+  sketch screw_plan on xy { h = repeat(circle(d: 2), at: [[-28, 0], [28, 0]]) }
+  screws = cut(screw_plan, depth: 0.5)
+  sketch clip_plan on xy(-9.5) { c = repeat(rect(1.5, 0.5), at: [[-23.9, 4.25], [23.9, 4.25], [-25.1, -4.25], [25.1, -4.25]]) }
+  clips = extrude(clip_plan, 5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame x = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,16 @@
+partdown 2
+part "シールド" {
+  material "304 stainless"
+  color "#c6c4bc"
+  made by stamp
+  // 15.80×17.60、手前の端から1.05、全高3.10 (図面)
+  sketch plan on xy(0.8) { outline = rect(15.8, 17.6, center: [0, -2.9], corner: 0.3) }
+  can = extrude(plan, 2.3)
+  // rough: 中は空洞。板厚0.2は推定
+  sketch inside_plan on can.bottom { room = rect(15.4, 17.2, center: [0, 2.9], corner: 0.2) }
+  room = cut(inside_plan, depth: 2.1)
+  top_edge = fillet(edges(can.top, can.sides), 0.18)
+  // 向きの目印 φ0.5
+  dot = hole(can.top, at: [-5.9, -9.65], d: 0.5, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

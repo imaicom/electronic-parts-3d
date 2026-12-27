@@ -1,0 +1,6 @@
+partdown 2
+assembly "Grove コネクター L型" {
+  use house = part("grove_house.part")
+  use pin = part("grove_pin.part")
+  joint j1 = fixed(house.o, pin.o, same_way: true)
+}

@@ -1,0 +1,23 @@
+partdown 2
+part "レバー" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#54575d"
+  made by injection_mold
+  // 原点は傾きの中心 (基板から5.9。採寸)
+  param reach: length = 13.05 in 12.8..13.3 "中心から先端 (18.95 - 5.9)"
+  param d: length = 4 in 3.9..4.05 "軸径 (図面 φ4)"
+  param flat: length = 3 in 2.9..3 "二面幅 (図面 3 +0/-0.1)"
+  sketch rod_plan on xy(-1.5) { rod = circle(d: d) }
+  rod = extrude(rod_plan, reach + 1.5)
+  // つば。上面は基板から12.45
+  sketch collar_plan on xy(5.55) { collar = circle(d: 6.4) }
+  collar = extrude(collar_plan, 1)
+  // 先端の面取り 0.8 / 30度
+  cone = chamfer(edges(rod.end), [0.8, 0.462], along: rod.sides)
+  // 先端から5mmは二面幅3
+  sketch flats_plan on yz { flats = polygon([[flat / 2, reach - 5], [flat / 2, reach - 0.8], [flat / 2 - 0.331, reach], [flat / 2 - 0.331, reach + 1], [3, reach + 1], [3, reach - 5]]) + polygon([[-flat / 2, reach - 5], [-flat / 2, reach - 0.8], [-flat / 2 + 0.331, reach], [-flat / 2 + 0.331, reach + 1], [-3, reach + 1], [-3, reach - 5]]) }
+  flats = cut(flats_plan)
+  // rough: 穴の深さは図に記載なし。推定4
+  tip_hole = hole(rod.end, at: [0, 0], d: 1.2, depth: 4)
+  frame pivot = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

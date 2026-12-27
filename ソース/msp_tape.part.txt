@@ -1,0 +1,10 @@
+partdown 2
+part "両面テープ" {
+  material "PE foam" (density: 0.0002 g/mm3)
+  color "#202124"
+  made by "die cutting"
+  // 厚さ0.5 (図面)。大きさは側面図から採寸
+  sketch plan on xy(1.6) { pad = rect(46, 50, center: [0, 2]) }
+  pad = extrude(plan, 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

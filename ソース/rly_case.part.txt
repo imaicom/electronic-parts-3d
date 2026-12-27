@@ -1,0 +1,14 @@
+partdown 2
+part "ケース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は本体の中心、基板の面。20.2×9.8、高さ 11.9 (図面)
+  // rough: 底の突起の形と場所は図と写真から採寸
+  sketch plan on xy(0.3) { b = rect(20.2, 9.8, center: [0, 0]) }
+  case = extrude(plan, 11.6)
+  rim = fillet(edges(case.end), 0.3)
+  sketch foot_plan on xy { f = rect(2, 0.7, center: [-6, -4.55]) + rect(2, 0.7, center: [-6, 4.55]) + rect(2, 0.7, center: [6, -4.55]) + rect(2, 0.7, center: [6, 4.55]) }
+  feet = extrude(foot_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

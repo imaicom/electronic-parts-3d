@@ -1,0 +1,15 @@
+partdown 2
+part "軸" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#17181a"
+  made by injection_mold
+  param height: length = 7.3 in 7..7.6 "基板から先端 (図面 7.3)"
+  // 頭 3.8角 (図面)、首 3.0角と頭の高さ 2.0 は採寸
+  sketch neck_plan on xy(2.6) { neck = rect(3, 3) }
+  neck = extrude(neck_plan, height - 2.6 - 1.9)
+  sketch head_plan on xy(height - 2) { head = rect(3.8, 3.8) }
+  head = extrude(head_plan, 2)
+  // 頭の丸いくぼみ。径は採寸、深さは推定
+  ring_dip = hole(head.end, at: [0, 0], d: 1.2, depth: 0.6, countersink_d: 2.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

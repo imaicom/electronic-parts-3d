@@ -1,0 +1,12 @@
+partdown 2
+part "樹脂ベース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#23252e"
+  made by injection_mold
+  sketch plan on xy { outline = rect(6.3, 5.76, corner: 0.2) }
+  block = extrude(plan, 2.05)
+  // rough: 内部の接点は省略。防水ゴムのつばが入るくぼみだけ
+  sketch well_plan on block.top { well = circle(d: 4.8) }
+  well = cut(well_plan, depth: 0.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "Bスナップ (凸)" {
+  material "360 brass"
+  color "#d5d3cb"
+  made by stamp
+  // 高さ 3 (図面)。径は 006P の端子に合わせた推定
+  sketch plan on xy { s = circle(d: 5.6) }
+  stud = extrude(plan, 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

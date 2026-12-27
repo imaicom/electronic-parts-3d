@@ -1,0 +1,19 @@
+partdown 2
+part "金具" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by stamp then bend
+  // 軸を通すふち φ3.6、出0.6 (図面)。足の先は基板の下 3.5、足元の奥行6.1、足の幅2 (図面)。板厚と曲がりは採寸
+  sketch side on yz { s = polygon([[0.4, 10.4], [2.8, 10.4], [2.8, 2.2], [4.4, 0.8], [4.4, 0], [-1.7, 0], [-1.7, 0.8], [0.4, 2.4]]) }
+  walls = extrude(side, 9.8, both: true)
+  sketch gap on xy(12) { g = rect(9, 14) }
+  inside = cut(gap, depth: 12)
+  sketch front on xz(-2.3) { b = polygon([[3.9, 4], [4.9, 4.6], [4.9, 10.5], [2.675, 11.409], [2.116, 11.912], [1.464, 12.289], [0.748, 12.521], [0, 12.6], [-0.748, 12.521], [-1.464, 12.289], [-2.116, 11.912], [-2.675, 11.409], [-4.9, 10.5], [-4.9, 4.6], [-3.9, 4]]) - circle(r: 1.55, center: [0, 9]) }
+  plate = extrude(front, 0.5, down: true)
+  sketch ring on xz(-2.8) { r = circle(r: 1.8, center: [0, 9]) - circle(r: 1.55, center: [0, 9]) }
+  burr = extrude(ring, 0.6, down: true)
+  sketch leg_plan on xz(-1) { l = stroke([[4.7, 0.1], [5.3, -1.7], [4.7, -3.4]], width: 0.4) + stroke([[-4.7, 0.1], [-5.3, -1.7], [-4.7, -3.4]], width: 0.4) }
+  legs = extrude(leg_plan, 2, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame a = place(origin: [0, 0, 9], z: [0, 1, 0], x: [1, 0, 0])
+}

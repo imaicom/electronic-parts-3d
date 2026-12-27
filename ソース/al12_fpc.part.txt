@@ -1,0 +1,10 @@
+partdown 2
+part "薄い配線" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#33302a"
+  made by cut
+  // 幅7.5 で基板の切欠きを通って裏へ回る。幅は図から、曲がりは推定
+  sketch side_plan on xz { s = stroke([[13, 2.08], [18.9, 2.08], [19.9, 1.6], [20.2, 0.7], [19.9, -0.1], [19, -0.12], [15.5, -0.12]], width: 0.14) }
+  tape = extrude(side_plan, 7.5, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "可変抵抗" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1f2023"
+  made by injection_mold
+  // +X 側の可変抵抗。高さ10.8 (図面)、幅と厚みは図から採寸
+  sketch face on yz(6.575) { outline = polygon([[-4.75, 0], [4.75, 0], [4.75, 9.2], [3.6, 10.8], [-3.6, 10.8], [-4.75, 9.2]]) }
+  body = extrude(face, 2.45)
+  outer_edge = fillet(edges(body.end), 0.4)
+  sketch cap_plan on body.end { cap = circle(d: 7.2, center: [0, 5.9]) }
+  cap = extrude(cap_plan, 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

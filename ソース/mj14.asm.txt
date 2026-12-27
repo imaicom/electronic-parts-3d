@@ -1,0 +1,15 @@
+partdown 2
+assembly "DCジャック MJ-14 (パネル取付)" {
+  param panel: length = 2 in 0.5..2.4 "取り付ける板の厚さ"
+  use body = part("mj14_body.part")
+  use ring = part("mj14_ring.part")
+  use pin = part("mj14_pin.part")
+  use lug_a = part("mj14_lug_a.part")
+  use lug_b = part("mj14_lug_b.part")
+  use nut = part("mj14_nut.part", panel: panel)
+  joint j1 = fixed(body.o, ring.o, same_way: true)
+  joint j2 = fixed(body.o, pin.o, same_way: true)
+  joint j3 = fixed(body.o, lug_a.o, same_way: true)
+  joint j4 = fixed(body.o, lug_b.o, same_way: true)
+  joint j5 = fixed(body.o, nut.o, same_way: true)
+}

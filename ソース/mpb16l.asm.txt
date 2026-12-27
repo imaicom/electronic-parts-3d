@@ -1,0 +1,15 @@
+partdown 2
+assembly "防水型押しボタンスイッチ MPB16L-CBRE-07-JR-3V" {
+  param panel: length = 2 in 0.5..6 "取り付ける板の厚さ"
+  use body = part("mpb_body.part")
+  use ring = part("mpb_ring.part")
+  use button = part("mpb_button.part")
+  use base = part("mpb_base.part")
+  use terms = part("mpb_terms.part")
+  use nut = part("mpb_nut.part", panel: panel)
+  joint j1 = fixed(body.o, ring.o, same_way: true)
+  joint j2 = fixed(body.o, button.o, same_way: true)
+  joint j3 = fixed(body.o, base.o, same_way: true)
+  joint j4 = fixed(body.o, terms.o, same_way: true)
+  joint j5 = fixed(body.o, nut.o, same_way: true)
+}

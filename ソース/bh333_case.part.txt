@@ -1,0 +1,22 @@
+partdown 2
+part "ケース 単3x3本 縦一列 両端リード線 BH-333A" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。158 x 17 x 14、端の板 2、側壁の高さ 13.9、切り欠き 7.5 
+  sketch plan on yz(-77.1) { outline = polygon([[-8.5, 0], [8.5, 0], [8.5, 14], [-8.5, 14]], corner: [0.4, 0.4, 1.2, 1.2]) }
+  block = extrude(plan, 154.2)
+  sketch room_plan0 on yz(77) { r = polygon([[-7.7, 15], [-7.7, 1], [7.7, 1], [7.7, 15]]) }
+  room0 = cut(room_plan0, depth: 154)
+  sketch low_a on xz(17) { l = polygon([[-77.3, 15], [-77.3, 13.9], [-46.7, 13.9], [-46.7, 7.5], [-30.3, 7.5], [-30.3, 13.9], [-8.4, 13.9], [-8.4, 7.5], [8.4, 7.5], [8.4, 13.9], [30.3, 13.9], [30.3, 7.5], [46.7, 7.5], [46.7, 13.9], [77.3, 13.9], [77.3, 15]]) }
+  lowa = cut(low_a, depth: 34)
+  sketch end_a on yz(-79) { outline = polygon([[-8.5, 0], [8.5, 0], [8.5, 14], [-8.5, 14]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(77) { outline = polygon([[-8.5, 0], [8.5, 0], [8.5, 14], [-8.5, 14]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  endb = extrude(end_b, 2)
+  sketch exit_plan0 on yz(79.01) { w = circle(d: 1.5, center: [-6, 2.2]) }
+  exit0 = cut(exit_plan0, depth: 2.02)
+  sketch exit_plan1 on yz(-76.99) { w = circle(d: 1.5, center: [-6, 2.2]) }
+  exit1 = cut(exit_plan1, depth: 2.02)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

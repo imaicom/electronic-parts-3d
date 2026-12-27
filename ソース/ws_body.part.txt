@@ -1,0 +1,15 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#ecebe6"
+  made by injection_mold
+  // 原点は中心、基板面。5.0 x 5.0 (図面)
+  // rough: 高さ1.6はこの資料に記載がないので推定。くぼみの深さも推定
+  sketch plan on xy { body = polygon([[-2.5, -2.5], [1.75, -2.5], [2.5, -1.75], [2.5, 2.5], [-2.5, 2.5]]) - repeat(rect(0.7, 0.9), at: [[-2.15, 1.65], [-2.15, -1.65], [2.15, 1.65], [2.15, -1.65]]) }
+  low = extrude(plan, 0.2)
+  sketch side_plan on xy(0.2) { body = polygon([[-2.5, -2.5], [1.75, -2.5], [2.5, -1.75], [2.5, 2.5], [-2.5, 2.5]]) }
+  high = extrude(side_plan, 1.4)
+  sketch bowl_half on xz { h = polygon([[0, 0.8], [1.7, 0.8], [2, 1.6], [0, 1.6]]) }
+  bowl = cut(bowl_half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

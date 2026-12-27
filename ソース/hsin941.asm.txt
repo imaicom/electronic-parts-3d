@@ -1,0 +1,6 @@
+partdown 2
+assembly "5V小型リレー 941H-2C-5D" {
+  use case = part("rly_case.part")
+  use pin = part("rly_pin.part")
+  joint j1 = fixed(case.o, pin.o, same_way: true)
+}

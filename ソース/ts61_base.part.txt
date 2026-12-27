@@ -1,0 +1,14 @@
+partdown 2
+part "樹脂の本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#232427"
+  made by injection_mold
+  // 原点は本体の中心、下の面。6.1角、上の面まで3.5、四隅の頭は最大0.5 (図面)
+  sketch plan on xy { b = rect(6.1, 6.1, corner: 0.5) }
+  body = extrude(plan, 3.2)
+  sketch head_plan on xy(3.2) { p = repeat(circle(d: 1.1), at: [[-2.2, -2.2], [2.2, -2.2], [-2.2, 2.2], [2.2, 2.2]]) }
+  heads = extrude(head_plan, 0.65)
+  sketch well_plan on xy(3.2) { w = circle(d: 3.6) }
+  well = cut(well_plan, depth: 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

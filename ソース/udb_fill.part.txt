@@ -1,0 +1,10 @@
+partdown 2
+part "底の樹脂" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#232325"
+  made by cast
+  // 底から 0.6 くぼむ (図から採寸)
+  sketch plan on xy(0.6) { f = circle(d: 10.6) - repeat(circle(d: 0.6), at: [[-3.8, 0], [3.8, 0]]) }
+  fill = extrude(plan, 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

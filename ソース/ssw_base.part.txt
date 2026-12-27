@@ -1,0 +1,16 @@
+partdown 2
+part "樹脂の台" {
+  material "Phenolic" (density: 0.0014 g/mm3)
+  color "#b8702c"
+  made by stamp
+  // 高さ0.8と形は図から採寸
+  sketch plan on xy { b = rect(8.2, 3.3) + rect(3.6, 3.9) + rect(1.4, 3.9, center: [3.7, 0]) + rect(1.4, 3.9, center: [-3.7, 0]) }
+  base = extrude(plan, 0.8)
+  sketch ends_plan on xy { b = rect(0.4, 3.9, center: [4.2, 0]) + rect(0.4, 3.9, center: [-4.2, 0]) }
+  ends = extrude(ends_plan, 0.8)
+  sketch tab_plan on xy { t = rect(2.6, 0.3, center: [0, 1.8]) + rect(2.6, 0.3, center: [0, -1.8]) }
+  tabs = extrude(tab_plan, 1.7)
+  sketch pin_plan on xy(0.8) { p = repeat(rect(0.5, 0.3), at: [[-2.5, 0], [0, 0], [2.5, 0]]) }
+  pin_slots = cut(pin_plan, depth: 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

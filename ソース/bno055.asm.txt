@@ -1,0 +1,22 @@
+partdown 2
+assembly "9軸センサーフュージョンモジュール AE-BNO055-BO" {
+  use pcb = part("bno_pcb.part")
+  use lands = part("bno_lands.part")
+  use ic = part("bno_ic.part")
+  use xt = part("bno_xt.part")
+  use r = part("bno_r.part")
+  use re = part("bno_re.part")
+  use c = part("bno_c.part")
+  use ce = part("bno_ce.part")
+  use ins = part("bno_ins.part")
+  use pin = part("bno_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, xt.o, same_way: true)
+  joint j4 = fixed(pcb.o, r.o, same_way: true)
+  joint j5 = fixed(pcb.o, re.o, same_way: true)
+  joint j6 = fixed(pcb.o, c.o, same_way: true)
+  joint j7 = fixed(pcb.o, ce.o, same_way: true)
+  joint j8 = fixed(pcb.o, ins.o, same_way: true)
+  joint j9 = fixed(pcb.o, pin.o, same_way: true)
+}

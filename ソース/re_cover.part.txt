@@ -1,0 +1,38 @@
+partdown 2
+part "板金カバー" {
+  material "Tin-plated steel" (density: 0.00785 g/mm3)
+  color "#c9ccd1"
+  made by stamp then bend
+  param t: length = 0.4 in 0.3..0.5 "板厚 (採寸 0.4)"
+  param w: length = 11.7 in 11.5..12 "幅 (図面 11.7)"
+  param feet: length = 15 in 14..16 "足先間 (図面 15)"
+  param h: length = 6.5 in 6.3..6.7 "高さ (図面 6.5)"
+  let c = w / 2 - t / 2
+  let zc = h - t / 2
+  let r = 0.4
+  sketch profile on yz(-5.03) {
+    sheet = stroke([-feet / 2, t / 2], line([-c - r, t / 2]), arc([-c, t / 2 + r], center: [-c - r, t / 2 + r], way: ccw), line([-c, zc - r]), arc([-c + r, zc], center: [-c + r, zc - r], way: cw), line([c - r, zc]), arc([c, zc - r], center: [c - r, zc - r], way: cw), line([c, t / 2 + r]), arc([c + r, t / 2], center: [c + r, t / 2 + r], way: ccw), line([feet / 2, t / 2]), width: t)
+  }
+  sheet = extrude(profile, 12.09)
+  // 足は幅6.4 (図面)。その両脇の切欠きは採寸
+  sketch trims on xz {
+    left_low = rect(1.4, 0.75, center: [-5, 0.075])
+    left_gap = rect(1.14, 3.13, center: [-3.77, 0.565])
+    right_gap = rect(1.35, 3.13, center: [3.875, 0.565])
+    right_low = rect(0.8, 0.75, center: [4.9, 0.075])
+    right_open = rect(2.5, 3.13, center: [6.5, 0.565])
+    window = rect(3.6, 1, center: [0, 0.9])
+  }
+  trim_cut = cut(trims)
+  // 上面の開口。円は採寸 φ9.6
+  sketch top_plan on xy(7) { opening = circle(d: 9.6) + rect(5.15, 9.5, center: [0.525, 0]) }
+  opening = cut(top_plan, depth: 1.2)
+  sketch side_plan on xy(7) { sides = rect(8.4, 2, center: [0.9, 5.75]) + rect(8.4, 2, center: [0.9, -5.75]) }
+  side_notches = cut(side_plan, depth: 1.7)
+  sketch right_plan on xy(7) { bay = rect(1.4, 4, center: [7.1, 0]) }
+  right_bay = cut(right_plan, depth: 1.2)
+  // 左へ伸びる舌
+  sketch tongue_plan on xy(h) { tongue = rect(1.33, 9.7, center: [-5.565, 0], corner: 0.2) }
+  tongue = extrude(tongue_plan, t, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

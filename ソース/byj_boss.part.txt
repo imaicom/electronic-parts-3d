@@ -1,0 +1,10 @@
+partdown 2
+part "軸受" {
+  material "304 stainless"
+  color "#aeb3b7"
+  made by turn
+  // φ9、高さ1.5 (図面)
+  sketch half on xz { ring = polygon([[2.55, 0], [4.5, 0], [4.5, 1.5], [2.55, 1.5]]) }
+  ring = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

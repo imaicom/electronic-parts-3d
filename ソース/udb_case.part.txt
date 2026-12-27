@@ -1,0 +1,16 @@
+partdown 2
+part "ケース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は2本の足の中央、本体の下の面。φ12、高さ 7.5 (図面)
+  // rough: 音の穴 φ2.5 は写真から採寸 (図では約1.6)。肉厚は推定
+  sketch plan on xy { b = circle(d: 12) }
+  case = extrude(plan, 7.5)
+  rim = fillet(edges(case.end), 0.3)
+  sketch room_plan on xy(6.5) { r = circle(d: 10.6) }
+  room = cut(room_plan, depth: 6.5)
+  sketch hole_plan on xy(7.5) { h = circle(d: 2.5) }
+  sound_hole = cut(hole_plan, depth: 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

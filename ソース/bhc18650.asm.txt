@@ -1,0 +1,15 @@
+partdown 2
+assembly "電池ボックス 18650x1本 BHC-18650-1A" {
+  use case = part("bhc_case.part")
+  use plus = part("bhc_contact.part")
+  joint j_plus = fixed(case.o, plus.o, same_way: true)
+  use cell = part("li18650.part")
+  joint j_cell = fixed(case.o, cell.o, same_way: true)
+  use red = part("bhc_red.part")
+  joint j_red = fixed(case.o, red.o, same_way: true)
+  use black = part("bhc_black.part")
+  joint j_black = fixed(case.o, black.o, same_way: true)
+  use minus = part("bhc_contact.part")
+  frame turned = place(origin: [0, 0, 0], z: [0, 0, 1], x: [-1, 0, 0])
+  joint j_minus = fixed(turned, minus.o, same_way: true)
+}

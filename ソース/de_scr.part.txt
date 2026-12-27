@@ -1,0 +1,11 @@
+partdown 2
+part "裏の小ねじ" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c4c6c8"
+  made by turn
+  sketch plan on xy(-21.5) { s = repeat(circle(d: 4), at: [[-12.6, -10.5], [12.6, -10.5]]) }
+  heads = extrude(plan, 1.2, down: true)
+  sketch cross_plan on xy(-22.2) { c = rect(2.4, 0.6, center: [-12.6, -10.5]) + rect(0.6, 2.4, center: [-12.6, -10.5]) + rect(2.4, 0.6, center: [12.6, -10.5]) + rect(0.6, 2.4, center: [12.6, -10.5]) }
+  cross = cut(cross_plan, depth: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

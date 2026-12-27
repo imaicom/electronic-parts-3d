@@ -1,0 +1,29 @@
+partdown 2
+part "下ケース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#2f3134"
+  made by injection_mold
+  // 本体の下面が 0。外周は上ケースより 0.1 小さい (図から採寸)
+  sketch plan on xy { outline = rect(10.8, 6.4, center: [0, -3.2], corner: 1.4) + rect(10.8, 3.2, center: [0, -1.6]) + circle(r: 5.4) }
+  body = extrude(plan, 1.1)
+  // rough: 回転子のつばが入る部屋。中の形は資料になく推定
+  sketch room_plan on xy(1.1) { r = circle(d: 6.6) }
+  room = cut(room_plan, depth: 0.7)
+  sketch bore_plan on xy(1.1) { b = circle(d: 4.7) }
+  bore = cut(bore_plan, depth: 1.1)
+  // 横の溝と、端子の出口。位置は図から採寸
+  sketch side_plan on xy { s = rect(1, 2.9, center: [5.35, -0.15]) + rect(1, 2.9, center: [-5.35, -0.15]) }
+  side_grooves = cut(side_plan, depth: 1.1, from: -1.1)
+  sketch pocket_plan on xy { p = rect(7, 1.2, center: [0, -6.3]) + rect(1.4, 1.2, center: [0, 5.75]) }
+  pockets = cut(pocket_plan, depth: 0.9, from: -0.9)
+  sketch seat_plan on xy(0.7) { p = repeat(rect(1, 0.9, center: [0, -5.4]), at: [[-2.5, 0], [0, 0], [2.5, 0]]) + rect(1, 0.9, center: [0, 4.8]) }
+  seats = cut(seat_plan, depth: 0.2)
+  // 位置決めの足 φ1、長さ1.2 (図面)
+  sketch peg_plan on xy { p = repeat(circle(d: 1), at: [[-4.25, -5.5], [4.25, -5.5]]) }
+  pegs = extrude(peg_plan, 1.2, down: true)
+  peg_tips = chamfer(edges(pegs.end), 0.2)
+  // 下に出る筒 φ5、0.8 (図面)。rough: 根元の広がりは図から採寸。筒が下ケース側か回転子側かは図から決まらず、下ケース側とした
+  sketch collar_half on xz { c = polygon([[2.35, 0], [2.74, 0], [2.5, -0.25], [2.5, -0.8], [2.35, -0.8]]) }
+  collar = revolve(collar_half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

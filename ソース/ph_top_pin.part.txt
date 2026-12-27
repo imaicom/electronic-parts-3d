@@ -1,0 +1,10 @@
+partdown 2
+part "PH ピン トップ型" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // □0.5、突出3.4 (図面)。抜け止めのふくらみは省略
+  sketch side on xz { pin = polygon([[-0.25, -3.1], [-0.14, -3.4], [0.14, -3.4], [0.25, -3.1], [0.25, 4.75], [0.14, 5], [-0.14, 5], [-0.25, 4.75]]) }
+  pin = extrude(side, 0.5, both: true)
+  frame o = place(origin: [0, 0, 1.8], z: [0, 0, 1], x: [1, 0, 0])
+}

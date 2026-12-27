@@ -1,0 +1,24 @@
+partdown 2
+part "ふた" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // ふたを付けた高さ16 (商品ページ) から本体の高さを引いた厚さ
+  param length: length = 63 in 62..65 "長さ (商品ページ)"
+  param width: length = 37 in 36..38 "幅 (商品ページ)"
+  param base: length = 12.5 in 12.2..13.5 "本体の高さ (推定)"
+  param total: length = 16 in 15.5..16.5 "ふたを付けた高さ (商品ページ)"
+  sketch plan on xy(base) { outline = rect(length, width, corner: 1.5) }
+  lid = extrude(plan, total - base)
+  top_rim = fillet(edges(lid.end), 0.8)
+  // 裏側のくぼみ
+  sketch inside_plan on xy(total - 1.5) { inside = rect(length - 2.8, width - 2.8, corner: 0.5) }
+  inside = cut(inside_plan, depth: total - base - 1.5)
+  // 両端の爪
+  sketch tab_plan on xy(base - 2.2) { t = repeat(rect(1.2, 5), at: [[length / 2 - 0.7, 10.4], [length / 2 - 0.7, -10.4], [-length / 2 + 0.7, 10.4], [-length / 2 + 0.7, -10.4]]) }
+  tabs = extrude(tab_plan, 2.4)
+  // 小さな穴。位置は写真から採寸
+  sketch hole_plan on xy(total) { h = circle(d: 2, center: [-24, 7.4]) }
+  screw_hole = cut(hole_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

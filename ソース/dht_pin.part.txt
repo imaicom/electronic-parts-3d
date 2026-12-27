@@ -1,0 +1,10 @@
+partdown 2
+part "足" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#cfd1d2"
+  made by stamp
+  // 4本、幅0.50、厚さ0.30、長さ7.20、ピッチ2.54 (図面)
+  sketch p0 on xy(-7.2) { r = rect(0.5, 0.3, center: [-3.81, 0]) + rect(0.5, 0.3, center: [-1.27, 0]) + rect(0.5, 0.3, center: [1.27, 0]) + rect(0.5, 0.3, center: [3.81, 0]) }
+  b0 = extrude(p0, 7.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "水晶" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9b98c"
+  made by stamp
+  // FC-135 の標準寸法 3.2×1.5。位置は図から採寸
+  sketch p0 on xy(1) { r = rect(1.5, 3.2, center: [-3.55, 0.35]) }
+  b0 = extrude(p0, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

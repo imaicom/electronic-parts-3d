@@ -1,0 +1,10 @@
+partdown 2
+part "006P電池 (本体)" {
+  material "電池" (density: 0.002 g/mm3)
+  color "#3d7f63"
+  made by "deep drawing"
+  // 大きさの目安。48.5 x 26.5 x 17.5 (端子を含む)。原点は中央、+Z が端子の側
+  sketch plan on xy(-24.25) { b = rect(26.5, 17.5, corner: 2) }
+  body = extrude(plan, 46.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

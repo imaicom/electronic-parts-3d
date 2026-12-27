@@ -1,0 +1,10 @@
+partdown 2
+assembly "中空軸ロータリーエンコーダー 12パルス EC10E1220501" {
+  use cover = part("ec10_cover.part")
+  use body = part("ec10_body.part")
+  use terms = part("ec10_terms.part")
+  use hub = part("ec10_hub.part")
+  joint j1 = fixed(cover.o, body.o, same_way: true)
+  joint j2 = fixed(cover.o, terms.o, same_way: true)
+  joint turn = revolute(cover.a, hub.a, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

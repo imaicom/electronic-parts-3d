@@ -1,0 +1,8 @@
+partdown 2
+assembly "リチウム電池 CR2032" {
+  use can = part("cr_can.part")
+  use gasket = part("cr_gasket.part")
+  use cap = part("cr_cap.part")
+  joint j1 = fixed(can.o, gasket.o, same_way: true)
+  joint j2 = fixed(can.o, cap.o, same_way: true)
+}

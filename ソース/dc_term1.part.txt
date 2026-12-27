@@ -1,0 +1,10 @@
+partdown 2
+part "端子1 (中心)" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp
+  // 前面から 13.6、幅 1、下へ 3.7 (図面)。板厚0.4は採寸
+  sketch plan on xz(-13.4) { t = polygon([[-0.5, -3.7], [0.5, -3.7], [0.5, 3.6], [2, 4.2], [2, 8.6], [-2, 8.6], [-2, 4.2], [-0.5, 3.6]]) - circle(d: 2, center: [0, 6.5]) }
+  t = extrude(plan, 0.4, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 2
+part "樹脂ベース" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1f"
+  made by injection_mold
+  // 原点は軸の中心、基板面。端子が +Y と +X。八角の切り落とし 2.7 は採寸
+  let h = 8.45
+  let k = 5.75
+  sketch plan on xy { o = polygon([[-k, -h], [k, -h], [h, -k], [h, k], [k, h], [-k, h], [-h, k], [-h, -k]]) }
+  block = extrude(plan, 5)
+  // ボス φ1.4、(-6, 6) と (6, -6)、下へ 0.9 (図面)
+  sketch boss_plan on xy { b = circle(d: 1.4, center: [-6, 6]) + circle(d: 1.4, center: [6, -6]) }
+  bosses = extrude(boss_plan, 0.9, down: true)
+  // rough: レバーのまわりの空洞は推定
+  sketch well_plan on xy(5) { w = circle(d: 10.4) }
+  well = cut(well_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

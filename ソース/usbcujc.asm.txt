@@ -1,0 +1,8 @@
+partdown 2
+assembly "電源用USB Type-Cコネクター UJC-HP-3-SMT-TR" {
+  use shell = part("uj_shell.part")
+  use house = part("uj_house.part")
+  use pin = part("uj_pin.part")
+  joint j1 = fixed(shell.o, house.o, same_way: true)
+  joint j2 = fixed(shell.o, pin.o, same_way: true)
+}

@@ -1,0 +1,16 @@
+partdown 2
+part "つまみ" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#25272a"
+  made by injection_mold
+  param reach: length = 3 in 1..8 "枠から前へ出る長さ (図面 3)"
+  // 2 x 2、中心の高さ 2.2 (図面)。先の溝と中の台は採寸と推定
+  sketch block_plan on xz(-1.4) { b = rect(4.6, 1.7, center: [0, 2.25]) }
+  block = extrude(block_plan, 2.8)
+  sketch plan on xz(1.3) { k = rect(2, 1.98, center: [0, 2.21]) }
+  knob = extrude(plan, 0.85 + reach)
+  sketch groove_plan on xy(5) { g = repeat(polygon([[-0.5, -2.16 - reach], [0, -1.65 - reach], [0.5, -2.16 - reach]]), at: [[-1, 0], [0, 0], [1, 0]]) }
+  grooves = cut(groove_plan, depth: 5)
+  frame slide = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

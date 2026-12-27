@@ -1,0 +1,10 @@
+partdown 2
+part "ランド (右)" {
+  material "360 brass"
+  color "#c9a24a"
+  made by "etching"
+  param s: count = 1 in -1..1 "前後"
+  sketch plan on xy(1) { p = rect(2, 4.48, center: [3.83, s * 2.785], corner: 0.4) - slot(from: [3.83, s * 1.52], to: [3.83, s * 4.05], width: 0.82) }
+  pad = extrude(plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

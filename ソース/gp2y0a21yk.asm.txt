@@ -1,0 +1,12 @@
+partdown 2
+assembly "測距センサ GP2Y0A21YK" {
+  use case = part("gp2y_case.part")
+  use emitter = part("gp2y_lens.part")
+  use detector = part("gp2y_window.part")
+  use pwb = part("gp2y_pwb.part")
+  use plug = assembly("s2b_ph.asm", poles: 3)
+  joint j1 = fixed(case.o, emitter.o, same_way: true)
+  joint j2 = fixed(case.o, detector.o, same_way: true)
+  joint j3 = fixed(case.o, pwb.o, same_way: true)
+  joint j4 = fixed(pwb.seat, plug.housing.o, same_way: true)
+}

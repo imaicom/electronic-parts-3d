@@ -1,0 +1,10 @@
+partdown 2
+part "表示板 (後ろ)" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#23262b"
+  made by "glass cutting"
+  // 24.74 x 16.9、基板の上の端から 5.08 (図面)。厚さは、基板と合わせて最大 2.90 からの割り振り
+  sketch plan on xy(1.2) { p = rect(24.74, 16.9, center: [0, -0.03]) }
+  glass = extrude(plan, 0.85)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "金属の枠" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#1c1d1f"
+  made by stamp then bend
+  // 96.2×36.2、基板の表から上の面まで8.7、窓 77.0×26.3 (図面)。板厚は推定
+  sketch plan on xy(1.6) { b = rect(96.2, 36.2) }
+  frame_box = extrude(plan, 8.7)
+  rim = fillet(edges(frame_box.end), 0.4)
+  sketch in_plan on xy(9.7) { i = rect(95, 35) }
+  inside = cut(in_plan, depth: 8.1)
+  sketch win_plan on xy(10.3) { w = rect(77, 26.3) }
+  window = cut(win_plan, depth: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

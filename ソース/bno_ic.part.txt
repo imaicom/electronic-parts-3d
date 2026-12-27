@@ -1,0 +1,18 @@
+partdown 2
+part "BNO055 と周辺のIC" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // BNO055 は LGA 3.8×5.2×1.13 の標準寸法。位置は図から採寸
+  sketch p0 on xy(1) { r = rect(3.8, 5.2, center: [-0.1, 0.03]) }
+  b0 = extrude(p0, 1.13)
+  sketch p1 on xy(1) { r = rect(1.6, 1.4, center: [6.2, 1.65]) }
+  b1 = extrude(p1, 0.5)
+  sketch p2 on xy(1.05) { r = rect(2.8, 1.6, center: [-7, 0.25]) }
+  b2 = extrude(p2, 1.1)
+  sketch p3 on xy(1) { r = rect(1.6, 1, center: [6.78, 4.37]) }
+  b3 = extrude(p3, 0.9)
+  sketch dot_plan on xy(2.13) { d = circle(d: 0.4, center: [-1.6, 2.2]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

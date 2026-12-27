@@ -1,0 +1,29 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#17191b"
+  made by cnc_router
+  // 原点は外形の中央、裏面。アンテナは奥 (+Y)
+  param width: length = 18 in 17.85..18.15 "幅 (図面 18.00±0.15)"
+  param length: length = 25.5 in 25.35..25.65 "長さ (図面 25.50±0.15)"
+  sketch plan on xy { outline = rect(width, length) }
+  board = extrude(plan, 0.8)
+  // 端子が入る切欠き。1.27間隔、左右14、手前10
+  let y0 = -length / 2 + 1.5
+  sketch notch_plan on xy(0.8) {
+    left_row = repeat(rect(0.45, 0.9), at: row(from: [-width / 2 + 0.225, y0], to: [-width / 2 + 0.225, y0 + 16.51], count: 14))
+    right_row = repeat(rect(0.45, 0.9), at: row(from: [width / 2 - 0.225, y0], to: [width / 2 - 0.225, y0 + 16.51], count: 14))
+    front_row = repeat(rect(0.9, 0.45), at: row(from: [-5.715, -length / 2 + 0.225], to: [5.715, -length / 2 + 0.225], count: 10))
+  }
+  notches = cut(notch_plan, depth: 0.8)
+  // 裏面の端子の銅箔 (奥行0.85) と放熱パッド (0.9角×9、間隔0.5) の座
+  // rough: 銅箔の厚み0.05は推定
+  sketch foil_plan on xy(0.05) {
+    left_foil = repeat(rect(0.85, 0.9), at: row(from: [-width / 2 + 0.425, y0], to: [-width / 2 + 0.425, y0 + 16.51], count: 14))
+    right_foil = repeat(rect(0.85, 0.9), at: row(from: [width / 2 - 0.425, y0], to: [width / 2 - 0.425, y0 + 16.51], count: 14))
+    front_foil = repeat(rect(0.9, 0.85), at: row(from: [-5.715, -length / 2 + 0.425], to: [5.715, -length / 2 + 0.425], count: 10))
+    thermal = repeat(rect(0.9, 0.9), at: grid(center: [-1.5, -length / 2 + 10.29], count: [3, 3], step: [1.4, 1.4]))
+  }
+  foil = cut(foil_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

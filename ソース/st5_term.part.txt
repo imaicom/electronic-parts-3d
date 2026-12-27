@@ -1,0 +1,11 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp then bend
+  param side: count = 1 in -1..1 "左右"
+  // 前面から 11、先の間隔 4.5、幅 1.0、板厚 0.25 (図面)。曲がりは採寸
+  sketch leg_plan on xz(-10.5) { leg = stroke([[side * 2.3, 1], [side * 2.3, -0.4], [side * 2.6, -1.5], [side * 2.25, -2.9]], width: 0.25) }
+  leg = extrude(leg_plan, 1, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

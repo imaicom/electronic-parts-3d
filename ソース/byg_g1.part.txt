@@ -1,0 +1,15 @@
+partdown 2
+part "歯車1 32枚と11枚" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#efe3bd"
+  made by injection_mold
+  // 歯数と歯先の径は公開の分解記事の値。高さは写真と断面図から推定
+  // 大きい歯車が天井ぎわ、小さい歯車が下
+  sketch wheel_plan on xy(-2.50) { s = gear(32, module: 0.25 mm, shift: -0.5000, backlash: 0.04 mm, turn: 95.81394 deg, arcs: true) - circle(d: 1.06) }
+  wheel = extrude(wheel_plan, 1.50)
+  sketch pinion_plan on xy(-7.00) { s = gear(11, module: 0.3 mm, shift: 0.2333, backlash: 0.04 mm, turn: 0.00000 deg, arcs: true) - circle(d: 1.06) }
+  pinion = extrude(pinion_plan, 4.55)
+  sketch web_plan on xy(-1.00) { s = circle(r: 3.2) - circle(r: 1.4) }
+  web = cut(web_plan, depth: 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

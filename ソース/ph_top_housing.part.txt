@@ -1,0 +1,32 @@
+partdown 2
+part "PH ベース トップ型" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#f3f5f0"
+  made by injection_mold
+  // 原点はピン列の中央、基板面。手前 (-Y) が切欠き側
+  param poles: count = 2 in 2..16 "極数"
+  let b = (poles - 1) * 2 + 3.9
+  sketch plan on xy { outline = rect(b, 4.5, center: [0, 0.55]) }
+  block = extrude(plan, 6)
+  // rough: 内側の深さと壁の厚みは推定 (図面は外形のみ)
+  sketch room_plan on block.top { room = rect(b - 1.3, 3.1, center: [0, 0.45]) }
+  room = cut(room_plan, depth: 4.2)
+  // 左右の壁のU字の切欠き。幅1、深さ2 (採寸)
+  sketch notch_plan on yz { notch = slot(from: [0.2, 4.5], to: [0.2, 7], width: 1) }
+  notches = cut(notch_plan)
+  // 手前の開口。2極は細い溝、3極以上は広い窓 (採寸)
+  sketch mouth_plan on xz(3) { mouth = rect(max(0.48, b - 6.2), 5, center: [0, 4.3]) }
+  mouth = cut(mouth_plan, depth: 2)
+  // 抜け止めの窓 (採寸)
+  sketch window_plan on xz(3) { windows = repeat(rect(0.95, 1.95, center: [0, 3.27]), at: [[-b / 2 + 1.22, 0], [b / 2 - 1.22, 0]]) }
+  windows = cut(window_plan, depth: 2)
+  sketch groove_plan on yz { groove = rect(0.4, 0.58, center: [-1.5, 1.11]) }
+  groove = cut(groove_plan)
+  // 底の逃げ 0.2
+  sketch relief_plan on xy { reliefs = repeat(rect(1.65, 5), at: row(from: [-(poles - 1), 0.55], to: [poles - 1, 0.55], count: poles)) }
+  relief = cut(relief_plan, depth: 0.2, from: -0.2)
+  // ピンの通る穴。丸穴は簡略化
+  pin_holes = hole(room.floor, at: row(from: [-(poles - 1), 0], to: [poles - 1, 0], count: poles), d: 0.72)
+  frame pins = axis(pin_holes, at: room.floor)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

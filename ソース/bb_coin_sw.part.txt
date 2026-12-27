@@ -1,0 +1,10 @@
+partdown 2
+part "小型スイッチ (本体)" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // SS-12D01 相当。大きさは推定。原点はつまみの出る面の中央
+  sketch plan on xy { b = rect(8.6, 3.2) - rect(4.6, 1.6) }
+  body = extrude(plan, 3.6, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

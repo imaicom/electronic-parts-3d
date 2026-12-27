@@ -1,0 +1,14 @@
+partdown 2
+part "外装" {
+  material "PVC" (density: 0.0014 g/mm3)
+  color "#1b35b8"
+  made by "shrink sleeve"
+  // 内側の円 φ15 は図から採寸
+  sketch plan on xz(2.4) { s = circle(d: 18.7, center: [0, 10.65]) - circle(d: 18.1, center: [0, 10.65]) }
+  ring = extrude(plan, 4.8, down: true)
+  sketch face_plan on xz(2.4) { s = circle(d: 18.7, center: [0, 10.65]) - circle(d: 15, center: [0, 10.65]) }
+  front = extrude(face_plan, 0.05, down: true)
+  sketch back_plan on xz(-2.35) { s = circle(d: 18.7, center: [0, 10.65]) - circle(d: 15, center: [0, 10.65]) }
+  back = extrude(back_plan, 0.05, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

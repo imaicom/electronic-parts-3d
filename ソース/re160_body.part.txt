@@ -1,0 +1,10 @@
+partdown 2
+part "樹脂の本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#8d9296"
+  made by injection_mold
+  // 原点は軸の中心と取付面。端子が −Y。16.0 × (8.3+9)、取付面の後ろ 6.5 (図面)
+  sketch plan on xy(-6.5) { b = rect(16, 17.3, center: [0, -0.35], corner: 1.5) - circle(r: 3.2) }
+  body = extrude(plan, 5.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+assembly "ブレッドボード EIC-102BJ" {
+  use plate = part("bb_plate.part")
+  use main = part("bb_main.part")
+  use rail_a = part("bb_rail_a.part")
+  use rail_b = part("bb_rail_b.part")
+  use red = part("bb_red.part")
+  use blue = part("bb_blue.part")
+  joint j1 = fixed(plate.o, main.o, same_way: true)
+  joint j2 = fixed(plate.o, rail_a.o, same_way: true)
+  joint j3 = fixed(plate.o, rail_b.o, same_way: true)
+  joint j4 = fixed(plate.o, red.o, same_way: true)
+  joint j5 = fixed(plate.o, blue.o, same_way: true)
+}

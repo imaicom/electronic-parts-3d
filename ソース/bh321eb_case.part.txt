@@ -1,0 +1,30 @@
+partdown 2
+part "ケース 単3x2本 Bスナップ・耳付き BH-321-4B" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。57 x 32 x 16、端の板 1.9、側壁の高さ 15.6、切り欠き 7.3 
+  sketch plan on yz(-26.7) { outline = polygon([[-16, 0], [16, 0], [16, 16], [-16, 16]], corner: [0.4, 0.4, 2, 2]) }
+  block = extrude(plan, 53.4)
+  sketch room_plan0 on yz(26.6) { r = polygon([[-15.2, 17], [-15.2, 1], [15.2, 1], [15.2, 17]]) }
+  room0 = cut(room_plan0, depth: 53.2)
+  sketch low_a on xz(32) { l = polygon([[-26.9, 17], [-26.9, 15.6], [-8, 15.6], [-8, 7.3], [8, 7.3], [8, 15.6], [26.9, 15.6], [26.9, 17]]) }
+  lowa = cut(low_a, depth: 64)
+  sketch end_a on yz(-28.5) { outline = polygon([[-16, 0], [16, 0], [16, 16], [-16, 16]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  enda = extrude(end_a, 1.9)
+  sketch end_b on yz(26.6) { outline = polygon([[-16, 0], [16, 0], [16, 16], [-16, 16]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  endb = extrude(end_b, 1.9)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 2.8), at: [[-7.25, 0], [7.25, 0]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  sketch hole_plan1 on xy(1) { h = repeat(circle(d: 3.3), at: [[0, 0]]) }
+  holes1 = cut(hole_plan1, depth: 2)
+  sketch ear_plan0 on xy { e = polygon([[28, -6], [28.5, -6], [31.5, -3.5], [31.5, 3.5], [28.5, 6], [28, 6]]) + circle(r: 3.5, center: [32, 0]) }
+  ear0 = extrude(ear_plan0, 2)
+  sketch ear_hole0 on xy(2) { h = circle(d: 3.2, center: [32, 0]) }
+  ear_cut0 = cut(ear_hole0, depth: 3)
+  sketch ear_plan1 on xy { e = polygon([[-28, -6], [-28.5, -6], [-31.5, -3.5], [-31.5, 3.5], [-28.5, 6], [-28, 6]]) + circle(r: 3.5, center: [-32, 0]) }
+  ear1 = extrude(ear_plan1, 2)
+  sketch ear_hole1 on xy(2) { h = circle(d: 3.2, center: [-32, 0]) }
+  ear_cut1 = cut(ear_hole1, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

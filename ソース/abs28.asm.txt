@@ -1,0 +1,6 @@
+partdown 2
+assembly "つまみ ABS-28 15mm" {
+  use body = part("abs28_body.part")
+  use line = part("abs28_line.part")
+  joint j1 = fixed(body.o, line.o, same_way: true)
+}

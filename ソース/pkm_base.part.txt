@@ -1,0 +1,14 @@
+partdown 2
+part "底板" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#232325"
+  made by injection_mold
+  // 足のまわりの台 2-φ2.5、突起 2-φ1.0 (間隔 7.5)、高さ 0.9 (図面)
+  sketch plan on xy(0.9) { b = circle(d: 11.3) }
+  base = extrude(plan, 1)
+  sketch boss_plan on xy { b = repeat(circle(d: 2.5), at: [[-2.5, 0], [2.5, 0]]) + repeat(circle(d: 1), at: [[0, -3.75], [0, 3.75]]) }
+  boss = extrude(boss_plan, 0.9)
+  sketch pin_plan on xy(1.9) { h = repeat(circle(d: 0.5), at: [[-2.5, 0], [2.5, 0]]) }
+  pin_hole = cut(pin_plan, depth: 1.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

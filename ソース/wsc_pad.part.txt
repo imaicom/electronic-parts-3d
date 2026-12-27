@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d9b65c"
+  made by "plating"
+  param sx: count = 1 in -1..1 "左右"
+  param sy: count = 1 in -1..1 "前後"
+  // 端子の間 1.13、間隔 1.00 (図面)。幅0.78と半円 R0.23 は採寸
+  sketch plan on xy { p = rect(0.535, 0.78, center: [sx * 0.8325, sy * 0.5]) - circle(d: 0.46, center: [sx * 1.1, sy * 0.5]) }
+  pad = extrude(plan, 0.28)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

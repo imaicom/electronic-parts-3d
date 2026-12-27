@@ -1,0 +1,16 @@
+partdown 2
+part "BMX055 と周辺のIC" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // BMX055 は LGA 3.0×4.5×0.95 の標準寸法。位置は説明書の絵から採寸
+  sketch p0 on xy(1) { r = rect(3, 4.5, center: [0, 0]) }
+  b0 = extrude(p0, 0.95)
+  sketch p1 on xy(1.1) { r = rect(2.9, 1.6, center: [0, 5.1]) }
+  b1 = extrude(p1, 1)
+  sketch p2 on xy(1) { r = rect(2, 2, center: [0, -5.1]) }
+  b2 = extrude(p2, 0.6)
+  sketch dot_plan on xy(1.95) { d = circle(d: 0.35, center: [-1.1, 1.8]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

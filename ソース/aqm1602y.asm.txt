@@ -1,0 +1,16 @@
+partdown 2
+assembly "キャラクター液晶 16文字×2行 AQM1602Y-NLW-FBW" {
+  use frame = part("aqm_frame.part")
+  use low = part("aqm_low.part")
+  use up = part("aqm_up.part")
+  use cells = part("aqm_cells.part")
+  use chip = part("aqm_chip.part")
+  use pins = part("aqm_pins.part")
+  use ak = part("aqm_ak.part")
+  joint j1 = fixed(frame.o, low.o, same_way: true)
+  joint j2 = fixed(frame.o, up.o, same_way: true)
+  joint j3 = fixed(frame.o, cells.o, same_way: true)
+  joint j4 = fixed(frame.o, chip.o, same_way: true)
+  joint j5 = fixed(frame.o, pins.o, same_way: true)
+  joint j6 = fixed(frame.o, ak.o, same_way: true)
+}

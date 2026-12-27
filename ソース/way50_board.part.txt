@@ -1,0 +1,10 @@
+partdown 2
+part "端子板" {
+  material "Phenolic paper" (density: 0.0014 g/mm3)
+  color "#9a6a3a"
+  made by "punch"
+  // rough: 大きさと位置は図から採寸
+  sketch side on yz { p = polygon([[-17.3, -6.9], [-21.6, -3.46], [-22.23, -4.24], [-17.93, -7.68]]) }
+  plate = extrude(side, 14, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

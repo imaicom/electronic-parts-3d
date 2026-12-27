@@ -1,0 +1,11 @@
+partdown 2
+part "ボタン" {
+  material "6061 aluminum"
+  color "#2a2b2e"
+  made by turn
+  // rough: 上の面の浅いくぼみは写真からの推定
+  sketch plan on xy(-3) { b = circle(d: 10.4) }
+  button = extrude(plan, 5.2)
+  rim = chamfer(edges(button.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

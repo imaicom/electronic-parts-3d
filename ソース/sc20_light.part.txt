@@ -1,0 +1,10 @@
+partdown 2
+part "バックライト" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#e6e8ea"
+  made by injection_mold
+  // 厚さ3.8 (図面)。大きさは枠の内側に合わせた推定
+  sketch plan on xy(1.6) { l = rect(94.6, 34.6) }
+  light = extrude(plan, 3.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,22 @@
+partdown 2
+part "ケース 単3x8本 横一列 リード線 BH-381-A" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。58.7 x 121 x 16.5、端の板 2、側壁の高さ 16.4 
+  sketch plan on yz(-27.45) { outline = polygon([[-60.5, 0], [60.5, 0], [60.5, 16.5], [-60.5, 16.5]], corner: [0.4, 0.4, 0.6, 0.6]) }
+  block = extrude(plan, 54.9)
+  sketch room_plan0 on yz(27.35) { r = polygon([[-58.8, 17.5], [-58.8, 1], [-44.45, 1], [-44.45, 5], [-43.75, 5], [-43.75, 1], [-29.75, 1], [-29.75, 5], [-29.05, 5], [-29.05, 1], [-15.05, 1], [-15.05, 5], [-14.35, 5], [-14.35, 1], [-0.35, 1], [-0.35, 5], [0.35, 5], [0.35, 1], [14.35, 1], [14.35, 5], [15.05, 5], [15.05, 1], [29.05, 1], [29.05, 5], [29.75, 5], [29.75, 1], [43.75, 1], [43.75, 5], [44.45, 5], [44.45, 1], [58.8, 1], [58.8, 17.5]]) }
+  room0 = cut(room_plan0, depth: 54.7)
+  sketch low_a on xz(121) { l = polygon([[-27.65, 17.5], [-27.65, 16.4], [27.65, 16.4], [27.65, 17.5]]) }
+  lowa = cut(low_a, depth: 242)
+  sketch end_a on yz(-29.35) { outline = polygon([[-60.5, 0], [60.5, 0], [60.5, 16.5], [-60.5, 16.5]], corner: [0.4, 0.4, 0.6, 0.6]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(27.35) { outline = polygon([[-60.5, 0], [60.5, 0], [60.5, 16.5], [-60.5, 16.5]], corner: [0.4, 0.4, 0.6, 0.6]) }
+  endb = extrude(end_b, 2)
+  sketch exit_plan0 on yz(29.36) { w = circle(d: 1.5, center: [58.6, 3]) }
+  exit0 = cut(exit_plan0, depth: 2.02)
+  sketch exit_plan1 on yz(29.36) { w = circle(d: 1.5, center: [56, 3]) }
+  exit1 = cut(exit_plan1, depth: 2.02)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

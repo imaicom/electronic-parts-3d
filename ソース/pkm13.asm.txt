@@ -1,0 +1,10 @@
+partdown 2
+assembly "圧電スピーカー PKM13EPYH4000-A0" {
+  use case = part("pkm_case.part")
+  use base = part("pkm_base.part")
+  use disc = part("pkm_disc.part")
+  use pin = part("pkm_pin.part")
+  joint j1 = fixed(case.o, base.o, same_way: true)
+  joint j2 = fixed(case.o, disc.o, same_way: true)
+  joint j3 = fixed(case.o, pin.o, same_way: true)
+}

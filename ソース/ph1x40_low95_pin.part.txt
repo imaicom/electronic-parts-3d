@@ -1,0 +1,10 @@
+partdown 2
+part "端子 1x40 低オス 9.54mm" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // 0.64角。樹脂の上 4.5、基板面から下 2.5。商品ページ (長さは実測値) と図面 2211
+  sketch side on xz { p = polygon([[-0.32, -4.64], [-0.16, -5.04], [0.16, -5.04], [0.32, -4.64], [0.32, 4.1], [0.16, 4.5], [-0.16, 4.5], [-0.32, 4.1]]) }
+  pin = extrude(side, 0.64, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

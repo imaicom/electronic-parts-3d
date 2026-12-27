@@ -1,0 +1,10 @@
+partdown 2
+part "端子B (外側)" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by stamp
+  // 板厚 0.3 (図面)。長さと幅は図から採寸。中のばねは省略
+  sketch side on xz { l = polygon([[2.95, -2.2], [3.25, -2.2], [3.25, -12.5], [2.95, -12.5]]) }
+  lug = extrude(side, 2.2, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

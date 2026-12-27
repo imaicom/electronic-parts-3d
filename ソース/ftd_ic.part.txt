@@ -1,0 +1,12 @@
+partdown 2
+part "FT234XD" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // DFN-12 3×3 の標準寸法。位置は写真から採寸
+  sketch p0 on xy(1) { r = rect(3, 3, center: [0.5, -2.1]) }
+  b0 = extrude(p0, 0.75)
+  sketch dot_plan on xy(1.75) { d = circle(d: 0.4, center: [-0.6, -3.2]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

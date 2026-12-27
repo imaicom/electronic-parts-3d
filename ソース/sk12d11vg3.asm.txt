@@ -1,0 +1,15 @@
+partdown 2
+assembly "スライドスイッチ SK-12D11VG3" {
+  use shell = part("skd_shell.part")
+  use base = part("skd_base.part")
+  joint j_base = fixed(shell.o, base.o, same_way: true)
+  use t1 = part("skd_term.part", x: -2)
+  joint j_t1 = fixed(shell.o, t1.o, same_way: true)
+  use t2 = part("skd_term.part", x: 0)
+  joint j_t2 = fixed(shell.o, t2.o, same_way: true)
+  use t3 = part("skd_term.part", x: 2)
+  joint j_t3 = fixed(shell.o, t3.o, same_way: true)
+  use knob = part("skd_knob.part")
+  frame rail = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint slide = prismatic(rail, knob.slide, same_way: true, limit: -1.0..1.0 mm, at: -1.0 mm)
+}

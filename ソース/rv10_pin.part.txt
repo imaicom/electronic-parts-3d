@@ -1,0 +1,10 @@
+partdown 2
+part "軸のかしめ" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by turn
+  // 径は図から採寸
+  sketch plan on xy(4.2) { p = circle(r: 0.75) }
+  head = extrude(plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

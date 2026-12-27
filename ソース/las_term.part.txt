@@ -1,0 +1,15 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d8d9da"
+  made by stamp
+  param x: length = 0 in -5..5 "位置"
+  param y: length = 0 in -3..3 "位置"
+  param across: count = 0 in 0..1 "1なら90度回した向き"
+  // 幅 1.8、厚さ 0.4、後ろへ 5.6 (図面)。並びは図から採寸
+  let w = 1.8 - 1.4 * across
+  let t = 0.4 + 1.4 * across
+  sketch plan on xy(-29.5) { p = rect(w, t, center: [x, y]) }
+  blade = extrude(plan, 5.6, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

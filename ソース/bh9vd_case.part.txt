@@ -1,0 +1,16 @@
+partdown 2
+part "ケース 006P ねじ止め・ラグ端子 BH-9V-1Ds" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。54 x 29.6 x 20.6、側壁 11.6 + 28.6 + 12.2、端の低い壁 7.8、穴 φ3.3 が 22.3 x 23.8 (図面)
+  sketch plan on xy { o = rect(54, 29.6, corner: 1) }
+  block = extrude(plan, 20.6)
+  sketch room_plan on yz(24.5) { r = polygon([[-13.4, 21], [-13.4, 2.8], [13.4, 2.8], [13.4, 21]]) }
+  room = cut(room_plan, depth: 49.9)
+  sketch low_plan on xz(40) { l = polygon([[-28, 21], [-28, 7.8], [-25.4, 7.8], [-25.4, 21]]) + polygon([[-13.8, 21], [-13.8, 2.8], [14.8, 2.8], [14.8, 21]]) }
+  low = cut(low_plan, depth: 80)
+  sketch hole_plan on xy(2.8) { h = repeat(circle(d: 3.3), at: [[-10.8, -11.9], [-10.8, 11.9], [11.5, -11.9], [11.5, 11.9]]) }
+  holes = cut(hole_plan, depth: 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

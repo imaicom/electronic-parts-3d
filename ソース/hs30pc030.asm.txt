@@ -1,0 +1,11 @@
+partdown 2
+assembly "放熱器 30PC030-01030" {
+  use body = part("hs_body.part")
+  use pin = part("hs_pin.part", copies: 2)
+  use clip = part("hs_clip.part")
+  // 原点は2本のピンの中央、基板面
+  frame seat = place(origin: [0, -17.4, 0], z: [0, 0, 1], x: [1, 0, 0])
+  joint placed_body = fixed(seat, body.o, same_way: true)
+  joint pins = fixed(body.pins, pin.seat, same_way: false)
+  joint clip_in = fixed(body.groove, clip.foot, same_way: true)
+}

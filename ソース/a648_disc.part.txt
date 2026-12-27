@@ -1,0 +1,9 @@
+partdown 2
+part "銀色の板" {
+  material "6061 aluminum"
+  color "#d9dbdd"
+  made by stamp
+  sketch plan on xy(16.6) { d = circle(r: 11.75) }
+  disc = extrude(plan, 0.35)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

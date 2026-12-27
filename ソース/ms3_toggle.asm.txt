@@ -1,0 +1,16 @@
+partdown 2
+assembly "トグルスイッチ 2MS3-T1-B4-M2-Q-E" {
+  use body = part("ms3_case.part")
+  use housing = part("ms3_housing.part")
+  use bush = part("ms3_bush.part")
+  use lever = part("ms3_lever.part")
+  use t1 = part("ms3_term.part", x: -2.54)
+  use t2 = part("ms3_term.part", x: 0.00)
+  use t3 = part("ms3_term.part", x: 2.54)
+  joint j1 = fixed(body.o, housing.o, same_way: true)
+  joint j2 = fixed(body.o, bush.o, same_way: true)
+  joint j3 = fixed(body.o, lever.o, same_way: true)
+  joint j4 = fixed(body.o, t1.o, same_way: true)
+  joint j5 = fixed(body.o, t2.o, same_way: true)
+  joint j6 = fixed(body.o, t3.o, same_way: true)
+}

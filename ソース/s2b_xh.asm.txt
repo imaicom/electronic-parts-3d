@@ -1,0 +1,7 @@
+partdown 2
+assembly "XHコネクタ S2B-XH-A (サイド型)" {
+  param poles: count = 2 in 2..16 "極数"
+  use housing = part("xh_side_housing.part", poles: poles)
+  use pins = part("xh_side_pin.part", copies: poles)
+  joint seats = fixed(housing.pins, pins.o, same_way: true)
+}

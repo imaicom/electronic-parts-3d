@@ -1,0 +1,10 @@
+partdown 2
+part "+ の缶" {
+  material "304 stainless"
+  color "#b4b9be"
+  made by stamp
+  // 原点は中心、+ の面。φ20.0、厚さ 3.2 (図面)。段の位置と角の丸みは採寸
+  sketch half on xz { h = polygon([[0, 0], [10, 0], [10, 2.7], [9.55, 2.7], [9.55, 0.6], [0, 0.6]], corner: [0, 0.5, 0.35, 0, 0, 0]) }
+  can = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

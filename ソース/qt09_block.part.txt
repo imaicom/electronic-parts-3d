@@ -1,0 +1,10 @@
+partdown 2
+part "ピンの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 裏の面から 2.54。図から採寸
+  sketch plan on xy { b = rect(17.78, 2.5, center: [0, 13.85]) - repeat(rect(0.64, 0.64), at: [[-7.62, 13.85], [-5.08, 13.85], [-2.54, 13.85], [0, 13.85], [2.54, 13.85], [5.08, 13.85], [7.62, 13.85]]) }
+  block = extrude(plan, 2.54, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

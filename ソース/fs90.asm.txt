@@ -1,0 +1,6 @@
+partdown 2
+assembly "サーボ FS90" {
+  use case = part("fs90_case.part", below: 15.7)
+  use output = part("fs90_output.part")
+  joint turn = revolute(case.o, output.o, same_way: true, limit: -90..90 deg, at: 0 deg)
+}

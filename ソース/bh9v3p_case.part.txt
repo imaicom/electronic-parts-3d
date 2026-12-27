@@ -1,0 +1,20 @@
+partdown 2
+part "ケース 006P ピン BH-9V-3P24" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。54 x 30 x 20.7、爪 15.4、底 2.6、穴 φ2.5 とまわりの φ4.0 深さ 1.0 (図面)。裏の小さな足は省略
+  sketch plan on xz { s = polygon([[-27, 0], [27, 0], [27, 20.7], [25.1, 20.7], [25.1, 19.8], [0, 2.6], [-27, 2.6]]) }
+  body = extrude(plan, 30, both: true)
+  sketch room_plan on yz(25.1) { r = polygon([[-13.5, 25], [-13.5, 2.6], [13.5, 2.6], [13.5, 25]]) }
+  room = cut(room_plan, depth: 60)
+  sketch claw_plan on xz { c = polygon([[-27, 2.5], [-25, 2.5], [-25, 13.4], [-24.8, 15.4], [-26, 15.4], [-27, 13]]) }
+  claw = extrude(claw_plan, 20, both: true)
+  sketch hole_plan on xy(2.6) { h = repeat(circle(d: 2.5), at: [[-14.5, 11], [13.5, 11], [-0.5, -11]]) }
+  holes = cut(hole_plan, depth: 4)
+  sketch cb_plan on xy(2.6) { h = repeat(circle(d: 4), at: [[-14.5, 11], [13.5, 11], [-0.5, -11]]) }
+  cbore = cut(cb_plan, depth: 1)
+  sketch pin_plan on xy(2.6) { h = repeat(circle(d: 1.2), at: [[24.7, 6.4], [24.7, -6.4]]) }
+  pin_holes = cut(pin_plan, depth: 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

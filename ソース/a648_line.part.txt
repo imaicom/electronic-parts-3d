@@ -1,0 +1,9 @@
+partdown 2
+part "指標" {
+  material "Paint" (density: 0.0012 g/mm3)
+  color "#f2f2ee"
+  made by paint
+  sketch plan on xz { l = polygon([[11.9, 16.7], [12.7, 16.7], [13.2, 16.3], [13.9, 15.2], [14.15, 15.4], [13.4, 16.6], [12.6, 17], [11.9, 17]]) }
+  line = extrude(plan, 0.9, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

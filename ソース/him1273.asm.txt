@@ -1,0 +1,16 @@
+partdown 2
+assembly "タクトスイッチ 1273HIM-160G-G" {
+  use base = part("him_base.part")
+  use plate = part("him_plate.part")
+  use stem = part("him_stem.part")
+  use leg1 = part("him_leg.part", side: -1, y: 2.5)
+  use leg2 = part("him_leg.part", side: 1, y: 2.5)
+  use leg3 = part("him_leg.part", side: -1, y: -2.5)
+  use leg4 = part("him_leg.part", side: 1, y: -2.5)
+  joint j1 = fixed(base.o, plate.o, same_way: true)
+  joint j2 = fixed(base.o, stem.o, same_way: true)
+  joint j3 = fixed(base.o, leg1.o, same_way: true)
+  joint j4 = fixed(base.o, leg2.o, same_way: true)
+  joint j5 = fixed(base.o, leg3.o, same_way: true)
+  joint j6 = fixed(base.o, leg4.o, same_way: true)
+}

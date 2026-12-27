@@ -1,0 +1,22 @@
+partdown 2
+assembly "電池ボックス 単5x1本 両端リード線 BH-511-2A" {
+  use case = part("bh511_case.part")
+  frame at_red = place(origin: [15.65, -5.8, 1.4], z: [1, 0, 0], x: [0, 0, 1])
+  use red = part("bb_lead_red.part")
+  joint j_red = fixed(at_red, red.o, same_way: true)
+  frame at_black = place(origin: [-15.65, -5.8, 1.4], z: [-1, 0, 0], x: [0, 0, 1])
+  use black = part("bb_lead_black.part")
+  joint j_black = fixed(at_black, black.o, same_way: true)
+  frame at_plate1p = place(origin: [15.65, 0, 7.1], z: [-1, 0, 0], x: [0, 0, 1])
+  use plate1p = part("bb_plate6.part")
+  joint j_plate1p = fixed(at_plate1p, plate1p.o, same_way: true)
+  frame at_spring1 = place(origin: [-15.65, 0, 7.1], z: [1, 0, 0], x: [0, 0, 1])
+  use spring1 = part("bb_sp_n_05_75.part")
+  joint j_spring1 = fixed(at_spring1, spring1.o, same_way: true)
+  frame at_can1 = place(origin: [0.24, 0, 7.1], z: [1, 0, 0], x: [0, 0, 1])
+  use can1 = part("bb_n_can.part")
+  joint j_can1 = fixed(at_can1, can1.o, same_way: true)
+  frame at_sleeve1 = place(origin: [0.24, 0, 7.1], z: [1, 0, 0], x: [0, 0, 1])
+  use sleeve1 = part("bb_n_sleeve.part")
+  joint j_sleeve1 = fixed(at_sleeve1, sleeve1.o, same_way: true)
+}

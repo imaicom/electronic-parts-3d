@@ -1,0 +1,10 @@
+partdown 2
+part "押しボタン" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#c9973a"
+  made by injection_mold
+  // 位置と丸みは図から採寸。色は商品写真
+  sketch half on xz { h = path([-2.77, 8.2], line([-1.67, 8.2]), line([-1.67, 10.3]), arc([-2.77, 10.88], through: [-2.17, 10.7374])) }
+  button = revolve(half, axis: [[-2.77, 0], [-2.77, 1]])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

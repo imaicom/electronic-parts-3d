@@ -1,0 +1,10 @@
+partdown 2
+part "上のガラスと偏光板" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#14161b"
+  made by cut
+  // 見える範囲 22.14×15.42、光る範囲 20.14×13.42 (図面)。上のガラスの長さは推定
+  sketch plan on xy(1.95) { g = rect(25.7, 18, center: [0, 2.1]) - rect(20.14, 13.42, center: [0, 2.29]) }
+  glass = extrude(plan, 0.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

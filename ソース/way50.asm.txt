@@ -1,0 +1,12 @@
+partdown 2
+assembly "スピーカー WAY50-1-8F32P-01 50mm" {
+  use body = part("way50_frame.part")
+  use gasket = part("way50_gasket.part")
+  use cone = part("way50_cone.part")
+  use magnet = part("way50_magnet.part")
+  use board = part("way50_board.part")
+  joint j1 = fixed(body.o, gasket.o, same_way: true)
+  joint j2 = fixed(body.o, cone.o, same_way: true)
+  joint j3 = fixed(body.o, magnet.o, same_way: true)
+  joint j4 = fixed(body.o, board.o, same_way: true)
+}

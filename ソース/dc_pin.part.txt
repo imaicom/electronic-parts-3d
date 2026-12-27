@@ -1,0 +1,10 @@
+partdown 2
+part "中心のピン" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by turn
+  // φ2.0 (図面)。先端の引っ込み1.2と後ろのかしめ頭は採寸・推定
+  sketch half on yz { p = polygon([[1.2, 6.5], [14.26, 6.5], [14.26, 7.95], [13.8, 7.95], [13.8, 7.5], [1.2, 7.5]], corner: [0, 0, 0.2, 0, 0, 0.6]) }
+  pin = revolve(half, axis: [[0, 6.5], [1, 6.5]])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

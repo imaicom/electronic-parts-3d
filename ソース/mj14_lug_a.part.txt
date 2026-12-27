@@ -1,0 +1,14 @@
+partdown 2
+part "端子A (中心)" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by stamp then bend
+  // 板厚 0.3 (図面)、後ろの端まで 14.0 (図面 8 + 1.9 + 4.1)。幅と穴は採寸
+  sketch side on xz { l = polygon([[1.4, -9.9], [-3.05, -9.9], [-3.05, -14], [-2.75, -14], [-2.75, -10.2], [1.4, -10.2]]) }
+  lug = extrude(side, 2.6, both: true)
+  sketch pin_plan on xy(-9.9) { h = circle(d: 1.18) }
+  pin_hole = cut(pin_plan, depth: 0.3)
+  sketch wire_plan on yz(-2.75) { h = circle(d: 1.2, center: [0, -12.7]) }
+  wire_hole = cut(wire_plan, depth: 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

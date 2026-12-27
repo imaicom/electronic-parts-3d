@@ -1,0 +1,32 @@
+partdown 2
+part "XH ベース トップ型" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#f0f2ea"
+  made by injection_mold
+  // 原点はピン列の中央、基板面。手前 (-Y) が切欠き側
+  param poles: count = 2 in 2..16 "極数"
+  let b = (poles - 1) * 2.5 + 4.9
+  // 窓の外側の端と幅。2極では左右がつながって1つの窓になる (採寸)
+  let edge = b / 2 - [1.95, 1.8][min(poles - 2, 1)]
+  let win = [1.8, 1.3][min(poles - 2, 1)]
+  sketch plan on xy { outline = rect(b, 5.75, center: [0, 0.525]) }
+  block = extrude(plan, 7)
+  // rough: 内側の壁の厚みと深さは推定
+  sketch room_plan on block.top { room = rect(b - 1.5, 4.25, center: [0, 0.525]) }
+  room = cut(room_plan, depth: 5)
+  // 左右の壁の切欠き (採寸)
+  sketch notch_plan on yz { notch = rect(1, 4, center: [-1.18, 6.8], corner: [0.8, 0, 0, 0]) }
+  notches = cut(notch_plan)
+  // 手前の窓。2極は1つ、3極以上は両端に2つ (採寸)
+  sketch mouth_plan on xz(4) {
+    window_l = rect(win, 4.3, center: [-edge + win / 2, 6.45 - [0, 0.5][min(poles - 2, 1)]], corner: [0.6, 0, 0, 0])
+    window_r = rect(win, 4.3, center: [edge - win / 2, 6.45 - [0, 0.5][min(poles - 2, 1)]], corner: [0, 0.6, 0, 0])
+  }
+  mouth = cut(mouth_plan, depth: 3)
+  // 底の逃げ
+  sketch relief_plan on xy { reliefs = repeat(rect(1.8, 1.4), at: row(from: [-(poles - 1) * 1.25, -2.15], to: [(poles - 1) * 1.25, -2.15], count: poles)) }
+  relief = cut(relief_plan, depth: 0.7, from: -0.7)
+  pin_holes = hole(room.floor, at: row(from: [-(poles - 1) * 1.25, 0], to: [(poles - 1) * 1.25, 0], count: poles), d: 0.92)
+  frame pins = axis(pin_holes, at: room.floor)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

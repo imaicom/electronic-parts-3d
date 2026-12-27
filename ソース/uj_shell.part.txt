@@ -1,0 +1,21 @@
+partdown 2
+part "シェル" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp then bend
+  // 原点は左右の中央、口の先端、基板面。口が −Y。幅8.94、奥行6.73、高さ3.16、内側 8.34×2.56、板厚0.30、足は口から 2.60 と 6.40・下へ1.10 (図面)
+  // rough: 上の後ろの切欠きと、下の窓は図と写真からの採寸
+  sketch ring_plan on xz { r = rect(8.94, 3.16, center: [0, 1.58], corner: 1.57) - rect(8.34, 2.56, center: [0, 1.58], corner: 1.27) }
+  ring = extrude(ring_plan, 6.73, down: true)
+  sketch leg_r_plan on yz(4.17) { s = polygon([[2.2, 1.7], [2.2, -0.75], [2.45, -1.1], [2.75, -1.1], [3, -0.75], [3, 1.7]]) + polygon([[5.93, 1.7], [5.93, -0.75], [6.18, -1.1], [6.48, -1.1], [6.73, -0.75], [6.73, 1.7]]) }
+  leg_r = extrude(leg_r_plan, 0.3)
+  sketch leg_l_plan on yz(-4.47) { s = polygon([[2.2, 1.7], [2.2, -0.75], [2.45, -1.1], [2.75, -1.1], [3, -0.75], [3, 1.7]]) + polygon([[5.93, 1.7], [5.93, -0.75], [6.18, -1.1], [6.48, -1.1], [6.73, -0.75], [6.73, 1.7]]) }
+  leg_l = extrude(leg_l_plan, 0.3)
+  sketch notch_plan on xy(3.2) { s = rect(1.9, 0.6, center: [-1.85, 6.5]) + rect(1.9, 0.6, center: [1.85, 6.5]) }
+  notch = cut(notch_plan, depth: 0.5)
+  sketch floor_plan on xy(0.4) { s = rect(7, 1.2, center: [0, 6.2]) }
+  floor = cut(floor_plan, depth: 0.5)
+  sketch window_plan on xy(0.4) { s = rect(1.8, 1.2, center: [-2.7, 2.7]) + rect(1.8, 1.2, center: [2.7, 2.7]) }
+  window = cut(window_plan, depth: 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

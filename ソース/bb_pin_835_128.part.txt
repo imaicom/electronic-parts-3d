@@ -1,0 +1,12 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d5d3cb"
+  made by "wire forming"
+  // φ0.8、輪 φ4.5/φ2.5、底から 12.8 出る (図面)。原点は底の面の高さ、ピンの中心
+  sketch ring_plan on yz { r = circle(d: 4.5, center: [0, 8.35]) - circle(d: 2.5, center: [0, 8.35]) }
+  ring = extrude(ring_plan, 0.8, both: true)
+  sketch plan on xy(-12.8) { p = circle(d: 0.8) }
+  wire = extrude(plan, 19.65)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

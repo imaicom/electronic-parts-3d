@@ -1,0 +1,12 @@
+partdown 2
+part "単3電池 (金属)" {
+  material "電池" (density: 0.0028 g/mm3)
+  color "#d0d3d6"
+  made by "deep drawing"
+  // 単3形 最大 φ14.5 x 50.5 (規格)。突起 φ5.2 x 1.2。原点は中央、+Z がプラス
+  sketch plan on xy(-25.25) { c = circle(d: 14) }
+  can = extrude(plan, 49.3)
+  sketch nub_plan on xy(23.9) { n = circle(d: 5.2) }
+  nub = extrude(nub_plan, 1.35)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

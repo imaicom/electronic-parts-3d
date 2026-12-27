@@ -1,0 +1,10 @@
+partdown 2
+assembly "チキンヘッドつまみ 32mm K-66" {
+  use body = part("k66_body.part")
+  use line = part("k66_line.part")
+  use insert = part("k66_insert.part")
+  use screw = part("k66_screw.part")
+  joint j1 = fixed(body.o, line.o, same_way: true)
+  joint j2 = fixed(body.o, insert.o, same_way: true)
+  joint j3 = fixed(body.o, screw.o, same_way: true)
+}

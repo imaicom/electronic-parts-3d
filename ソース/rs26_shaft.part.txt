@@ -1,0 +1,13 @@
+partdown 2
+part "軸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#202124"
+  made by injection_mold
+  // φ6.35、取付面から38 (図面)。平らな面 5.5 の長さは図の対角線の印の範囲とした
+  sketch shaft_half on xz { r = polygon([[0, -11], [3.175, -11], [3.175, 37.5], [2.7, 38], [0, 38]]) }
+  shaft = revolve(shaft_half, axis: y)
+
+  sketch flat_plan on xy(38.1) { f = rect(8, 3, center: [0, -3.825]) }
+  flat = cut(flat_plan, depth: 29.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

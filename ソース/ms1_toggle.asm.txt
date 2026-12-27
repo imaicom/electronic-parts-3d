@@ -1,0 +1,20 @@
+partdown 2
+assembly "トグルスイッチ 2MS1-T1-B4-VS2-Q-E" {
+  use body = part("ms1_case.part")
+  use housing = part("ms1_housing.part")
+  use bracket = part("ms1_bracket.part")
+  use bush = part("ms1_bush.part")
+  use t1 = part("ms3_term.part", x: -2.54)
+  use t2 = part("ms3_term.part", x: 0.00)
+  use t3 = part("ms3_term.part", x: 2.54)
+  joint j1 = fixed(body.o, housing.o, same_way: true)
+  joint j2 = fixed(body.o, bracket.o, same_way: true)
+  joint j3 = fixed(body.o, bush.o, same_way: true)
+  joint j4 = fixed(body.o, t1.o, same_way: true)
+  joint j5 = fixed(body.o, t2.o, same_way: true)
+  joint j6 = fixed(body.o, t3.o, same_way: true)
+  // ON-ON なので、レバーは必ずどちらかに倒れている。角度11度は推定
+  use lever = part("ms1_lever.part")
+  frame pivot = place(origin: [0, 0, 12], z: [0, -1, 0], x: [1, 0, 0])
+  joint tilt = revolute(pivot, lever.tilt, same_way: true, limit: -11..11 deg, at: 11 deg)
+}

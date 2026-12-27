@@ -1,0 +1,13 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // ピッチ5、穴 1.5×1.6 (図面)。後ろへ曲がる形は図から採寸
+  param x: length = 0 in -5..5 "左右の位置"
+  sketch side_plan on yz(x) { s = polygon([[-8.5, -1.8], [-8.5, -1.4], [-13.4, -1.4], [-13.4, -6.6], [-12.9, -6.6], [-12.9, -1.8]]) }
+  lug = extrude(side_plan, 2.4, both: true)
+  sketch hole_plan on xz { h = rect(1.6, 1.5, center: [x, -5]) }
+  wire_hole = cut(hole_plan, depth: 40, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

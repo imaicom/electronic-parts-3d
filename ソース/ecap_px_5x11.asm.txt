@@ -1,0 +1,14 @@
+partdown 2
+assembly "電解コンデンサ PX 25V100μF φ5×11" {
+  use body = part("ecap_sleeve.part", dia: 5, len: 11)
+  use band = part("ecap_band.part", dia: 5, len: 11)
+  use top = part("ecap_top.part", dia: 5, len: 11)
+  use seal = part("ecap_seal.part", dia: 5)
+  use plus = part("ecap_lead.part", x: -1.0, d: 0.5, out: 19)
+  use minus = part("ecap_lead.part", x: 1.0, d: 0.5, out: 15)
+  joint j1 = fixed(body.o, band.o, same_way: true)
+  joint j2 = fixed(body.o, top.o, same_way: true)
+  joint j3 = fixed(body.o, seal.o, same_way: true)
+  joint j4 = fixed(body.o, plus.o, same_way: true)
+  joint j5 = fixed(body.o, minus.o, same_way: true)
+}

@@ -1,0 +1,8 @@
+partdown 2
+assembly "リードスイッチ MKA-10110" {
+  use glass = part("reed_glass.part")
+  use lead_l = part("reed_lead.part", side: -1)
+  use lead_r = part("reed_lead.part", side: 1)
+  joint j1 = fixed(glass.o, lead_l.o, same_way: true)
+  joint j2 = fixed(glass.o, lead_r.o, same_way: true)
+}

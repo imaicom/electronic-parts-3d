@@ -1,0 +1,16 @@
+partdown 2
+assembly "モータードライバーモジュール AE-DRV8835-S" {
+  use pcb = part("drv_pcb.part")
+  use lands = part("drv_lands.part")
+  use ic = part("drv_ic.part")
+  use c = part("drv_c.part")
+  use ce = part("drv_ce.part")
+  use ins = part("drv_ins.part")
+  use pin = part("drv_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, c.o, same_way: true)
+  joint j4 = fixed(pcb.o, ce.o, same_way: true)
+  joint j5 = fixed(pcb.o, ins.o, same_way: true)
+  joint j6 = fixed(pcb.o, pin.o, same_way: true)
+}

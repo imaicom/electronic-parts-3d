@@ -1,0 +1,21 @@
+partdown 2
+part "本体" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は枠の裏 (板の表面)。操作面が +Z。枠 21 x 15 x 2、胴 19 x 13、板の裏へ 12.5 (図面)
+  sketch body_plan on xy { p = rect(19, 13) }
+  body = extrude(body_plan, 12.5, down: true)
+  sketch frame_plan on xy { p = rect(21, 15, corner: 0.4) }
+  bezel = extrude(frame_plan, 2)
+  rim = fillet(edges(bezel.end), 0.4)
+  // 操作部の窓 15 x 9.4 (図面)。深さは推定
+  sketch window_plan on xy(2) { p = rect(15, 9.4) }
+  window = cut(window_plan, depth: 7)
+  // 板に留まる爪の逃げ。採寸
+  sketch clip_a on yz(9.5) { p = rect(7, 8.2, center: [0, -4.1]) }
+  relief_a = cut(clip_a, depth: 1)
+  sketch clip_b on yz(-8.5) { p = rect(7, 8.2, center: [0, -4.1]) }
+  relief_b = cut(clip_b, depth: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "ボタン 赤" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#d62a1c"
+  made by injection_mold
+  // φ3.5、端子の列から先まで3.85 (図面)
+  sketch plan on xz { s = circle(d: 3.5, center: [0, 4]) }
+  stem = extrude(plan, 7.7, both: true)
+  sketch trim_plan on xy(9) { t = rect(9, 6, center: [0, 1.2]) }
+  trim = cut(trim_plan, depth: 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

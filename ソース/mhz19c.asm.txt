@@ -1,0 +1,16 @@
+partdown 2
+assembly "CO2センサーモジュール MH-Z19C" {
+  use pcb = part("mhz_pcb.part")
+  use lands = part("mhz_lands.part")
+  use cover = part("mhz_cover.part")
+  use filter = part("mhz_filter.part")
+  use core = part("mhz_core.part")
+  use ins = part("mhz_ins.part")
+  use pin = part("mhz_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, cover.o, same_way: true)
+  joint j3 = fixed(pcb.o, filter.o, same_way: true)
+  joint j4 = fixed(pcb.o, core.o, same_way: true)
+  joint j5 = fixed(pcb.o, ins.o, same_way: true)
+  joint j6 = fixed(pcb.o, pin.o, same_way: true)
+}

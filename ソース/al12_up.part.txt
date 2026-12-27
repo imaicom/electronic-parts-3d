@@ -1,0 +1,12 @@
+partdown 2
+part "上のガラスと偏光板" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#12151d"
+  made by cut
+  // 偏光板 25.9×8.8、パネルの厚さ1.45 (図面)。上のガラスの長さは図から採寸
+  sketch plan on xy(2) { g = rect(26.5, 11.5, center: [-0.75, 0.45]) }
+  glass = extrude(plan, 0.65)
+  sketch pol_plan on xy(2.65) { p = rect(25.9, 8.8, center: [-0.7, 1.3]) - rect(22.384, 5.584, center: [-0.708, 1.308]) }
+  polarizer = extrude(pol_plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

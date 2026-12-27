@@ -1,0 +1,22 @@
+partdown 2
+part "ケース CR123A用 ピン BHC-CR123A" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。43 x 18 x 14、端の板 3、側壁の高さ 7、切り欠き 7 
+  sketch plan on yz(-18.6) { outline = polygon([[-9, 0], [9, 0], [9, 14], [-9, 14]], corner: [0.4, 0.4, 1.4, 1.4]) }
+  block = extrude(plan, 37.2)
+  sketch room_plan0 on yz(18.5) { r = polygon([[-8.4, 15], [-8.4, 1], [8.4, 1], [8.4, 15]]) }
+  room0 = cut(room_plan0, depth: 37)
+  sketch low_a on xz(18) { l = polygon([[-18.8, 15], [-18.8, 7], [-8, 7], [-8, 7], [8, 7], [8, 7], [18.8, 7], [18.8, 15]]) }
+  lowa = cut(low_a, depth: 36)
+  sketch end_a on yz(-21.5) { outline = polygon([[-9, 0], [9, 0], [9, 14], [-9, 14]], corner: [0.4, 0.4, 1.5, 1.5]) }
+  enda = extrude(end_a, 3)
+  sketch end_b on yz(18.5) { outline = polygon([[-9, 0], [9, 0], [9, 14], [-9, 14]], corner: [0.4, 0.4, 1.5, 1.5]) }
+  endb = extrude(end_b, 3)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 2.5), at: [[-14, 0], [14, 0]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  sketch slot_plan0 on xy(1) { s = rect(18, 9, center: [0, 0], corner: 0.6) }
+  slot0 = cut(slot_plan0, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,4 @@
+partdown 2
+assembly "QIコネクタ用の端子" {
+  use contact = part("qi_contact.part")
+}

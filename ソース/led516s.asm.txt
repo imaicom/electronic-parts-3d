@@ -1,0 +1,4 @@
+partdown 2
+assembly "5mm LED用ブラケット LED5-16S" {
+  use body = part("led516_body.part")
+}

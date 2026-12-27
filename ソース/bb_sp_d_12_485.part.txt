@@ -1,0 +1,9 @@
+partdown 2
+part "マイナス側のばね" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by "wire forming"
+  // 線の太さ 1.2 (図面)。巻き数と外径は推定。電池で縮んだ長さ。原点は壁側の端
+  coil = tube(along: helix(d: 14, pitch: 1.27, turns: 2.827, about: place(origin: [0, 0, 0.63], z: [0, 0, 1], x: [1, 0, 0])), d: 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

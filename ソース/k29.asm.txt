@@ -1,0 +1,8 @@
+partdown 2
+assembly "アルミつまみ 13.7mm K-29-6.1" {
+  use body = part("k29_body.part")
+  use dot = part("k29_dot.part")
+  use screw = part("k29_screw.part")
+  joint j1 = fixed(body.o, dot.o, same_way: true)
+  joint j2 = fixed(body.o, screw.o, same_way: true)
+}

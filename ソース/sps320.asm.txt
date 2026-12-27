@@ -1,0 +1,12 @@
+partdown 2
+assembly "ドアセンサー SPS-320" {
+  use switch_case = part("sps_case.part")
+  use wire_a = part("sps_wire.part", x: -0.8)
+  use wire_b = part("sps_wire.part", x: 0.8)
+  joint j1 = fixed(switch_case.o, wire_a.o, same_way: true)
+  joint j2 = fixed(switch_case.o, wire_b.o, same_way: true)
+  // 磁石側。形は同じ。離れる距離は使い方で変わるので、ここでは 16 に置いた
+  use magnet_case = part("sps_case.part")
+  frame at_magnet = place(origin: [0, -16, 0], z: [0, 0, 1], x: [1, 0, 0])
+  joint magnet_place = fixed(at_magnet, magnet_case.o, same_way: true)
+}

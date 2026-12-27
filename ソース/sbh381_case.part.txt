@@ -1,0 +1,24 @@
+partdown 2
+part "ケース 単3x8本 ふた・スイッチ付き SBH-381AS" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。70 x 127 x 19、外側の壁の高さ 12、端の板 2 
+  sketch plan on xy { o = rect(70, 127, corner: 1) }
+  block = extrude(plan, 12)
+  sketch end_plan on xy { e = rect(2, 127, center: [-34, 0], corner: [1, 0, 0, 1]) }
+  end = extrude(end_plan, 19)
+  sketch lip_plan on xy(11.9) { l = rect(67.2, 125.2, center: [0.5, 0], corner: 0.5) }
+  lip = extrude(lip_plan, 1.3)
+  sketch room_plan on xy(13.2) { r = rect(53.1, 14.55, center: [-6.45, -53.725]) + rect(53.1, 14.55, center: [-6.45, -38.375]) + rect(53.1, 14.55, center: [-6.45, -23.025]) + rect(53.1, 14.55, center: [-6.45, -7.675]) + rect(53.1, 14.55, center: [-6.45, 7.675]) + rect(53.1, 14.55, center: [-6.45, 23.025]) + rect(53.1, 14.55, center: [-6.45, 38.375]) + rect(53.1, 14.55, center: [-6.45, 53.725]) + rect(12.1, 122, center: [27.15, 0]) }
+  room = cut(room_plan, depth: 11.7)
+  sketch window_plan on yz(35.01) { w = rect(7, 3.4, center: [42, 6]) }
+  window = cut(window_plan, depth: 1.83)
+  sketch exit_plan on yz(35.01) { e = repeat(circle(d: 1.5), at: [[-50, 4.5], [-52.5, 4.5]]) }
+  exits = cut(exit_plan, depth: 3)
+  sketch latch_plan on xy(19) { l = rect(2.4, 5.8, center: [-34, -31.75]) + rect(2.4, 5.8, center: [-34, 31.75]) }
+  latch = cut(latch_plan, depth: 3.1)
+  sketch tab_plan on yz(35) { t = rect(12.4, 5.2, center: [0, 10.7]) }
+  tab_seat = cut(tab_plan, depth: 1.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

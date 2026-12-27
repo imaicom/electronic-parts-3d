@@ -1,0 +1,21 @@
+partdown 2
+assembly "ロータリーエンコーダー RE160F-40E3-20A-24P" {
+  param panel: length = 2 in 0.5..4 "取り付ける板の厚さ"
+  use frame = part("re160_frame.part")
+  use body = part("re160_body.part")
+  use t_a = part("re160_term.part", x: -5)
+  use t_b = part("re160_term.part", x: 0)
+  use t_c = part("re160_term.part", x: 5)
+  use washer1 = part("re160_washer1.part", panel: panel)
+  use washer2 = part("re160_washer2.part", panel: panel)
+  use nut = part("re160_nut.part", panel: panel)
+  use shaft = part("re160_shaft.part")
+  joint j1 = fixed(frame.o, body.o, same_way: true)
+  joint j2 = fixed(frame.o, t_a.o, same_way: true)
+  joint j3 = fixed(frame.o, t_b.o, same_way: true)
+  joint j4 = fixed(frame.o, t_c.o, same_way: true)
+  joint j5 = fixed(frame.o, washer1.o, same_way: true)
+  joint j6 = fixed(frame.o, washer2.o, same_way: true)
+  joint j7 = fixed(frame.o, nut.o, same_way: true)
+  joint turn = revolute(frame.o, shaft.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

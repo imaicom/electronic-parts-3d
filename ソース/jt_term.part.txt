@@ -1,0 +1,11 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp
+  param at: length = 0 in -2.1..2.1 "列の中の位置 (図面 間隔2.0)"
+  // 幅 0.8、厚さ 0.3、中心から 8.6、下へ 3.0 (図面)。上の座は採寸
+  sketch plan on xz(-8.45) { t = polygon([[at - 0.4, 1.35], [at - 0.4, -2.7], [at - 0.15, -3], [at + 0.15, -3], [at + 0.4, -2.7], [at + 0.4, 1.35]]) }
+  t = extrude(plan, 0.3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "レバー" {
+  material "304 stainless"
+  color "#c9ccd1"
+  made by stamp then bend
+  // 図面: 板厚 0.3、幅 3.6、先端 R1.3、左の穴から先端の中心まで 15.8。動作位置 OP 10.7 の姿勢 (図面の実線)
+  param tip_x: length = 11.05 in 10..12 "先端の中心 (図面 15.8 から)"
+  sketch side on xz { l = stroke([-6.6, 10.2], line([-6.6, 10.55]), arc([-6.1, 11.05], center: [-6.1, 10.55], way: cw), line([tip_x - 1.45, 11.05]), arc([tip_x - 1.15, 11.35], center: [tip_x - 1.45, 11.35], way: ccw), line([tip_x - 1.15, 11.9]), arc([tip_x + 1.15, 11.9], center: [tip_x, 11.9], way: cw), width: 0.3) }
+  lever = extrude(side, 3.6, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

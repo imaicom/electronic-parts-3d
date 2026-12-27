@@ -1,0 +1,27 @@
+partdown 2
+part "放熱器 本体 (30PC030)" {
+  material "Aluminium 6063" (density: 0.0027 g/mm3)
+  color "#26282b"
+  made by "extrusion" then saw then coat as "Aluminium extrusion"
+  or made by machine, material "6061-T6"
+
+  param length: length = 30 in 20..100 "切断長さ L (図面 30)"
+  param half_w: length = 15 in 12..20 "幅の半分 (図面 30)"
+  param pin_x: length = 11.375 in 10..13 "ピン位置 (図面 22.75 の半分)"
+
+  // 図面の断面。15 / 27.6 / 12.6 / 8 / 2.4 は記載寸法、フィン厚1.0と溝の段は図から採寸
+  let right_side = [[0, 19], [2.25, 19], [2.25, 30], [3.25, 30], [3.25, 17], [7.74, 17], [7.74, 30], [8.74, 30], [8.74, 19], [10.975, 19], [10.975, 17], [11.775, 17], [11.775, 19], [14, 19], [14, 30], [half_w, 30], [half_w, 0], [13.8, 0], [13.8, 15], [6.3, 15], [6.3, 7], [2.5, 7], [2.5, 8], [4.3, 8], [4.3, 9], [3.3, 9], [3.3, 10], [5.4, 10], [5.4, 15], [0, 15]]
+  sketch section on xy {
+    r_half = polygon(right_side)
+    outline = round(r_half + mirror(r_half, across: y), 0.3)
+  }
+  // 押し出し材
+  extrusion = extrude(section, length)
+  // 端子ピンの圧入穴。深さは図面に無い
+  // rough: 圧入深さ 6 は推定
+  pin_holes = hole(extrusion.bottom, at: [[-pin_x, -17.4], [pin_x, -17.4]], d: 1.4, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame pins = axis(pin_holes, at: extrusion.bottom)
+  frame groove = place(origin: [0, 8.2, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, -4.5], z: [0, 0, 1], x: [1, 0, 0])
+}

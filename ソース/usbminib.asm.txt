@@ -1,0 +1,8 @@
+partdown 2
+assembly "基板取付用USBコネクター miniBメス MUSB-5BF01AS" {
+  use shell = part("um_shell.part")
+  use house = part("um_house.part")
+  use pin = part("um_pin.part")
+  joint j1 = fixed(shell.o, house.o, same_way: true)
+  joint j2 = fixed(shell.o, pin.o, same_way: true)
+}

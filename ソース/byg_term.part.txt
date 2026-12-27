@@ -1,0 +1,10 @@
+partdown 2
+part "配線の台 (簡略)" {
+  material "ABS"
+  color "#e9dfc0"
+  made by injection_mold
+  // 歯車1のすぐ外側に立つ。大きさは写真から推定
+  sketch plan on xy(-8.44) { s = rect(11.6, 2, center: [0, -18]) }
+  block = extrude(plan, 5.94)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

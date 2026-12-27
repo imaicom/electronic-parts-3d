@@ -1,0 +1,10 @@
+partdown 2
+part "表示窓" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#262c31"
+  made by "glass cutting"
+  // rough: 見分けるための面。実物は1枚のパネル
+  sketch plan on xy(5.3) { window = rect(45.2, 59.45, center: [0, 4.825]) }
+  window = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

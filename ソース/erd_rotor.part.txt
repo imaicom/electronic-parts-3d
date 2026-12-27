@@ -1,0 +1,12 @@
+partdown 2
+part "回る円盤" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#e9e2c8"
+  made by injection_mold
+  // 上の面と同じ高さ。矢印の溝の形と径は図と商品写真から採寸
+  sketch plan on xy(2.5) { r = circle(d: 5.4) }
+  rotor = extrude(plan, 2.9)
+  sketch arrow_plan on xy(5.4) { a = polygon([[-1.9, -0.4], [0.5, -0.4], [0.5, -1.1], [2, 0], [0.5, 1.1], [0.5, 0.4], [-1.9, 0.4]]) }
+  arrow = cut(arrow_plan, depth: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

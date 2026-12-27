@@ -1,0 +1,23 @@
+partdown 2
+part "つまみ" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 図面なし。商品ページの数字と写真からの推定。原点は軸の中心と下の面。指標が +X。つばの径33、操作部の径30、高さ17、穴6.4 が商品ページの数字
+  sketch outer_half on xz { r = polygon([[0, 0], [16.5, 0], [16.5, 1.2], [16, 1.8], [15, 2.1], [14.2, 15.4], [13.4, 16.6], [12.6, 17], [0, 17]]) }
+  outer = revolve(outer_half, axis: y)
+
+  sketch flute_plan on xy(17.1) { f = repeat(circle(r: 5), at: [[18.449, 4.943], [13.506, 13.506], [4.943, 18.449], [-4.943, 18.449], [-13.506, 13.506], [-18.449, 4.943], [-18.449, -4.943], [-13.506, -13.506], [-4.943, -18.449], [4.943, -18.449], [13.506, -13.506], [18.449, -4.943]]) }
+  flutes = cut(flute_plan, depth: 14.9)
+  sketch disc_plan on xy(17.1) { d = circle(r: 11.8) }
+  disc_seat = cut(disc_plan, depth: 0.5)
+  sketch hollow_plan on xy(12) { h = circle(r: 12) - circle(r: 6) - rect(26, 1.6) - rect(1.6, 26) }
+  hollow = cut(hollow_plan, depth: 12)
+  sketch bore_plan on xy(12) { b = circle(r: 4.6) }
+  bore = cut(bore_plan, depth: 12)
+  sketch hole on yz(20) { h = circle(d: 4, center: [0, 6]) }
+  screw_hole = cut(hole, depth: 16)
+  sketch line_plan on xz { l = polygon([[11.9, 16.7], [12.7, 16.7], [13.2, 16.3], [13.9, 15.2], [15, 15.2], [15, 18], [11.9, 18]]) }
+  line_groove = cut(line_plan, depth: 0.9, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

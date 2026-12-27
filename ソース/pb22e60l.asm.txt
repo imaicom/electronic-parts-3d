@@ -1,0 +1,24 @@
+partdown 2
+assembly "押しボタンスイッチ PB-22E60L 赤" {
+  use body = part("pb22_case.part")
+  use cover = part("pb22_cover.part")
+  use p1 = part("pb22_pin.part", x: -2.25, y: -2)
+  use p2 = part("pb22_pin.part", x: -2.25, y: 0)
+  use p3 = part("pb22_pin.part", x: -2.25, y: 2)
+  use p4 = part("pb22_pin.part", x: 2.25, y: -2)
+  use p5 = part("pb22_pin.part", x: 2.25, y: 0)
+  use p6 = part("pb22_pin.part", x: 2.25, y: 2)
+  joint j1 = fixed(body.o, cover.o, same_way: true)
+  joint j2 = fixed(body.o, p1.o, same_way: true)
+  joint j3 = fixed(body.o, p2.o, same_way: true)
+  joint j4 = fixed(body.o, p3.o, same_way: true)
+  joint j5 = fixed(body.o, p4.o, same_way: true)
+  joint j6 = fixed(body.o, p5.o, same_way: true)
+  joint j7 = fixed(body.o, p6.o, same_way: true)
+  use stem = part("pb22_stem.part")
+  use cap = part("pb22_cap.part")
+  frame guide = place(origin: [0, 0, 4], z: [0, 0, 1], x: [1, 0, 0])
+  // 押すと最大 1.9 下がる (図面)。1.1 で止まるのがオンの位置
+  joint press = prismatic(guide, stem.slide, same_way: true, limit: -1.9..0, at: 0)
+  joint cap_seat = fixed(stem.o, cap.o, same_way: true)
+}

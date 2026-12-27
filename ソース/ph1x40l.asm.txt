@@ -1,0 +1,7 @@
+partdown 2
+assembly "ピンヘッダー L型 1x40 PH-1x40RG(2)" {
+  param poles: count = 40 in 2..40 "列の数"
+  use housing = part("ph1x40l_body.part", poles: poles)
+  use pins0 = part("ph1x40l_pin0.part", copies: poles)
+  joint seats0 = fixed(housing.pins0, pins0.o, same_way: true)
+}

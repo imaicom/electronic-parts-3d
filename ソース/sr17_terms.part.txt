@@ -1,0 +1,14 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // 10本 = 5本 (ピッチ2.5) × 2列 (列の間18.3)、幅0.6、本体の後ろへ4.3 (図面)。厚さと曲がりは採寸
+  sketch leg_plan on xy(-11.8) { l = repeat(rect(0.6, 0.4), at: [[-5, -9.15], [-2.5, -9.15], [0, -9.15], [2.5, -9.15], [5, -9.15]]) }
+  legs = extrude(leg_plan, 6)
+  sketch arm_plan on xy(-6.2) { a = repeat(rect(0.6, 1.35), at: [[-5, -8.675], [-2.5, -8.675], [0, -8.675], [2.5, -8.675], [5, -8.675]]) }
+  arms = extrude(arm_plan, 0.4)
+  sketch up_plan on xy(-7.5) { l = repeat(rect(0.6, 0.4), at: [[-5, 9.15], [-2.5, 9.15], [0, 9.15], [2.5, 9.15], [5, 9.15]]) }
+  upper = extrude(up_plan, 4.3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

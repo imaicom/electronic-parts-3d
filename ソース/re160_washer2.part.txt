@@ -1,0 +1,11 @@
+partdown 2
+part "座金" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c4c6c8"
+  made by stamp
+  // φ14 / φ9.1、厚さ0.4 (図面。2枚付き)
+  param panel: length = 2 in 0.5..4 "取り付ける板の厚さ"
+  sketch plan on xy(panel + 0.4) { w = circle(d: 14) - circle(d: 9.1) }
+  washer = extrude(plan, 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

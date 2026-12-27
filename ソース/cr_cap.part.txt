@@ -1,0 +1,10 @@
+partdown 2
+part "− のふた" {
+  material "304 stainless"
+  color "#c3c7cb"
+  made by stamp
+  // 中身の詰まった形。径 18.5 は採寸
+  sketch half on xz { h = polygon([[0, 0.6], [9.25, 0.6], [9.25, 3.2], [0, 3.2]], corner: [0, 0, 0.4, 0]) }
+  cap = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

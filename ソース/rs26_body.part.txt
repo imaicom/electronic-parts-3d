@@ -1,0 +1,13 @@
+partdown 2
+part "本体" {
+  material "Phenolic" (density: 0.0014 g/mm3)
+  color "#1d1e20"
+  made by injection_mold
+  // 原点は軸の中心と取付面。φ26×10.5、前の段 φ17.3×2 (図面)。中は省略
+  sketch body_half on xz { r = polygon([[3.4, -12.5], [12.6, -12.5], [13, -12.1], [13, -2.3], [12.7, -2], [8.65, -2], [8.65, 0], [3.4, 0]]) }
+  body = revolve(body_half, axis: y)
+
+  sketch key_plan on xy(-2) { k = circle(d: 3, center: [-9.5, 0]) }
+  key = extrude(key_plan, 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

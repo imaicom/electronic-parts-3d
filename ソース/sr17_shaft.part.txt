@@ -1,0 +1,16 @@
+partdown 2
+part "軸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#202124"
+  made by injection_mold
+  // φ6.0、取付面から15、18山が先から7、先の面取り0.5、すり割り1.0 (図面)。溝の深さは推定
+  sketch neck_half on xz { r = polygon([[0, -6], [2.7, -6], [2.7, 8], [0, 8]]) }
+  neck = revolve(neck_half, axis: y)
+
+  sketch spline_plan on xy(8) { s = circle(r: 2.72) + spin(polygon([[2.6, -0.42], [3, -0.12], [3, 0.12], [2.6, 0.42]]), count: 18) }
+  spline = extrude(spline_plan, 7)
+  tip = chamfer(edges(spline.end), 0.4)
+  sketch slit_plan on xy(15.1) { s = rect(1, 7) }
+  slit = cut(slit_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

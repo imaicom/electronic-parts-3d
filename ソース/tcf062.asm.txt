@@ -1,0 +1,16 @@
+partdown 2
+assembly "防水タクトスイッチ TCF-062" {
+  use base = part("tcf062_base.part")
+  use cover = part("tcf062_cover.part")
+  use stem = part("tcf062_stem.part")
+  use leg1 = part("tcf062_leg.part", side: -1, y: 2.25)
+  use leg2 = part("tcf062_leg.part", side: 1, y: 2.25)
+  use leg3 = part("tcf062_leg.part", side: -1, y: -2.25)
+  use leg4 = part("tcf062_leg.part", side: 1, y: -2.25)
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, stem.o, same_way: true)
+  joint j3 = fixed(base.o, leg1.o, same_way: true)
+  joint j4 = fixed(base.o, leg2.o, same_way: true)
+  joint j5 = fixed(base.o, leg3.o, same_way: true)
+  joint j6 = fixed(base.o, leg4.o, same_way: true)
+}

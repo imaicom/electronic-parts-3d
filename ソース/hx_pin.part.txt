@@ -1,0 +1,12 @@
+partdown 2
+part "ピンヘッダのピン" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp then bend
+  // rough: □0.64。樹脂から外へ6.0
+  sketch plan on xy(2.53) { p = rect(9.92, 0.64, center: [-15.64, 6.25]) + rect(9.92, 0.64, center: [-15.64, 3.71]) + rect(9.92, 0.64, center: [-15.64, 1.17]) + rect(9.92, 0.64, center: [-15.64, -1.37]) + rect(9.92, 0.64, center: [-15.64, -3.91]) + rect(9.92, 0.64, center: [-15.64, -6.45]) }
+  arm = extrude(plan, 0.64)
+  sketch down_plan on xy(3.17) { d = rect(0.6, 0.6, center: [-11, 6.25]) + rect(0.6, 0.6, center: [-11, 3.71]) + rect(0.6, 0.6, center: [-11, 1.17]) + rect(0.6, 0.6, center: [-11, -1.37]) + rect(0.6, 0.6, center: [-11, -3.91]) + rect(0.6, 0.6, center: [-11, -6.45]) }
+  leg = extrude(down_plan, 4.6, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

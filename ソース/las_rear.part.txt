@@ -1,0 +1,10 @@
+partdown 2
+part "後ろの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#d6d6d2"
+  made by injection_mold
+  // つばの裏から 29.5 まで (図面)。φ10.9 は図から採寸
+  sketch half on xz { r = polygon([[0, -4], [5.5, -4], [5.5, -20.9], [5.45, -20.9], [5.45, -29.5], [0, -29.5]]) }
+  rear = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

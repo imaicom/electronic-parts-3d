@@ -1,0 +1,11 @@
+partdown 2
+part "裏の樹脂" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // 全体の厚さ12.7 から、裏への出は 2.4 (図面 12.7−8.7−1.6)。位置と径は図から採寸
+  sketch plan on xy { c = repeat(circle(d: 14), at: [[-20, 0], [22, 0]]) }
+  blobs = extrude(plan, 2.4, down: true)
+  soft = fillet(edges(blobs.end), 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

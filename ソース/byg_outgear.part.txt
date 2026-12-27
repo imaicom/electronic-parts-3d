@@ -1,0 +1,15 @@
+partdown 2
+part "出力の歯車 24枚" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#f4f3ee"
+  made by injection_mold
+  // 歯数と歯先の径は公開の分解記事の値。高さは写真と断面図から推定
+  // 上の胴 φ7.5 が前の板の筒に入って軸受になる
+  sketch wheel_plan on xy(-5.70) { s = gear(24, module: 0.35 mm, shift: 0.0857, backlash: 0.04 mm, turn: 14.89363 deg, arcs: true) - circle(d: 1.6) }
+  wheel = extrude(wheel_plan, 4.40)
+  sketch hub_plan on xy(-1.35) { s = circle(d: 7.5) }
+  hub = extrude(hub_plan, 2.35)
+  sketch seat_plan on xy(1) { s = circle(d: 5) }
+  seat = cut(seat_plan, depth: 3.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,20 @@
+partdown 2
+part "ケース 単5x1本 ラグ端子 BH-511-2Ds" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。34.5 x 14.5 x 12.5、端の板 1.6、側壁の高さ 12.5、切り欠き 8.6 
+  sketch plan on yz(-15.75) { outline = polygon([[-7.25, 0], [7.25, 0], [7.25, 12.5], [-7.25, 12.5]], corner: [0.4, 0.4, 0.8, 0.8]) }
+  block = extrude(plan, 31.5)
+  sketch room_plan0 on yz(15.65) { r = polygon([[-6.45, 13.5], [-6.45, 1], [6.45, 1], [6.45, 13.5]]) }
+  room0 = cut(room_plan0, depth: 31.3)
+  sketch low_a on xz(14.5) { l = polygon([[-15.95, 13.5], [-15.95, 8.6], [-4, 8.6], [-4, 12.5], [4, 12.5], [4, 8.6], [15.95, 8.6], [15.95, 13.5]]) }
+  lowa = cut(low_a, depth: 29)
+  sketch end_a on yz(-17.25) { outline = polygon([[-7.25, 0], [7.25, 0], [7.25, 12.5], [-7.25, 12.5]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  enda = extrude(end_a, 1.6)
+  sketch end_b on yz(15.65) { outline = polygon([[-7.25, 0], [7.25, 0], [7.25, 12.5], [-7.25, 12.5]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  endb = extrude(end_b, 1.6)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 1.2), at: [[-14.6, -5.6], [14.6, -5.6]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

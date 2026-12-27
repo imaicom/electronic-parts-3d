@@ -1,0 +1,13 @@
+partdown 2
+part "フレーム" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#b9bcbf"
+  made by stamp
+  // 原点は前の縁の中心。音の出る面が +Z。φ50、縁の厚さ 2.7、後ろの張り出し φ45 (図面)
+  // rough: すり鉢の角度と窓は図から採寸。板厚 0.6 は推定
+  sketch half on xz { r = polygon([[25, 0], [25, -2.7], [22.5, -2.7], [16.5, -7.5], [16.5, -8.8], [0, -8.8], [0, -8.2], [16, -8.2], [16, -7.25], [22.3, -2.1], [24.4, -2.1], [24.4, 0]]) }
+  frame_shell = revolve(half, axis: y)
+  sketch window_plan on xy(-2.3) { w = circle(d: 42) - circle(d: 35) - rect(60, 9) - rect(9, 60) }
+  windows = cut(window_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

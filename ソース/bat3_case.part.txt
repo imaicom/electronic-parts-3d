@@ -1,0 +1,33 @@
+partdown 2
+part "ケース本体" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。+X がスイッチ側。長さと幅は商品ページ、ほかは商品写真からの採寸
+  param length: length = 63 in 62..65 "長さ (商品ページ)"
+  param width: length = 37 in 36..38 "幅 (商品ページ)"
+  param height: length = 12.5 in 12.2..13.5 "ふたなしの高さ (推定。作る前に実測)"
+  param floor: length = 1.4 in 1..1.5 "底の厚さ (推定)"
+  sketch plan on xy { outline = rect(length, width, corner: 1.5) }
+  body = extrude(plan, height)
+  bottom_rim = fillet(edges(body.start), 0.8)
+  // 電池が3本並ぶ部屋。長さ52は、電池 44.5 とばねと接点の分
+  sketch bay_plan on xy(height) { bay = rect(52, width - 2.1, center: [-3.9, 0]) }
+  bay = cut(bay_plan, depth: height - floor)
+  // スイッチと配線の部屋
+  sketch switch_plan on xy(height) { bay = rect(6.8, width - 2.1, center: [26.7, 0]) }
+  switch_bay = cut(switch_plan, depth: height - floor)
+  // 電池の間仕切り
+  sketch rib_plan on xy(floor - 0.2) { ribs = repeat(rect(52.4, 1), at: [[-3.9, 6], [-3.9, -6]]) }
+  ribs = extrude(rib_plan, 5.5)
+  // 底に開いたスイッチの窓
+  sketch window_plan on xy(floor) { window = rect(4.4, 8.6, center: [26.1, 6.5]) }
+  switch_window = cut(window_plan, depth: floor)
+  // リード線の出口
+  sketch exit_plan on yz(length / 2) { e = repeat(circle(d: 1.7), at: [[-3.4, 4], [-5.4, 4]]) }
+  wire_exit = cut(exit_plan, depth: 3)
+  // ふたの爪が入る切り欠き
+  sketch notch_plan on xy(height) { n = repeat(rect(4, 5.4), at: [[length / 2, 10.4], [length / 2, -10.4], [-length / 2, 10.4], [-length / 2, -10.4]]) }
+  notches = cut(notch_plan, depth: 2.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

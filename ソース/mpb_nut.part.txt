@@ -1,0 +1,11 @@
+partdown 2
+part "ナット M16" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c4c6c8"
+  made by stamp
+  // 対辺 19、厚さ 3。中の穴はねじ山なしの円
+  param panel: length = 2 in 0.5..6 "取り付ける板の厚さ"
+  sketch plan on xy(-panel-0) { h = polygon([[10.97, 0], [5.485, 9.5], [-5.485, 9.5], [-10.97, 0], [-5.485, -9.5], [5.485, -9.5]]) - circle(r: 8.05) }
+  nut = extrude(plan, 3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

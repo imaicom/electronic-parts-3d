@@ -1,0 +1,12 @@
+partdown 2
+part "金属の枠" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // 原点は取付面 (耳の上面) の中央。19.7 / 10.5 x 5.6、耳の幅 4.4、板厚 0.4、穴 φ2.5 間隔 15、窓 6.2 (図面)。窓の幅 3.3 は採寸
+  sketch top_plan on xy { t = rect(19.7, 4.4, corner: 0.6) + rect(10.5, 5.6, corner: 0.2) - rect(6.2, 3.3) - repeat(circle(d: 2.5), at: [[-7.5, 0], [7.5, 0]]) }
+  top = extrude(top_plan, 0.4, down: true)
+  sketch wall_plan on xy(-0.3) { w = rect(10.5, 5.6, corner: 0.2) - rect(9.7, 4.8) }
+  walls = extrude(wall_plan, 3.7, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

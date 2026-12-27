@@ -1,0 +1,22 @@
+partdown 2
+assembly "電池ボックス 006P リード線 BH-9V-1A" {
+  use case = part("bh9v_case.part")
+  frame at_black = place(origin: [27, 6.35, 4.5], z: [1, 0, 0], x: [0, 0, 1])
+  use black = part("bb_lead_black.part")
+  joint j_black = fixed(at_black, black.o, same_way: true)
+  frame at_red = place(origin: [27, -6.35, 4.5], z: [1, 0, 0], x: [0, 0, 1])
+  use red = part("bb_lead_red.part")
+  joint j_red = fixed(at_red, red.o, same_way: true)
+  frame at_can1 = place(origin: [-0.1, 0, 11.65], z: [1, 0, 0], x: [0, -1, 0])
+  use can1 = part("bb_9v_can.part")
+  joint j_can1 = fixed(at_can1, can1.o, same_way: true)
+  frame at_cap1 = place(origin: [-0.1, 0, 11.65], z: [1, 0, 0], x: [0, -1, 0])
+  use cap1 = part("bb_9v_term.part")
+  joint j_cap1 = fixed(at_cap1, cap1.o, same_way: true)
+  frame at_snap_f = place(origin: [24.5, -6.35, 11.65], z: [-1, 0, 0], x: [0, 0, 1])
+  use snap_f = part("bb_snap_f_20.part")
+  joint j_snap_f = fixed(at_snap_f, snap_f.o, same_way: true)
+  frame at_snap_m = place(origin: [24.5, 6.35, 11.65], z: [-1, 0, 0], x: [0, 0, 1])
+  use snap_m = part("bb_snap_m_20.part")
+  joint j_snap_m = fixed(at_snap_m, snap_m.o, same_way: true)
+}

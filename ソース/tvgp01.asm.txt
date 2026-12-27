@@ -1,0 +1,10 @@
+partdown 2
+assembly "タクトスイッチ 12mm角 角軸 TVGP01-G73BB" {
+  use base = part("tvg_base.part")
+  use cover = part("tvg_cover.part")
+  use stem = part("tvg_stem.part")
+  use legs = part("tvg_legs.part")
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, stem.o, same_way: true)
+  joint j3 = fixed(base.o, legs.o, same_way: true)
+}

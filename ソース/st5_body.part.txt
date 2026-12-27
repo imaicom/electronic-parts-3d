@@ -1,0 +1,35 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1e1f21"
+  made by injection_mold
+  // 原点はプラグの軸の真下、本体の前面 (筒の付け根)、基板面。差込口が -Y
+  sketch box_plan on xz { box = polygon([[-3.25, 1], [3.25, 1], [3.25, 5], [-3.25, 5]]) }
+  box = extrude(box_plan, 11.5, down: true)
+  // 筒 φ5、前へ 2.5、軸の高さ 2.5 (図面)
+  sketch nose_plan on xz(2.5) { nose = circle(d: 5, center: [0, 2.5]) }
+  nose = extrude(nose_plan, 3, down: true)
+  // 下側の出っ張り。幅は図から採寸
+  sketch belly_plan on xy { belly = rect(3.5, 5.6, center: [0, 3.3]) }
+  belly = extrude(belly_plan, 1.2)
+  sketch tail_plan on xy(0.4) { tail = rect(3, 5.6, center: [0, 8.7]) }
+  tail = extrude(tail_plan, 0.8)
+  // 位置決め φ1.2 / φ0.8、前面から 7、間隔 5 (図面)
+  sketch post_plan on xy { posts = circle(d: 1.2, center: [-2.5, 7]) + circle(d: 1.2, center: [2.5, 7]) }
+  posts = extrude(post_plan, 1.2)
+  sketch peg_plan on xy(-0.5) { pegs = circle(d: 0.8, center: [-2.5, 7]) + circle(d: 0.8, center: [2.5, 7]) }
+  pegs = extrude(peg_plan, 0.6)
+  // プラグの穴 φ3.6 (図面)。深さは推定
+  // rough: 中の接点は省略
+  sketch bore_plan on xz(2.5) { bore = circle(d: 3.6, center: [0, 2.5]) }
+  bore = cut(bore_plan, depth: 13)
+  // 金具の座
+  sketch cover_plan on xy(5) { band = rect(8, 3.04, center: [0, 2.48]) - rect(5.98, 4, center: [0, 2.48]) }
+  cover_seat = cut(cover_plan, depth: 4)
+  sketch cover_top on xy(5) { band = rect(8, 3.04, center: [0, 2.48]) }
+  cover_top_cut = cut(cover_top, depth: 0.26)
+  // 後ろの窓。採寸
+  sketch window_plan on xy(5) { windows = rect(1, 1.2, center: [-3.25, 9.4]) + rect(1, 1.2, center: [3.25, 9.4]) }
+  windows = cut(window_plan, depth: 2.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

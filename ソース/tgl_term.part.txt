@@ -1,0 +1,11 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp
+  param x: length = 0 in -4.7..4.7 "位置 (図面 間隔4.70)"
+  // 2.03 x 0.76、ケースの下から 3.96 (図面)。穴 1.19 x 1.98 の位置は採寸
+  sketch plan on xz { t = rect(2.03, 5.4, center: [x, -10.15]) - slot(from: [x, -11.35], to: [x, -12.14], width: 1.19) }
+  term = extrude(plan, 0.76, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

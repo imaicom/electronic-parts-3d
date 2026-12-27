@@ -1,0 +1,14 @@
+partdown 2
+assembly "DIPスイッチ ピアノ型 4P EPS104AZ" {
+  use body = part("eps_body.part")
+  use pins = part("eps_pins.part")
+  use k1 = part("eps_knob.part", x: -3.81)
+  use k2 = part("eps_knob.part", x: -1.27)
+  use k3 = part("eps_knob.part", x: 1.27)
+  use k4 = part("eps_knob.part", x: 3.81)
+  joint j1 = fixed(body.o, pins.o, same_way: true)
+  joint slide1 = prismatic(body.o, k1.o, same_way: true, limit: -1.3..0 mm, at: 0 mm)
+  joint slide2 = prismatic(body.o, k2.o, same_way: true, limit: -1.3..0 mm, at: 0 mm)
+  joint slide3 = prismatic(body.o, k3.o, same_way: true, limit: -1.3..0 mm, at: 0 mm)
+  joint slide4 = prismatic(body.o, k4.o, same_way: true, limit: -1.3..0 mm, at: 0 mm)
+}

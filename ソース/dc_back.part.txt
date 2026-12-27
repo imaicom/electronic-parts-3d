@@ -1,0 +1,16 @@
+partdown 2
+part "後ろのふた" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#26272a"
+  made by injection_mold
+  // 全長 14.5 (図面)。段は採寸
+  sketch low_plan on xz(-11.8) { l = rect(9, 3.5, center: [0, 1.85]) }
+  low = extrude(low_plan, 2.7, down: true)
+  sketch high_plan on xz(-11.8) { h = rect(6.6, 7, center: [0, 6.6]) }
+  high = extrude(high_plan, 1.6, down: true)
+  sketch pin_plan on xz(-11.8) { b = circle(d: 2, center: [0, 6.5]) }
+  pin_hole = cut(pin_plan, depth: 3)
+  sketch slot_plan on xy(4) { s = rect(1, 0.4, center: [0, 13.6]) }
+  slot = cut(slot_plan, depth: 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

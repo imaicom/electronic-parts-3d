@@ -1,0 +1,20 @@
+partdown 2
+assembly "9軸センサーモジュール AE-BMX055" {
+  use pcb = part("bmx_pcb.part")
+  use lands = part("bmx_lands.part")
+  use ic = part("bmx_ic.part")
+  use r = part("bmx_r.part")
+  use re = part("bmx_re.part")
+  use c = part("bmx_c.part")
+  use ce = part("bmx_ce.part")
+  use ins = part("bmx_ins.part")
+  use pin = part("bmx_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, r.o, same_way: true)
+  joint j4 = fixed(pcb.o, re.o, same_way: true)
+  joint j5 = fixed(pcb.o, c.o, same_way: true)
+  joint j6 = fixed(pcb.o, ce.o, same_way: true)
+  joint j7 = fixed(pcb.o, ins.o, same_way: true)
+  joint j8 = fixed(pcb.o, pin.o, same_way: true)
+}

@@ -1,0 +1,16 @@
+partdown 2
+assembly "電源用microB USBコネクターDIP化キット AE-MRUSB-DIP" {
+  use pcb = part("kq_pcb.part")
+  use lands = part("kq_lands.part")
+  use ins = part("kq_ins.part")
+  use pin = part("kq_pin.part")
+  use ush = part("uq_shell_k.part")
+  use uho = part("uq_house.part")
+  use upi = part("uq_pin_k.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ins.o, same_way: true)
+  joint j3 = fixed(pcb.o, pin.o, same_way: true)
+  joint j4 = fixed(pcb.u, ush.o, same_way: true)
+  joint j5 = fixed(pcb.u, uho.o, same_way: true)
+  joint j6 = fixed(pcb.u, upi.o, same_way: true)
+}

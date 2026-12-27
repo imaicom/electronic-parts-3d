@@ -1,0 +1,14 @@
+partdown 2
+part "裏の部品" {
+  material "Epoxy" (density: 0.0018 g/mm3)
+  color "#1f2023"
+  made by mold
+  param x: length = 0 in -25..25 "中心"
+  param y: length = 0 in -43..43 "中心"
+  param w: length = 5 in 1..6 "幅 (採寸)"
+  param l: length = 3.9 in 1..6 "奥行 (採寸)"
+  // rough: 高さ1.2は推定
+  sketch plan on xy(-1.2) { c = rect(w, l, center: [x, y]) }
+  chip = extrude(plan, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

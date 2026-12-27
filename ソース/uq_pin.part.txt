@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6b054"
+  made by stamp then bend
+  // 2本、間隔 2.6、後ろへ 3.2 (図面)。幅 0.40 と厚さ 0.20 は採寸
+  sketch tails_plan on xy(0) { s = rect(0.4, 3.2, center: [-1.3, 9.9]) + rect(0.4, 3.2, center: [1.3, 9.9]) }
+  tails = extrude(tails_plan, 0.2)
+  sketch con_plan on xy(1.475) { s = rect(0.4, 4.4, center: [-1.3, 3.6]) + rect(0.4, 4.4, center: [1.3, 3.6]) }
+  con = extrude(con_plan, 0.12, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

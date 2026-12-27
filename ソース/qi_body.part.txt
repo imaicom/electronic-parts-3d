@@ -1,0 +1,24 @@
+partdown 2
+part "QIハウジング" {
+  material "PPE" (density: 0.00106 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は差し込み口の面の中央。電線は +Z へ出る。長さ14、厚さ2.54、幅 = 2.54 x 極数 + 0.2 (図面 2226A)
+  param poles: count = 2 in 2..40 "極数"
+  let xs = -(poles - 1) * 1.27
+  sketch plan on xy { outline = rect(poles * 2.54 + 0.2, 2.54) }
+  block = extrude(plan, 14)
+  // 端子の部屋と差し込み口。大きさは推定
+  sketch room_plan on xy(14) { r = repeat(rect(1.85, 1.85), at: row(from: [xs, 0], to: [-xs, 0], count: poles)) }
+  rooms = cut(room_plan, depth: 13)
+  sketch mouth_plan on xy(1) { r = repeat(rect(0.9, 0.9), at: row(from: [xs, 0], to: [-xs, 0], count: poles)) }
+  mouths = cut(mouth_plan, depth: 1)
+  sketch funnel_plan on xy(0.4) { r = repeat(rect(1.6, 1.6), at: row(from: [xs, 0], to: [-xs, 0], count: poles)) }
+  funnels = cut(funnel_plan, depth: 0.4)
+  // 抜け止めの爪の窓。口から 3.9〜9.0、深さ0.33 (図から採寸)
+  sketch window_plan on xz(1.27) { w = repeat(rect(1.9, 5.1, center: [0, 6.45]), at: row(from: [xs, 0], to: [-xs, 0], count: poles)) }
+  windows = cut(window_plan, depth: 0.5)
+  sketch claw_plan on xz(0.94) { c = repeat(rect(1.3, 3.6, center: [0, 7.3]) - slot(from: [0, 5.5], to: [0, 8.6], width: 0.7), at: row(from: [xs, 0], to: [-xs, 0], count: poles)) + rect(poles * 2.54, 0.6, center: [0, 8.9]) }
+  claws = extrude(claw_plan, 0.3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

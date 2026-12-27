@@ -1,0 +1,10 @@
+partdown 2
+part "電源の線 青 (−)" {
+  material "Paint" (density: 0.0012 g/mm3)
+  color "#2f6fc0"
+  made by paint
+  // 印刷の線。位置は図から採寸
+  sketch plan on xy(9.7) { l = rect(153, 0.5, center: [0, 13.25]) + rect(153, 0.5, center: [0, -31.9]) }
+  line = extrude(plan, 0.02)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

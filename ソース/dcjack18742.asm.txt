@@ -1,0 +1,14 @@
+partdown 2
+assembly "DCジャック 18742" {
+  use body = part("dc_body.part")
+  use back = part("dc_back.part")
+  use pin = part("dc_pin.part")
+  use term1 = part("dc_term1.part")
+  use term2 = part("dc_term2.part")
+  use term3 = part("dc_term3.part")
+  joint j1 = fixed(body.o, back.o, same_way: true)
+  joint j2 = fixed(body.o, pin.o, same_way: true)
+  joint j3 = fixed(body.o, term1.o, same_way: true)
+  joint j4 = fixed(body.o, term2.o, same_way: true)
+  joint j5 = fixed(body.o, term3.o, same_way: true)
+}

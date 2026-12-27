@@ -1,0 +1,14 @@
+partdown 2
+part "金属のふた" {
+  material "304 stainless"
+  color "#857b70"
+  made by stamp then bend
+  // 外形 17.5、上面 5.25、口 φ8.1 (図面)。板厚0.25とつめの形は採寸
+  let h = 8.45
+  let k = 5.75
+  sketch top_plan on xy(5) { t = polygon([[-k, -h], [k, -h], [h, -k], [h, k], [k, h], [-k, h], [-h, k], [-h, -k]]) - circle(d: 8.1) }
+  top = extrude(top_plan, 0.25)
+  sketch rim_plan on xy(5.2) { r = circle(d: 10.4) - circle(d: 9.6) }
+  rim = extrude(rim_plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "シールド" {
+  material "304 stainless"
+  color "#cdc9b8"
+  made by stamp
+  // 12.44 x 10.28 (公式DXF の枠)。高さ1.6は推定
+  sketch plan on xy(1) { s = rect(12.44, 10.28, center: [0, 1.65], corner: 0.3) }
+  can = extrude(plan, 1.6)
+  rim = fillet(edges(can.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

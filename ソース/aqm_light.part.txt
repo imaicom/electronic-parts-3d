@@ -1,0 +1,14 @@
+partdown 2
+part "バックライト" {
+  material "PMMA" (density: 0.00118 g/mm3)
+  color "#e6e7e4"
+  made by injection_mold
+  // 原点は外形 30 x 19.5 の中心、バックライトの裏。画面が +Z。高さ 18.5 (図面)
+  // rough: 厚さ 3.4 は、全体の最大 5.5 とガラス 0.55 二枚からの割り振り
+  sketch plan on xy { p = rect(30, 18.5, center: [0, 0.5]) }
+  light = extrude(plan, 3.4)
+  // 端子。間隔 16、幅 1.5、厚さ 0.6、長さ 3.0、下の端から 1.1 (図面)
+  sketch pin_plan on xy { p = rect(1.5, 0.6, center: [-8, -7.65]) + rect(1.5, 0.6, center: [8, -7.65]) }
+  pins = extrude(pin_plan, 3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

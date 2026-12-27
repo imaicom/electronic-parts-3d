@@ -1,0 +1,17 @@
+partdown 2
+part "つまみ" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1d1e20"
+  made by injection_mold
+  param reach: length = 6 in 2..10 "取付面からの高さ (図面 G6 = 6)"
+  // 3 x 3 (図面)。中の台は推定
+  sketch block_plan on xy(-1.9) { b = rect(6, 4.4) }
+  block = extrude(block_plan, 1.4)
+  sketch plan on xy(-0.6) { k = rect(3, 3) }
+  knob = extrude(plan, 0.6 + reach)
+  // 上のぎざぎざ (採寸)
+  sketch grip_plan on xz(3) { g = repeat(polygon([[-0.32, reach + 0.01], [0, reach - 0.55], [0.32, reach + 0.01]]), at: [[-1.125, 0], [-0.375, 0], [0.375, 0], [1.125, 0]]) }
+  grips = cut(grip_plan, depth: 6)
+  frame slide = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

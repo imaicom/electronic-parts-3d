@@ -1,0 +1,22 @@
+partdown 2
+assembly "LED WS2812C-2020" {
+  use base = part("wsc_base.part")
+  use lens = part("wsc_lens.part")
+  use ic = part("ws_chip.part", x: -0.1, y: 0.4, w: 0.76, l: 0.42, z0: 0.28, t: 0.1)
+  use die_g = part("ws_chip.part", x: -0.33, y: -0.23, w: 0.16, l: 0.18, z0: 0.28, t: 0.1)
+  use die_r = part("ws_chip.part", x: -0.01, y: -0.23, w: 0.16, l: 0.18, z0: 0.28, t: 0.1)
+  use die_b = part("ws_chip.part", x: 0.3, y: -0.23, w: 0.16, l: 0.18, z0: 0.28, t: 0.1)
+  use pin1 = part("wsc_pad.part", sx: 1, sy: -1)
+  use pin2 = part("wsc_pad.part", sx: 1, sy: 1)
+  use pin3 = part("wsc_pad.part", sx: -1, sy: 1)
+  use pin4 = part("wsc_pad.part", sx: -1, sy: -1)
+  joint j1 = fixed(base.o, lens.o, same_way: true)
+  joint j2 = fixed(base.o, ic.o, same_way: true)
+  joint j3 = fixed(base.o, die_g.o, same_way: true)
+  joint j4 = fixed(base.o, die_r.o, same_way: true)
+  joint j5 = fixed(base.o, die_b.o, same_way: true)
+  joint j6 = fixed(base.o, pin1.o, same_way: true)
+  joint j7 = fixed(base.o, pin2.o, same_way: true)
+  joint j8 = fixed(base.o, pin3.o, same_way: true)
+  joint j9 = fixed(base.o, pin4.o, same_way: true)
+}

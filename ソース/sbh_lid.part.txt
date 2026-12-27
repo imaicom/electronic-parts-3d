@@ -1,0 +1,18 @@
+partdown 2
+part "ふた SBH-321-3AS" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 厚さ 8.0、端の爪まで 11.8、爪を含む長さ 67.5 (図面)。板厚と爪の幅は採寸と推定
+  sketch plan on xy(10.6) { o = rect(65.5, 33.3, center: [1, 0], corner: [0, 1, 1, 0]) }
+  lid = extrude(plan, 8)
+  sketch inside_plan on xy(10.6) { i = rect(65.2, 31.6, center: [0.3, 0], corner: 0.3) }
+  inside = cut(inside_plan, depth: 6.5, from: -6.5)
+  sketch latch_plan on xy(15.7) { l = rect(3, 5.3, center: [-32.25, 0]) }
+  latch = extrude(latch_plan, 1.9)
+  sketch tab_plan on yz(32.25) { t = rect(12, 4.2, center: [0, 8.9]) }
+  tab = extrude(tab_plan, 1.5)
+  sketch screw_plan on xy(18.6) { s = circle(d: 2.4, center: [26.6, -8.5]) }
+  screw_hole = cut(screw_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

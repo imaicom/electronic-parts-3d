@@ -1,0 +1,16 @@
+partdown 2
+part "支えの金具" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // 板厚 0.41、幅 5.08、足の間隔 10.16、足の幅 0.76、下へ 3.30 (図面)。長穴と丸穴は採寸
+  sketch u_plan on xz { u = stroke([[-5.08, 0], [-5.08, 8.275], [5.08, 8.275], [5.08, 0]], width: 0.41) }
+  u = extrude(u_plan, 5.08, both: true)
+  sketch leg_plan on xy { legs = rect(0.41, 0.76, center: [-5.08, 0]) + rect(0.41, 0.76, center: [5.08, 0]) }
+  legs = extrude(leg_plan, 3.3, down: true)
+  sketch window_plan on yz { w = slot(from: [0, 4.25], to: [0, 7], width: 1.46) + circle(d: 1.7, center: [0, 2.13]) }
+  window = cut(window_plan, depth: 12, both: true)
+  sketch hole_plan on xy(8.48) { h = circle(d: 4) }
+  bush_hole = cut(hole_plan, depth: 0.41)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

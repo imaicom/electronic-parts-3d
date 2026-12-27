@@ -1,0 +1,15 @@
+partdown 2
+part "仕切り板 (歯車室の床)" {
+  material "304 stainless"
+  color "#aab4b9"
+  made by stamp
+  // ここから上が歯車、下がモーター。穴 φ5.6 と厚さ0.7 は写真と断面図から推定
+  sketch plan on xy(-8.40) { s = circle(d: 26.7, center: [0, -8]) - circle(d: 5.6, center: [0, -8]) - rect(30, 10, center: [0, -20.9]) }
+  plate = extrude(plan, 0.7)
+  // 歯車1を持ち上げる座
+  sketch seat_plan on xy(-7.80) { s = circle(d: 2.2, center: [2.4073, -12.3999]) - circle(d: 1.1, center: [2.4073, -12.3999]) }
+  seat = extrude(seat_plan, 0.65)
+  sketch bore_plan on xy(-7.7) { s = circle(d: 1.7) }
+  bore = cut(bore_plan, depth: 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

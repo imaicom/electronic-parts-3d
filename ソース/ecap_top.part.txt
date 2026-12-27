@@ -1,0 +1,14 @@
+partdown 2
+part "頭の面" {
+  material "Aluminium 1100" (density: 0.0027 g/mm3)
+  color "#c8ccd1"
+  made by "impact extrusion"
+  param dia: length = 6.3 in 4..18 "直径"
+  param len: length = 11 in 5..40 "長さ"
+  sketch plan on xy(len - 0.3) { disc = circle(d: 0.8 * dia) }
+  disc = extrude(plan, 0.2)
+  // rough: 防爆弁の溝の形は推定
+  sketch vent_plan on xy(len - 0.1) { vent = rect(0.6 * dia, 0.03 * dia + 0.1) + rect(0.03 * dia + 0.1, 0.6 * dia) }
+  vent = cut(vent_plan, depth: 0.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

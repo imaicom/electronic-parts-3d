@@ -1,0 +1,16 @@
+partdown 2
+part "中心のピン" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by turn
+  // φ1.95、口の面から 1.2、長さ 8 (図面)。後ろのかしめは採寸
+  sketch tip_plan on xz(-1.2) { t = circle(d: 1.4, center: [0, 6.5]) }
+  tip = extrude(tip_plan, 0.3, down: true)
+  sketch pin_plan on xz(-1.5) { p = circle(d: 1.95, center: [0, 6.5]) }
+  pin = extrude(pin_plan, 12, down: true)
+  sketch tail_plan on xz(-13.5) { t = circle(d: 1.5, center: [0, 6.5]) }
+  tail = extrude(tail_plan, 0.4, down: true)
+  sketch rivet_plan on xz(-13.9) { r = circle(d: 2.4, center: [0, 6.5]) }
+  rivet = extrude(rivet_plan, 0.3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,22 @@
+partdown 2
+part "ケース 単4x4本 リード線・レバースイッチ BH-441AS" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。54 x 50 x 13、端の板 2、側壁の高さ 12、切り欠き 7 
+  sketch plan on yz(-25.1) { outline = polygon([[-25, 0], [25, 0], [25, 13], [-25, 13]], corner: [0.4, 0.4, 3.4, 3.4]) }
+  block = extrude(plan, 50.2)
+  sketch room_plan0 on yz(25) { r = polygon([[-22.8, 14], [-22.8, 1], [-11.75, 1], [-11.75, 4.2], [-11.05, 4.2], [-11.05, 1], [-0.35, 1], [-0.35, 4.2], [0.35, 4.2], [0.35, 1], [11.05, 1], [11.05, 4.2], [11.75, 4.2], [11.75, 1], [22.8, 1], [22.8, 14]]) }
+  room0 = cut(room_plan0, depth: 50)
+  sketch low_a on xz(50) { l = polygon([[-25.3, 14], [-25.3, 12], [-7, 12], [-7, 7], [7, 7], [7, 12], [25.3, 12], [25.3, 14]]) }
+  lowa = cut(low_a, depth: 100)
+  sketch end_a on yz(-27) { outline = polygon([[-25, 0], [25, 0], [25, 13], [-25, 13]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(25) { outline = polygon([[-25, 0], [25, 0], [25, 13], [-25, 13]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  endb = extrude(end_b, 2)
+  sketch exit_plan0 on yz(27.01) { w = circle(d: 1.5, center: [1.3, 2.6]) }
+  exit0 = cut(exit_plan0, depth: 2.02)
+  sketch exit_plan1 on yz(27.01) { w = circle(d: 1.5, center: [-1.3, 2.6]) }
+  exit1 = cut(exit_plan1, depth: 2.02)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

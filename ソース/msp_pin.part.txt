@@ -1,0 +1,11 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d9b65c"
+  made by stamp
+  // 全長11.17、基板の裏から 8.38 (図面)。□0.64 は一般的な寸法
+  sketch plan on xy(-8.38) { pin = rect(0.64, 0.64) }
+  pin = extrude(plan, 11.17)
+  tips = chamfer(edges(pin.start), 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

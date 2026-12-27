@@ -1,0 +1,20 @@
+partdown 2
+part "赤いキャップ" {
+  material "ABS"
+  color "#e03a1e"
+  made by injection_mold
+  // rough: キャップは図面に寸法がない。φ4.8、高さ6、横の溝は商品写真と本体 5.8 の比からの推定
+  // 下の端は、押し切っても ふた に当たらない高さ
+  sketch plan on xy(6.9) { p = circle(d: 4.8) }
+  cap = extrude(plan, 6)
+  rim = fillet(edges(cap.end), 0.7)
+  sketch low_plan on xy(6.9) { p = rect(2.94, 3.64) }
+  low_pocket = cut(low_plan, depth: 0.4, from: -0.4)
+  sketch top_plan on xy(7.3) { p = rect(2.04, 2.44) }
+  top_pocket = cut(top_plan, depth: 0.7, from: -0.7)
+  sketch tip_plan on xy(8) { p = rect(2.04, 2.04) }
+  tip_pocket = cut(tip_plan, depth: 0.5, from: -0.5)
+  sketch notch_plan on xz(3) { p = rect(0.9, 2.2, center: [0, 8]) }
+  notch = cut(notch_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

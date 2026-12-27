@@ -1,0 +1,22 @@
+partdown 2
+assembly "電池ボックス CR123A用 ピン BHC-CR123A" {
+  use case = part("bhccr123a_case.part")
+  frame at_tab1 = place(origin: [19.8, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use tab1 = part("bb_flat_pin.part")
+  joint j_tab1 = fixed(at_tab1, tab1.o, same_way: true)
+  frame at_tab2 = place(origin: [-19.8, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use tab2 = part("bb_flat_pin.part")
+  joint j_tab2 = fixed(at_tab2, tab2.o, same_way: true)
+  frame at_leaf1a = place(origin: [-18.5, 0, 9.6], z: [1, 0, 0], x: [0, 0, -1])
+  use leaf1a = part("bb_leaf_125.part")
+  joint j_leaf1a = fixed(at_leaf1a, leaf1a.o, same_way: true)
+  frame at_leaf1b = place(origin: [18.5, 0, 9.6], z: [-1, 0, 0], x: [0, 0, -1])
+  use leaf1b = part("bb_leaf_125.part")
+  joint j_leaf1b = fixed(at_leaf1b, leaf1b.o, same_way: true)
+  frame at_can1 = place(origin: [0, 0, 9.6], z: [1, 0, 0], x: [0, 0, 1])
+  use can1 = part("bb_cr123a_can.part")
+  joint j_can1 = fixed(at_can1, can1.o, same_way: true)
+  frame at_sleeve1 = place(origin: [0, 0, 9.6], z: [1, 0, 0], x: [0, 0, 1])
+  use sleeve1 = part("bb_cr123a_sleeve.part")
+  joint j_sleeve1 = fixed(at_sleeve1, sleeve1.o, same_way: true)
+}

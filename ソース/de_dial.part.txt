@@ -1,0 +1,12 @@
+partdown 2
+part "目盛板" {
+  material "6061 aluminum"
+  color "#f2f2ee"
+  made by shear
+  // rough: 大きさと高さは推定
+  sketch plan on xy(4.6) { d = rect(48.8, 39.4, center: [0, 3.7]) }
+  dial = extrude(plan, 0.5)
+  sketch post_plan on xy(2.5) { p = repeat(circle(d: 3), at: [[-20, -14], [20, -14]]) }
+  posts = extrude(post_plan, 2.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

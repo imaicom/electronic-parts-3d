@@ -1,0 +1,10 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // 7本、ピッチ2.54、全長11.30 (図面)。前へ出る長さは図から採寸
+  sketch plan on xy(-8) { p = repeat(rect(0.64, 0.64), at: [[-7.62, 13.85], [-5.08, 13.85], [-2.54, 13.85], [0, 13.85], [2.54, 13.85], [5.08, 13.85], [7.62, 13.85]]) }
+  pins = extrude(plan, 11.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

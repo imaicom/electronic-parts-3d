@@ -1,0 +1,6 @@
+partdown 2
+assembly "スライドボリューム用つまみ CS-54" {
+  use body = part("cs54_body.part")
+  use line = part("cs54_line.part")
+  joint j1 = fixed(body.o, line.o, same_way: true)
+}

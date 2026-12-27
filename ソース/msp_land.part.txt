@@ -1,0 +1,12 @@
+partdown 2
+part "取付穴の銅箔" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by "etching"
+  // ランド φ4.7 (図面)。厚み0.05は推定
+  param x: length = 22 in -22..22 "位置"
+  param y: length = 40 in -37..40 "位置"
+  sketch plan on xy(1.6) { ring = circle(d: 4.7, center: [x, y]) - circle(d: 3.2, center: [x, y]) }
+  ring = extrude(plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

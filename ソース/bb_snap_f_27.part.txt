@@ -1,0 +1,12 @@
+partdown 2
+part "Bスナップ (凹)" {
+  material "360 brass"
+  color "#d5d3cb"
+  made by stamp
+  // 高さ 2.7 (図面)。六角の対辺 8 と穴は推定
+  sketch plan on xy { s = polygon([[4.619, 0], [2.309, 4], [-2.309, 4], [-4.619, 0], [-2.309, -4], [2.309, -4]]) - circle(d: 5.9) }
+  ring = extrude(plan, 2.7)
+  sketch base_plan on xy { b = circle(d: 6.5) }
+  base = extrude(base_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

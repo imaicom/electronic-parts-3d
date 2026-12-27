@@ -1,0 +1,10 @@
+partdown 2
+part "ピンヘッダーの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  sketch plan on xy { p = rect(10.16, 2.5, center: [0, 12]) }
+  block = extrude(plan, 2.5, down: true)
+  pins = hole(block.start, at: row(from: [-3.81, 12], to: [3.81, 12], count: 4), d: 0.92)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

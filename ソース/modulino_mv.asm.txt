@@ -1,0 +1,20 @@
+partdown 2
+assembly "Arduino Modulino Movement" {
+  use pcb = part("mdl_pcb.part")
+  use lands = part("mdl_lands.part")
+  use ic = part("mdl_ic.part")
+  use cn = part("mdl_cn.part")
+  use cp = part("mdl_cp.part")
+  use r = part("mdl_r.part")
+  use re = part("mdl_re.part")
+  use c = part("mdl_c.part")
+  use ce = part("mdl_ce.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, cn.o, same_way: true)
+  joint j4 = fixed(pcb.o, cp.o, same_way: true)
+  joint j5 = fixed(pcb.o, r.o, same_way: true)
+  joint j6 = fixed(pcb.o, re.o, same_way: true)
+  joint j7 = fixed(pcb.o, c.o, same_way: true)
+  joint j8 = fixed(pcb.o, ce.o, same_way: true)
+}

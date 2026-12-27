@@ -1,0 +1,12 @@
+partdown 2
+part "ボタン" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#141517"
+  made by injection_mold
+  param tip: length = 3.15 in 2.95..3.35 "ピンから先端まで L (図面 3.15±0.2)"
+  // 押す面は 3×1.5
+  sketch face_plan on xz(1.2) { face = rect(3, 1.5, center: [0, 2.53]) }
+  stem = extrude(face_plan, tip - 1.2)
+  rim = fillet(edges(stem.end), 0.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

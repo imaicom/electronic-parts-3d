@@ -1,0 +1,11 @@
+partdown 2
+part "受光側の窓とレンズ" {
+  material "PMMA" (density: 0.00119 g/mm3)
+  color "#1d1215"
+  made by injection_mold
+  sketch window_plan on xy(11) { window = rect(14.9, 6, center: [5.8, 0]) }
+  window = extrude(window_plan, 1.2)
+  sketch bulge_r on xz { half = path([9.75, 12.1], line([12.7, 12.1]), arc([9.75, 13.3], through: [11.3424, 12.9885])) }
+  lens_r = revolve(bulge_r, axis: y, at: 9.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

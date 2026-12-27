@@ -1,0 +1,12 @@
+partdown 2
+part "裏の基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#3f6a45"
+  made by cnc_router
+  // rough: 厚さと沈み込みは推定。色は未確認
+  sketch plan on xy(0.4) { disc = circle(d: 9) }
+  disc = extrude(plan, 0.8)
+  sketch hole_plan on xy(1.2) { holes = circle(d: 0.5, center: [-1.25, 2]) + circle(d: 0.5, center: [1.25, 2]) }
+  holes = cut(hole_plan, depth: 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

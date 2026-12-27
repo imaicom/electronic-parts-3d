@@ -1,0 +1,16 @@
+partdown 2
+assembly "USBコネクターDIP化キット (Aメス) AE-USB-A-DIP" {
+  use pcb = part("ka_pcb.part")
+  use lands = part("ka_lands.part")
+  use ins = part("ka_ins.part")
+  use pin = part("ka_pin.part")
+  use ush = part("ua_shell_k.part")
+  use uho = part("ua_house.part")
+  use upi = part("ua_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ins.o, same_way: true)
+  joint j3 = fixed(pcb.o, pin.o, same_way: true)
+  joint j4 = fixed(pcb.u, ush.o, same_way: true)
+  joint j5 = fixed(pcb.u, uho.o, same_way: true)
+  joint j6 = fixed(pcb.u, upi.o, same_way: true)
+}

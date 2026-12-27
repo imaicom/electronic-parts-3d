@@ -1,0 +1,10 @@
+partdown 2
+part "黒いシリコン" {
+  material "Silicone" (density: 0.0011 g/mm3)
+  color "#121316"
+  made by "dispensing"
+  // rough: 盛り上がりの形は図から採寸
+  sketch side on yz { p = polygon([[-3.75, 4.6], [-3.75, 5.15], [-8.3, 4.95], [-8.3, 4.6]]) }
+  bead = extrude(side, 30, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

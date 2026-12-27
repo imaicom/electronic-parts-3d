@@ -1,0 +1,14 @@
+partdown 2
+assembly "DIPスイッチ 4P EDS104SZ" {
+  use body = part("eds_body.part")
+  use pins = part("eds_pins.part")
+  use k1 = part("eds_knob.part", x: -3.81)
+  use k2 = part("eds_knob.part", x: -1.27)
+  use k3 = part("eds_knob.part", x: 1.27)
+  use k4 = part("eds_knob.part", x: 3.81)
+  joint j1 = fixed(body.o, pins.o, same_way: true)
+  joint slide1 = prismatic(body.y, k1.y, same_way: true, limit: -1.1..1.1 mm, at: -1.1 mm)
+  joint slide2 = prismatic(body.y, k2.y, same_way: true, limit: -1.1..1.1 mm, at: -1.1 mm)
+  joint slide3 = prismatic(body.y, k3.y, same_way: true, limit: -1.1..1.1 mm, at: -1.1 mm)
+  joint slide4 = prismatic(body.y, k4.y, same_way: true, limit: -1.1..1.1 mm, at: -1.1 mm)
+}

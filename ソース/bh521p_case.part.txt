@@ -1,0 +1,22 @@
+partdown 2
+part "ケース 単5x2本 ピン BH-521P24" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。38.2 x 27.5 x 14.1、端の板 2、側壁の高さ 13、切り欠き 9.8 
+  sketch plan on yz(-17.2) { outline = polygon([[-13.75, 0], [13.75, 0], [13.75, 14.1], [-13.75, 14.1]], corner: [0.4, 0.4, 3.1, 3.1]) }
+  block = extrude(plan, 34.4)
+  sketch room_plan0 on yz(17.1) { r = polygon([[-13, 15.1], [-13, 1], [-0.35, 1], [-0.35, 6], [0.35, 6], [0.35, 1], [13, 1], [13, 15.1]]) }
+  room0 = cut(room_plan0, depth: 34.2)
+  sketch low_a on xz(27.5) { l = polygon([[-17.4, 15.1], [-17.4, 13], [-4.4, 13], [-4.4, 9.8], [4.4, 9.8], [4.4, 13], [17.4, 13], [17.4, 15.1]]) }
+  lowa = cut(low_a, depth: 55)
+  sketch end_a on yz(-19.1) { outline = polygon([[-13.75, 0], [13.75, 0], [13.75, 14.1], [-13.75, 14.1]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(17.1) { outline = polygon([[-13.75, 0], [13.75, 0], [13.75, 14.1], [-13.75, 14.1]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  endb = extrude(end_b, 2)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 2.5), at: [[-7.5, -3.1], [-7.5, 3.1], [7.5, -3.1], [7.5, 3.1]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  sketch pin_plan on xy(1) { h = repeat(circle(d: 1.2), at: [[16.3, 6.5], [16.3, -6.5]]) }
+  pin_holes = cut(pin_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

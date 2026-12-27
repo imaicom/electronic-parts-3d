@@ -1,0 +1,19 @@
+partdown 2
+part "ケース BH-311-1A" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。57 x 16.9 x 13.9、端の板 2、穴 φ2.5 は端から5 (図面)
+  // 上の角の丸み 4 は図から採寸
+  sketch plan on yz(-28.5) { outline = polygon([[-8.45, 0], [8.45, 0], [8.45, 13.9], [-8.45, 13.9]], corner: [0.5, 0.5, 4, 4]) }
+  block = extrude(plan, 57)
+  sketch room_plan on xy(13.9) { r = rect(53, 14.9) }
+  room = cut(room_plan, depth: 12.9)
+  // 側面の壁の高さ。8.2 と中央の 12.5 は図から採寸
+  sketch low_plan on xz(10) { l = polygon([[-26.5, 15], [-26.5, 8.2], [-11.3, 8.2], [-8.4, 12.5], [8.8, 12.5], [11.8, 8.2], [26.5, 8.2], [26.5, 15]]) }
+  low = cut(low_plan, depth: 20)
+  holes = hole(room.floor, at: [[-23.5, 6.1], [23.1, -6.1]], d: 2.5)
+  sketch wire_plan on yz(28.5) { w = circle(d: 1.5, center: [-5.9, 2.2]) }
+  wire_holes = cut(wire_plan, depth: 57)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

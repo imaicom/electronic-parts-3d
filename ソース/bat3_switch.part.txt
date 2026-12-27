@@ -1,0 +1,10 @@
+partdown 2
+part "スイッチの中身" {
+  material "PBT" (density: 0.00131 g/mm3)
+  color "#3a2f28"
+  made by injection_mold
+  // 中の接点は省略した塊
+  sketch plan on xy(2.8) { b = rect(5.8, 15.6, center: [26.7, 6.5]) }
+  block = extrude(plan, 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

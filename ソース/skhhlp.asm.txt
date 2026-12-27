@@ -1,0 +1,10 @@
+partdown 2
+assembly "タクトスイッチ 横向き 赤 SKHHLPA010" {
+  use bracket = part("skh_bracket.part")
+  use base = part("skh_base.part")
+  use stem = part("skh_stem.part")
+  use terms = part("skh_terms.part")
+  joint j1 = fixed(bracket.o, base.o, same_way: true)
+  joint j2 = fixed(bracket.o, stem.o, same_way: true)
+  joint j3 = fixed(bracket.o, terms.o, same_way: true)
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "ADT7410" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // SO-8 の標準寸法 4.9×3.9。位置は写真から採寸
+  sketch p0 on xy(1.1) { r = rect(4.9, 3.9, center: [-4.7, 0.3]) }
+  b0 = extrude(p0, 1.45)
+  sketch dot_plan on xy(2.55) { d = circle(d: 0.6, center: [-6.6, -1.1]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+assembly "DCジャックDIP化キット AE-DC-POWER-JACK-DIP" {
+  use pcb = part("dcd_pcb.part")
+  use lands = part("dcd_lands.part")
+  use ins = part("dcd_ins.part")
+  use pin = part("dcd_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ins.o, same_way: true)
+  joint j3 = fixed(pcb.o, pin.o, same_way: true)
+  use jack = assembly("mj179ph.asm")
+  joint put_jack = fixed(pcb.tb, jack.house.o, same_way: true)
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#cfd6d2"
+  made by stamp then bend
+  param x: length = 0 in -6..6 "位置 (図面 間隔1.5)"
+  // 幅 0.5、厚さ 0.30、後ろへ 7.0 (図面)。ガラスをはさむ所は幅 1.0 (採寸)
+  sketch lead_plan on xz(9.75) { p = rect(0.5, 7.85, center: [x, 0.925]) }
+  lead = extrude(lead_plan, 0.3)
+  sketch clip_plan on yz(x - 0.5) { p = polygon([[-10.05, 3.8], [-8.9, 3.8], [-8.9, 4.05], [-9.75, 4.05], [-9.75, 4.6], [-8.4, 4.6], [-8.4, 4.85], [-10.05, 4.85]]) }
+  clip = extrude(clip_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

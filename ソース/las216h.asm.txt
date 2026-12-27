@@ -1,0 +1,23 @@
+partdown 2
+assembly "照光プッシュスイッチ LAS2-16H-E 青" {
+  param panel: length = 2 in 0.5..8 "取り付ける板の厚さ"
+  use body = part("las_body.part")
+  use ring = part("las_ring.part")
+  use button = part("las_button.part")
+  use rear = part("las_rear.part")
+  use t_nc = part("las_term.part", x: -2.64, y: 2.5)
+  use t_no = part("las_term.part", x: 0, y: 2.5)
+  use t_c = part("las_term.part", x: 2.64, y: 2.5)
+  use t_plus = part("las_term.part", x: -4.4, y: 0, across: 1)
+  use t_minus = part("las_term.part", x: 4.4, y: 0, across: 1)
+  use nut = part("las_nut.part", panel: panel)
+  joint j1 = fixed(body.o, ring.o, same_way: true)
+  joint j2 = fixed(body.o, button.o, same_way: true)
+  joint j3 = fixed(body.o, rear.o, same_way: true)
+  joint j4 = fixed(body.o, t_nc.o, same_way: true)
+  joint j5 = fixed(body.o, t_no.o, same_way: true)
+  joint j6 = fixed(body.o, t_c.o, same_way: true)
+  joint j7 = fixed(body.o, t_plus.o, same_way: true)
+  joint j8 = fixed(body.o, t_minus.o, same_way: true)
+  joint j9 = fixed(body.o, nut.o, same_way: true)
+}

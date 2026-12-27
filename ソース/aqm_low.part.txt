@@ -1,0 +1,10 @@
+partdown 2
+part "下のガラス" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#121316"
+  made by cut
+  // 41.2×23.07 (図面)。厚さは推定
+  sketch plan on xy(3) { g = rect(41.2, 23.07) }
+  glass = extrude(plan, 1.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

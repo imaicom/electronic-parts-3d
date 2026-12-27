@@ -1,0 +1,10 @@
+partdown 2
+assembly "電子ブザー UDB-05LFPN" {
+  use case = part("udb_case.part")
+  use fill = part("udb_fill.part")
+  use disc = part("udb_disc.part")
+  use pin = part("udb_pin.part")
+  joint j1 = fixed(case.o, fill.o, same_way: true)
+  joint j2 = fixed(case.o, disc.o, same_way: true)
+  joint j3 = fixed(case.o, pin.o, same_way: true)
+}

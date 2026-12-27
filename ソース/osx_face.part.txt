@@ -1,0 +1,9 @@
+partdown 2
+part "表の面" {
+  material "ABS"
+  color "#1f2022"
+  made by paint
+  sketch plan on xy(7.65) { b = rect(25.5, 10.2, corner: 0.15) - repeat(rect(1.74, 5), at: [[-11.43, 0], [-8.89, 0], [-6.35, 0], [-3.81, 0], [-1.27, 0], [1.27, 0], [3.81, 0], [6.35, 0], [8.89, 0], [11.43, 0]]) }
+  face = extrude(plan, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

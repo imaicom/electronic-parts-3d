@@ -1,0 +1,16 @@
+partdown 2
+part "下の受け" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#e6e1c4"
+  made by injection_mold
+  // rough: 形は推定。原点は傾きの中心
+  sketch side on yz { arch = circle(r: 4.2) - circle(r: 3.4) - rect(12, 6, center: [0, -3]) }
+  arch = extrude(side, 5, both: true)
+  sketch slot_plan on xy { slot = rect(4.2, 6.6) }
+  slot = cut(slot_plan)
+  sketch ends on xz { axle = circle(d: 1.8) }
+  axle_f = extrude(ends, 2.2, from: 3.75)
+  axle_b = extrude(ends, 2.2, from: -5.95)
+  frame rotor = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

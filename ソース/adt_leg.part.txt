@@ -1,0 +1,14 @@
+partdown 2
+part "ICの足" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#c9cbcc"
+  made by stamp then bend
+  // SO-8 の標準寸法。全幅6.0、ピッチ1.27
+  sketch p0 on xy(1.05) { r = rect(0.42, 0.75, center: [-6.605, -2.325]) + rect(0.42, 0.75, center: [-5.335, -2.325]) + rect(0.42, 0.75, center: [-4.065, -2.325]) + rect(0.42, 0.75, center: [-2.795, -2.325]) + rect(0.42, 0.75, center: [-6.605, 2.925]) + rect(0.42, 0.75, center: [-5.335, 2.925]) + rect(0.42, 0.75, center: [-4.065, 2.925]) + rect(0.42, 0.75, center: [-2.795, 2.925]) }
+  b0 = extrude(p0, 0.18)
+  sketch p1 on xy(1.05) { r = rect(0.42, 0.2, center: [-6.605, -2]) + rect(0.42, 0.2, center: [-5.335, -2]) + rect(0.42, 0.2, center: [-4.065, -2]) + rect(0.42, 0.2, center: [-2.795, -2]) + rect(0.42, 0.2, center: [-6.605, 2.6]) + rect(0.42, 0.2, center: [-5.335, 2.6]) + rect(0.42, 0.2, center: [-4.065, 2.6]) + rect(0.42, 0.2, center: [-2.795, 2.6]) }
+  b1 = extrude(p1, 0.83)
+  sketch p2 on xy(1.7) { r = rect(0.42, 0.45, center: [-6.605, -1.875]) + rect(0.42, 0.45, center: [-5.335, -1.875]) + rect(0.42, 0.45, center: [-4.065, -1.875]) + rect(0.42, 0.45, center: [-2.795, -1.875]) + rect(0.42, 0.45, center: [-6.605, 2.475]) + rect(0.42, 0.45, center: [-5.335, 2.475]) + rect(0.42, 0.45, center: [-4.065, 2.475]) + rect(0.42, 0.45, center: [-2.795, 2.475]) }
+  b2 = extrude(p2, 0.18)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

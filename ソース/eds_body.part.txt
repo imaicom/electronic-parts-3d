@@ -1,0 +1,14 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#154f98"
+  made by injection_mold
+  // 原点は本体の中心、下の面。11.7×9.7×5.4 (図面)。ON が +Y
+  // rough: 窓 1.4×4.2 は図から採寸。文字は省略
+  sketch plan on xy { b = rect(11.7, 9.7, corner: 0.15) }
+  body = extrude(plan, 5.4)
+  sketch win_plan on xy(5.4) { w = repeat(rect(1.4, 4.2), at: [[-3.81, 0], [-1.27, 0], [1.27, 0], [3.81, 0]]) }
+  windows = cut(win_plan, depth: 2.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame y = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

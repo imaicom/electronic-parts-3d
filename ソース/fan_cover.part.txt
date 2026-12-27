@@ -1,0 +1,26 @@
+partdown 2
+part "カバー" {
+  material "Galvanized steel" (density: 0.00785 g/mm3)
+  color "#aeb3b7"
+  made by stamp then bend
+  // 正面図のベクトル線から読み取った渦巻きの輪郭 (採寸)。右端 23.46、上端 31.5、下端 -23.51
+  let shell = formula(k, is: path([23.46, 31.5], line([-0.25, 31.5]), arc([-20.02, 21.62], radius: 26.76, way: ccw), arc([-25.76, 5.19], radius: 24.9, way: ccw), line([-25.76, -1.2]), arc([-1.54, -23.51], radius: 25.7, way: ccw), line([1.42, -23.51]), arc([13.02, -18.54], radius: 16, way: ccw), arc([19.43, -20.9], radius: 3.5, way: cw), line([19.43, -21.6]), arc([21.36, -23.51], radius: 1.95, way: ccw), line([23.46, -23.51])))
+  param inlet: length = 33.3 in 30..35 "吸込口 (図面 φ33.3)"
+  sketch plan on xy(4.6) {
+    plate = offset(shell(1), -0.3)
+    clip_l = rect(3, 6.4, center: [-24.75, 2])
+    clip_t = rect(6.5, 2, center: [18.3, 30.4])
+    outline = plate + clip_l + clip_t - rect(6, 6, center: [22.3, -22.7]) - circle(d: inlet)
+  }
+  plate = extrude(plan, 0.4)
+  sketch tab_l_plan on yz(-26.25) { tab = rect(6.4, 3.9, center: [2, 2.95]) - rect(2.6, 1.5, center: [1.95, 2.6]) }
+  tab_l = extrude(tab_l_plan, 0.4)
+  sketch tab_t_plan on xz(-31) { tab = rect(6.5, 3.9, center: [18.3, 2.95]) - rect(2.7, 1.5, center: [18.3, 2.6]) }
+  tab_t = extrude(tab_t_plan, 0.4, down: true)
+  // ねじ座へ一段下がる
+  sketch step_plan on yz(19.8) { z = polygon([[-19.2, 5], [-19.2, 4.6], [-19.6, 4.6], [-19.6, 3.62], [-23.2, 3.62], [-23.2, 4.02], [-20, 4.02], [-20, 5]]) }
+  step = extrude(step_plan, 3.3)
+  sketch screw_plan on xy(4.1) { h = circle(d: 1.5, center: [21.4, -21.5]) }
+  screw_hole = cut(screw_plan, depth: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

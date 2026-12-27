@@ -1,0 +1,10 @@
+partdown 2
+part "ラグ端子" {
+  material "360 brass"
+  color "#d5d3cb"
+  made by stamp
+  // 全長 8.9、輪 φ5.0、穴 φ2.5 と φ1.0 (図面)。厚さ 0.4 は推定。原点は輪の中心
+  sketch plan on xy { l = circle(d: 5) + circle(r: 1.5, center: [4.9, 0]) + polygon([[0.51, 2.447], [0.51, -2.447], [5.206, -1.468], [5.206, 1.468]]) - circle(d: 2.5) - circle(d: 1, center: [4.9, 0]) }
+  lug = extrude(plan, 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

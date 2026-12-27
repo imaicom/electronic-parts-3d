@@ -1,0 +1,11 @@
+partdown 2
+part "レンズ" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#eef0f0"
+  made by injection_mold
+  // 径13.5、基板の先から10.0 (図面は100mmと誤記。商品ページの全長28と合う)。首の径10.3とふちの厚さは図から採寸
+  // rough: 中のセンサーは省略し、首の下を閉じた形
+  sketch lens_half on xz { r = polygon([[0, 18.02], [5.15, 18.02], [5.15, 22.4], [6.75, 22.4], [6.75, 23.05], [6.2, 23.05], [5.95, 24.2], [5.3, 25.5], [4.3, 26.6], [3.1, 27.4], [1.6, 27.88], [0, 28]]) }
+  lens = revolve(lens_half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

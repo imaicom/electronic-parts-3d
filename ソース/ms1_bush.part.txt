@@ -1,0 +1,13 @@
+partdown 2
+part "ブッシュ" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by turn
+  // つばの上面が基板から 9.02、筒は 5.59 (図面)。外径 4.8 とつば φ6.1 は採寸。商品写真ではねじ山は見えない
+  // rough: 軸の通る穴 φ3.3 は推定
+  sketch half on xz { ring = polygon([[1.65, 8.07], [2, 8.07], [2, 8.48], [3.05, 8.48], [3.05, 9.02], [2.4, 9.02], [2.4, 14.31], [2.1, 14.61], [1.65, 14.61]]) }
+  bush = revolve(half, axis: y)
+  sketch key_plan on xy(14.61) { key = rect(0.7, 1.8, center: [2.4, 0]) }
+  keyway = cut(key_plan, depth: 5.59)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

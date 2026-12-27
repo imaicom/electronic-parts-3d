@@ -1,0 +1,21 @@
+partdown 2
+part "つまみ" {
+  material "Phenolic" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 図面なし。商品ページの数字と写真からの推定。原点は軸の中心と下の面。指標が +X。長さ32、取付部の径17.6、高さ15、穴6.1 が商品ページの数字
+  sketch side_plan on xz { s = polygon([[16, 0], [16, 1.5], [15.2, 5], [13.2, 9], [10, 12.3], [6, 14.4], [2, 15], [-15.4, 15], [-16, 14.4], [-16, 0]]) }
+  bar = extrude(side_plan, 9.4, both: true)
+  sketch taper_plan on xy(16) { t = polygon([[-17, 4.7], [-12, 4], [-4, 2.7], [6, 2.4], [17, 1.8], [17, 9], [-17, 9]]) + polygon([[-17, -4.7], [-12, -4], [-4, -2.7], [6, -2.4], [17, -1.8], [17, -9], [-17, -9]]) }
+  taper = cut(taper_plan, depth: 17)
+  sketch dome_half on xz { r = polygon([[0, 0], [8.8, 0], [8.8, 2], [8.3, 6], [7, 9.6], [5, 12.3], [2.6, 14], [0, 14.6]]) }
+  dome = revolve(dome_half, axis: y)
+
+  sketch bore_plan on xy(12) { b = circle(r: 4.6) }
+  bore = cut(bore_plan, depth: 12)
+  sketch hole on yz(0) { h = circle(d: 3.2, center: [0, 6]) }
+  screw_hole = cut(hole, depth: 20)
+  sketch line_plan on xz { l = polygon([[15.75, 1.5], [14.95, 4.9], [13, 8.8], [9.85, 12.08], [5.9, 14.15], [2, 14.75], [-1, 14.75], [-1, 16], [17, 16], [17, 1.5]]) }
+  line_groove = cut(line_plan, depth: 0.9, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "真ちゅうの芯" {
+  material "360 brass"
+  color "#d9b44a"
+  made by turn
+  // 穴の径 6.1 は商品ページの数字。外径と長さは推定
+  sketch plan on xy(0.5) { i = circle(r: 4.55) - circle(r: 3.05) }
+  insert = extrude(plan, 11)
+  sketch hole on yz(0) { h = circle(d: 3, center: [0, 6]) }
+  screw_hole = cut(hole, depth: 20)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

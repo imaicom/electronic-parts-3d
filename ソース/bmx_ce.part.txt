@@ -1,0 +1,10 @@
+partdown 2
+part "チップコンデンサの電極" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#d9d9d6"
+  made by plate
+  // 両端の電極
+  sketch p0 on xy(1) { r = rect(0.5, 0.22, center: [-2.65, 4.41]) + rect(0.5, 0.22, center: [-2.65, 5.19]) + rect(0.5, 0.22, center: [2.3, 5.01]) + rect(0.5, 0.22, center: [2.3, 5.79]) + rect(0.5, 0.22, center: [3.3, 5.01]) + rect(0.5, 0.22, center: [3.3, 5.79]) }
+  b0 = extrude(p0, 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

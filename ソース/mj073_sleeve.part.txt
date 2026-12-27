@@ -1,0 +1,10 @@
+partdown 2
+part "口金" {
+  material "360 brass"
+  color "#d9b44a"
+  made by turn
+  // 内径 3.6 (図面)。外側の形は図から採寸
+  sketch half on xz { r = polygon([[1.8, 1.65], [2.15, 2], [2.9, 2], [2.9, 1], [2.42, 1], [2.42, -2.7], [1.8, -2.7]]) }
+  sleeve = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

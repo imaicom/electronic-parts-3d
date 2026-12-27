@@ -1,0 +1,10 @@
+partdown 2
+part "端子のめっき" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#d9b44a"
+  made by plate
+  // ランドの形は図と写真から採寸
+  sketch plan on xy(1) { l = (rect(0.9, 1.6, center: [-4.2, -6.35]) + circle(d: 1.6, center: [-3.81, -6.35]) + rect(0.9, 1.6, center: [-4.2, -3.81]) + circle(d: 1.6, center: [-3.81, -3.81]) + rect(0.9, 1.6, center: [-4.2, -1.27]) + circle(d: 1.6, center: [-3.81, -1.27]) + rect(0.9, 1.6, center: [-4.2, 1.27]) + circle(d: 1.6, center: [-3.81, 1.27]) + rect(0.9, 1.6, center: [-4.2, 3.81]) + circle(d: 1.6, center: [-3.81, 3.81]) + rect(0.9, 1.6, center: [-4.2, 6.35]) + circle(d: 1.6, center: [-3.81, 6.35]) + rect(0.9, 1.6, center: [4.2, -6.35]) + circle(d: 1.6, center: [3.81, -6.35]) + rect(0.9, 1.6, center: [4.2, -3.81]) + circle(d: 1.6, center: [3.81, -3.81]) + rect(0.9, 1.6, center: [4.2, -1.27]) + circle(d: 1.6, center: [3.81, -1.27]) + rect(0.9, 1.6, center: [4.2, 1.27]) + circle(d: 1.6, center: [3.81, 1.27]) + rect(0.9, 1.6, center: [4.2, 3.81]) + circle(d: 1.6, center: [3.81, 3.81]) + rect(0.9, 1.6, center: [4.2, 6.35]) + circle(d: 1.6, center: [3.81, 6.35])) - repeat(circle(d: 0.9), at: [[-3.81, -6.35], [-3.81, -3.81], [-3.81, -1.27], [-3.81, 1.27], [-3.81, 3.81], [-3.81, 6.35], [3.81, -6.35], [3.81, -3.81], [3.81, -1.27], [3.81, 1.27], [3.81, 3.81], [3.81, 6.35]]) }
+  lands = extrude(plan, 0.04)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

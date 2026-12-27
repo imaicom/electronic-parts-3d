@@ -1,0 +1,10 @@
+partdown 2
+part "回転子の磁石 (簡略)" {
+  material "ferrite" (density: 0.0048 g/mm3)
+  color "#2b2c30"
+  made by "sinter"
+  // 円筒に簡略。径と高さは断面図から推定
+  sketch magnet_plan on xy(-18.20) { s = circle(d: 9.6) - circle(d: 1.06) }
+  magnet = extrude(magnet_plan, 9.20)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 2
+assembly "カラー有機ELディスプレイ 0.95インチ 96×64 QT095B" {
+  use pcb = part("qt09_pcb.part")
+  use lands = part("qt09_lands.part")
+  use low = part("qt09_low.part")
+  use up = part("qt09_up.part")
+  use area = part("qt09_area.part")
+  use fpc = part("qt09_fpc.part")
+  use block = part("qt09_block.part")
+  use pins = part("qt09_pins.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, low.o, same_way: true)
+  joint j3 = fixed(pcb.o, up.o, same_way: true)
+  joint j4 = fixed(pcb.o, area.o, same_way: true)
+  joint j5 = fixed(pcb.o, fpc.o, same_way: true)
+  joint j6 = fixed(pcb.o, block.o, same_way: true)
+  joint j7 = fixed(pcb.o, pins.o, same_way: true)
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "レバー" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#b9b4a8"
+  made by stamp
+  // 幅5、先の10だけ幅4.12、厚さ1.2、取付面から15 (図面 L=15、F=10)。中で滑る台は推定
+  sketch lever_plan on xz { l = polygon([[-2.5, -2], [2.5, -2], [2.5, 5], [2.06, 5], [2.06, 14.5], [1.56, 15], [-1.56, 15], [-2.06, 14.5], [-2.06, 5], [-2.5, 5]]) }
+  lever = extrude(lever_plan, 1.2, both: true)
+  sketch base_plan on xy(-3.6) { b = rect(9, 7) }
+  slider = extrude(base_plan, 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame x = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6b054"
+  made by stamp then bend
+  // 横 2.50、列の間 2.00、幅 0.60、厚さ 0.25、基板の下へ 3.20、固定足から 2.71 (図面)
+  // rough: 舌の上下に見える接点は簡略形。樹脂の中のつながりは省略
+  sketch pins_plan on xy(2.4) { s = repeat(rect(0.6, 0.25), at: [[1.25, 15.11], [-1.25, 15.11], [-1.25, 13.11], [1.25, 13.11]]) }
+  pins = extrude(pins_plan, 5.6, down: true)
+  sketch con_t_plan on xy(7.03) { s = rect(1, 7.4, center: [-1.25, 6]) + rect(1, 7.4, center: [1.25, 6]) }
+  con_t = extrude(con_t_plan, 0.2)
+  sketch con_b_plan on xy(3.85) { s = rect(1, 7.4, center: [-1.25, 6]) + rect(1, 7.4, center: [1.25, 6]) }
+  con_b = extrude(con_b_plan, 0.2, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

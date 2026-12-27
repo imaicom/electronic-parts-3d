@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  param x: length = 0 in -2.6..2.6 "位置 (図面 間隔2.54)"
+  // 0.51 x 0.76、下へ 3.30 (図面)
+  sketch plan on xy(-3.3) { t = rect(0.51, 0.76, center: [x, 0]) }
+  pin = extrude(plan, 3.3)
+  tip = chamfer(edges(pin.start), 0.12)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

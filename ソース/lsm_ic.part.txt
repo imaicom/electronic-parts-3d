@@ -1,0 +1,12 @@
+partdown 2
+part "LSM6DSV16X" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // LGA 2.5×3.0×0.83 の標準寸法。位置は写真から採寸
+  sketch p0 on xy(1.6) { r = rect(2.5, 3, center: [0, -0.1]) }
+  b0 = extrude(p0, 0.83)
+  sketch dot_plan on xy(2.43) { d = circle(d: 0.3, center: [-0.9, 1.1]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

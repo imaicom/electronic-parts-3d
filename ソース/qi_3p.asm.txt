@@ -1,0 +1,5 @@
+partdown 2
+assembly "QIコネクタ ハウジング 3P" {
+  param poles: count = 3 in 2..40 "極数"
+  use housing = part("qi_body.part", poles: poles)
+}

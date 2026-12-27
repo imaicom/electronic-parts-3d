@@ -1,0 +1,10 @@
+partdown 2
+part "中の台" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#2a2b2d"
+  made by injection_mold
+  // 中身は省略。へこみから奥が抜けて見えないための塊
+  sketch plan on xy(1.2) { i = rect(24, 14) }
+  inner = extrude(plan, 6.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

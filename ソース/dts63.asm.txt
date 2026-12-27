@@ -1,0 +1,10 @@
+partdown 2
+assembly "タクトスイッチ 6mm角 高さ7.0mm 黒 DTS-63" {
+  use base = part("dts_base.part")
+  use cover = part("dts_cover.part")
+  use stem = part("dts_stem.part")
+  use legs = part("dts_legs.part")
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, stem.o, same_way: true)
+  joint j3 = fixed(base.o, legs.o, same_way: true)
+}

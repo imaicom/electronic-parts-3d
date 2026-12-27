@@ -1,0 +1,10 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1763a8"
+  made by route then drill
+  // 原点は基板の中心、裏の面。11×15、端子穴 4-φ0.8、下の辺から2.42、端から1.69 (図面)。USBの足が入る切欠きの位置と深さ2.3は図から採寸、厚さは推定
+  sketch plan on xy { b = rect(11, 15, center: [0, 0]) - repeat(circle(d: 0.8), at: [[-3.81, -5.08], [-1.27, -5.08], [1.27, -5.08], [3.81, -5.08]]) - rect(1.11, 3.3, center: [-2.335, 6.85]) - rect(1.11, 3.3, center: [2.335, 6.85]) }
+  board = extrude(plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

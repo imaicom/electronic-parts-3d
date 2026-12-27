@@ -1,0 +1,12 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1b1d20"
+  made by cnc_router
+  // 原点は基板の中心、裏面。USB が -Y、アンテナが +Y。27.94 x 48.26、ピンの列の間隔 25.40、19本ずつ 2.54 間隔 (図面)
+  // 列は端から 1.29。基板の中心からの位置は 22.84 (図面)
+  // rough: 厚さ1.6 と穴の径 1.0 は推定
+  sketch plan on xy { b = rect(27.94, 48.26, corner: 1) - repeat(circle(d: 1), at: row(from: [-12.7, -22.84], to: [-12.7, 22.88], count: 19)) - repeat(circle(d: 1), at: row(from: [12.7, -22.84], to: [12.7, 22.88], count: 19)) }
+  board = extrude(plan, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

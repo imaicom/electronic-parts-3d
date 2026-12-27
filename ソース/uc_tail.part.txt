@@ -1,0 +1,11 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6b054"
+  made by stamp
+  param x: length = 0.25 in -3.4..3.4 "位置 (図面)"
+  // 幅 0.20、後ろへ 0.25 (図面)。厚さ0.1は採寸。舌の上の接点は省略
+  sketch plan on xy { t = rect(0.2, 0.8, center: [x, 7.2]) }
+  tail = extrude(plan, 0.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

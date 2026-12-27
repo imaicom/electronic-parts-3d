@@ -1,0 +1,12 @@
+partdown 2
+assembly "大型つまみ 33mm ABS-648-33" {
+  use body = part("a648_body.part")
+  use disc = part("a648_disc.part")
+  use line = part("a648_line.part")
+  use insert = part("a648_insert.part")
+  use screw = part("a648_screw.part")
+  joint j1 = fixed(body.o, disc.o, same_way: true)
+  joint j2 = fixed(body.o, line.o, same_way: true)
+  joint j3 = fixed(body.o, insert.o, same_way: true)
+  joint j4 = fixed(body.o, screw.o, same_way: true)
+}

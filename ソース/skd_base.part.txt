@@ -1,0 +1,12 @@
+partdown 2
+part "樹脂の台" {
+  material "Phenolic" (density: 0.0014 g/mm3)
+  color "#b8702c"
+  made by stamp
+  // 下面は枠の上面から 3 (図面)。厚さ0.6は採寸
+  sketch plan on xy(0.6) { b = rect(7.8, 3.4) }
+  base = extrude(plan, 0.6)
+  sketch pin_plan on xy(1.2) { p = repeat(rect(0.5, 0.3), at: [[-2, 0], [0, 0], [2, 0]]) }
+  slots = cut(pin_plan, depth: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,6 @@
+partdown 2
+assembly "XT30 コネクター メス XT30U-F" {
+  use house = part("xt30f_house.part")
+  use contact = part("xt30f_contact.part")
+  joint j1 = fixed(house.o, contact.o, same_way: true)
+}

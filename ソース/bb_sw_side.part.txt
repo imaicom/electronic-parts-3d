@@ -1,0 +1,10 @@
+partdown 2
+part "横向きスイッチ (本体)" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // SK12D07 相当。大きさは推定。原点はつまみの出る面の中央、+Z へつまみが出る
+  sketch plan on xy { b = rect(8.6, 4.4) - rect(5.4, 1.9) }
+  body = extrude(plan, 3.6, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

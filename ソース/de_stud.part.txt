@@ -1,0 +1,10 @@
+partdown 2
+part "取付ねじ M3" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c4c6c8"
+  made by roll
+  // M3 ×4、間隔 38×38 (図面)。長さ 9.6 は図から採寸。ねじ山は省略
+  sketch plan on xy(-0.5) { s = repeat(circle(d: 3), at: [[-19, -19], [-19, 19], [19, -19], [19, 19]]) }
+  studs = extrude(plan, 9.1, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

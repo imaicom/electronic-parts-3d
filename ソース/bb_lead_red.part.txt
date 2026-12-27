@@ -1,0 +1,10 @@
+partdown 2
+part "リード線 (赤)" {
+  material "PVC" (density: 0.002 g/mm3)
+  color "#b3282d"
+  made by "extrusion"
+  // 実物は約150。根元だけの短い形。太さは AWG26 相当
+  sketch plan on xy { w = circle(d: 1.4) }
+  wire = extrude(plan, 15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

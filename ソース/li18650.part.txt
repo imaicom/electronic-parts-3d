@@ -1,0 +1,13 @@
+partdown 2
+part "18650 電池 (外装)" {
+  material "電池" (density: 0.0026 g/mm3)
+  color "#3f6f9c"
+  made by "shrink sleeve"
+  // 大きさの目安。φ18.4 x 65.2。保護回路付きはもっと長い
+  sketch plan on yz(-32.6) { c = circle(d: 18.4, center: [0, 10.75]) }
+  cell = extrude(plan, 64.6)
+  end_rim = fillet(edges(cell.start), 0.6)
+  sketch cap_plan on yz(31.9) { c = circle(d: 9, center: [0, 10.75]) }
+  cap = extrude(cap_plan, 0.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

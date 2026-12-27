@@ -1,0 +1,12 @@
+partdown 2
+part "端子3 (スイッチ)" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp then bend
+  // 前面から 10.6、軸から 4.8、幅 1、下へ 3.7 (図面)。上の広い所は採寸
+  sketch plan on yz(4.6) { t = polygon([[10.1, -3.7], [11.1, -3.7], [11.1, 0.3], [11.8, 1.3], [11.8, 4.5], [9.4, 4.5], [9.4, 1.3], [10.1, 0.3]]) }
+  t = extrude(plan, 0.4)
+  sketch root_plan on yz(4.5) { r = rect(2.4, 0.4, center: [10.6, 4.3]) }
+  root = extrude(root_plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

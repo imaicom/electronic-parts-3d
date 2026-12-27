@@ -1,0 +1,8 @@
+partdown 2
+assembly "温湿度センサー DHT11" {
+  use body = part("dht_body.part")
+  use core = part("dht_core.part")
+  use pin = part("dht_pin.part")
+  joint j1 = fixed(body.o, core.o, same_way: true)
+  joint j2 = fixed(body.o, pin.o, same_way: true)
+}

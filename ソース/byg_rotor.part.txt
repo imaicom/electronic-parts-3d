@@ -1,0 +1,10 @@
+partdown 2
+part "回転子の長い小歯車 9枚" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#f0efe6"
+  made by injection_mold
+  // 歯数と歯先の径は公開の分解記事の値。高さは写真と断面図から推定
+  sketch pinion_plan on xy(-9.00) { s = gear(9, module: 0.25 mm, shift: 0.1000, backlash: 0.04 mm, turn: 0.00000 deg, arcs: true) - circle(d: 1.06) }
+  pinion = extrude(pinion_plan, 7.80)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

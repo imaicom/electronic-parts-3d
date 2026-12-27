@@ -1,0 +1,10 @@
+partdown 2
+part "固定端子 (B)" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // 厚さ 0.4、幅 2.5、口の面から 9.5、軸から外の面まで 4.7 (図面)
+  sketch plan on yz(4.3) { b = rect(2.5, 6.75, center: [10.75, 1.125]) + circle(r: 1.25, center: [10.75, -2.25]) }
+  lug = extrude(plan, 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

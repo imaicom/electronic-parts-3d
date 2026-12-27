@@ -1,0 +1,10 @@
+partdown 2
+part "光る範囲" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#1b2540"
+  made by cut
+  // 20.14×13.42 (図面)
+  sketch plan on xy(1.95) { a = rect(20.14, 13.42, center: [0, 2.29]) }
+  area = extrude(plan, 0.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

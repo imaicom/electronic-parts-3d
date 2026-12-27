@@ -1,0 +1,16 @@
+partdown 2
+part "ケース 1/2AA プッシュスイッチ付き BH-1/2AA-3S" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。φ19 x 36 (カタログ)。内径、窓の形、端の厚みは写真からの推定
+  sketch plan on yz(-18) { o = circle(d: 19, center: [0, 9.5]) }
+  block = extrude(plan, 36)
+  sketch bore_plan on yz(15.5) { b = circle(d: 15.6, center: [0, 9.5]) }
+  bore = cut(bore_plan, depth: 28.5)
+  sketch open_plan on xz(20) { w = polygon([[-13, 20], [-13, 9], [-9, 9], [-9, 13], [-2, 13], [-2, 9], [4, 9], [4, 13], [11, 13], [11, 9], [15.5, 9], [15.5, 20]]) }
+  open = cut(open_plan, depth: 40)
+  sketch cup_plan on yz(-15.5) { c = circle(d: 16, center: [0, 9.5]) }
+  cup = cut(cup_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

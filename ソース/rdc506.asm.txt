@@ -1,0 +1,19 @@
+partdown 2
+assembly "角度センサー RDC506018A" {
+  use base = part("rdc506_base.part")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  joint put = fixed(seat, base.o, same_way: true)
+  use cap = part("rdc506_cap.part")
+  joint j1 = fixed(base.o, cap.o, same_way: true)
+  use t1 = part("rdc506_t.part", x: -2.5)
+  joint j_t1 = fixed(base.o, t1.o, same_way: true)
+  use t2 = part("rdc506_t.part", x: 0)
+  joint j_t2 = fixed(base.o, t2.o, same_way: true)
+  use t3 = part("rdc506_t.part", x: 2.5)
+  joint j_t3 = fixed(base.o, t3.o, same_way: true)
+  use t2b = part("rdc506_tb.part", x: 0)
+  joint j_t2b = fixed(base.o, t2b.o, same_way: true)
+  // 直線性を保証する範囲は 320度 (図面)。機械的には止まりの記載がない
+  use rotor = part("rdc506_rotor.part")
+  joint turn = revolute(base.o, rotor.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

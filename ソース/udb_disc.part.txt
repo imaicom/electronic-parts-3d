@@ -1,0 +1,10 @@
+partdown 2
+part "振動板" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#8d9296"
+  made by stamp
+  // rough: 位置と厚さは推定。穴から見える所だけ
+  sketch plan on xy(5) { d = circle(d: 10.6) }
+  disc = extrude(plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

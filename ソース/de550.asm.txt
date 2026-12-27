@@ -1,0 +1,18 @@
+partdown 2
+assembly "アナログパネルメーター DE-550 (15VDC)" {
+  use base = part("de_base.part")
+  use cover = part("de_cover.part")
+  use dial = part("de_dial.part")
+  use marks = part("de_marks.part")
+  use knob = part("de_knob.part")
+  use stud = part("de_stud.part")
+  use term = part("de_term.part")
+  use scr = part("de_scr.part")
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, dial.o, same_way: true)
+  joint j3 = fixed(base.o, marks.o, same_way: true)
+  joint j4 = fixed(base.o, knob.o, same_way: true)
+  joint j5 = fixed(base.o, stud.o, same_way: true)
+  joint j6 = fixed(base.o, term.o, same_way: true)
+  joint j7 = fixed(base.o, scr.o, same_way: true)
+}

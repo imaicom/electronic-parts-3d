@@ -1,0 +1,11 @@
+partdown 2
+part "つめ" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp then bend
+  param x: length = 3.7 in -4..4 "位置 (採寸)"
+  // 端から端まで 17.5 (図面)。商品写真では、つめは明るい銀色
+  sketch plan on xz(8.45) { c = rect(3.4, 2, center: [x, 4.25], corner: 0.4) - rect(1.6, 0.9, center: [x, 4.4]) }
+  clip = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "電源IC" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#1b1c1e"
+  made by cast
+  // rough: SOT-89。位置は写真から採寸
+  sketch p0 on xy(4.8) { r = rect(4.4, 1.5, center: [0, -1.75]) }
+  b0 = extrude(p0, 2.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

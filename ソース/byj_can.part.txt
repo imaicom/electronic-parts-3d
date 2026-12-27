@@ -1,0 +1,11 @@
+partdown 2
+part "胴" {
+  material "304 stainless"
+  color "#c3c7ca"
+  made by stamp
+  // 原点は出力軸、取付面 (耳のある前の板の表)。胴の中心は (0, -8) (図面 偏心8)
+  sketch can_plan on xy(-19.1) { can = circle(d: 28, center: [0, -8]) }
+  can = extrude(can_plan, 18.3)
+  back_rim = fillet(edges(can.start), 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

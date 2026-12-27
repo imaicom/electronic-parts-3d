@@ -1,0 +1,67 @@
+partdown 2
+part "本体" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1f2022"
+  made by injection_mold
+  // 正面が -Y。奥行は前面を 0 とする
+  param pitch: length = 19.8 in 19.4..20.2 "取付穴の間隔 (図面 19.8)"
+  param lip: length = 2.6 in 2.2..3 "フランジ前の出っ張り (図面 2.6)"
+  let e = pitch / 2
+  // 筒。r10.9 は採寸 (図面はパネル穴 φ22 以上)
+  sketch barrel_plan on xz { barrel = circle(r: 10.9) }
+  barrel = extrude(barrel_plan, 14.5, down: true)
+  // フランジの外形は採寸
+  sketch flange_plan on xz(-lip) {
+    disc = circle(r: 11.8) & rect(21.8, 25)
+    ear_a = circle(r: 2.6, center: [-e, e])
+    ear_a_web = polygon([[-10.9, 3], [-10.9, 9.9], [-9.9, 12.5], [-5, 11.3], [0, 5]])
+    ear_b = circle(r: 2.7, center: [e, -e])
+    ear_b_web = polygon([[10.9, 0], [10.9, -7], [12, -8.2], [e, -12.6], [0, -12.6], [0, 0]])
+    foot = rect(15.3, 9, center: [2.25, -8.5])
+    outline = disc + ear_a + ear_a_web + ear_b + ear_b_web + foot
+  }
+  flange = extrude(flange_plan, 1.5, down: true)
+  // 右下のねじ筒と、基板に載る台
+  sketch block_plan on xz(-4) {
+    tube = circle(r: 2.7, center: [e, -e])
+    base = rect(15.3, 7, center: [2.25, -9.5])
+  }
+  block = extrude(block_plan, 3.3, down: true)
+  // rough: 端子を抱える後部は推定で単純化
+  sketch carrier_plan on xz(-7) { carrier = rect(10.8, 13, center: [0, -6.5]) }
+  carrier = extrude(carrier_plan, 13.9, down: true)
+  sketch core_plan on xz(-14) { core = circle(r: 2.7, center: [-4, 0]) + circle(r: 2.7, center: [4, 0]) + rect(8, 3, center: [0, -0.6]) }
+  core = extrude(core_plan, 3.4, down: true)
+  // 上のラッチ箱
+  sketch roof_plan on xz(-3) { roof = rect(10.4, 4, center: [0, 10.7]) }
+  roof = extrude(roof_plan, 19.2, down: true)
+  // オス側の筒が入る溝。芯は φ15.5、溝の外側は r9.8 (採寸)、深さは推定
+  sketch gap_plan on xz { ring = circle(r: 9.8) - circle(r: 7.75) }
+  gap = cut(gap_plan, depth: 12)
+  sketch front_plan on xz { face = circle(r: 9.8) }
+  recess = cut(front_plan, depth: 0.6)
+  // 位置決めキー
+  sketch key_plan on xz { key = circle(r: 0.75, center: [-5.6, 5.6]) }
+  key = cut(key_plan, depth: 9)
+  // ピン穴 φ2.8 at (±4, 0), (0, -4.2)。番号は正面から見て右が1、左が2、中央が3
+  holes = hole(recess.floor, at: [[4, 0], [-4, 0], [0, -4.2]], d: 2.8, depth: 13.6)
+  // 端子の通り道
+  sketch way_plan on xz(-13.2) { ways = rect(0.6, 15, center: [3.81, -6]) + rect(0.6, 15, center: [-3.81, -6]) }
+  ways = cut(way_plan, depth: 8)
+  sketch way3_plan on xz(-13.2) { way3 = rect(0.6, 11, center: [0, -8]) }
+  way3 = cut(way3_plan, depth: 8)
+  // 取付穴
+  mount_a = hole(flange.start, at: [-e, e], d: 2.3)
+  mount_b = hole(flange.start, at: [e, -e], d: 2.3)
+  sketch slit_plan on xz { slit = rect(0.7, 3, center: [8.25, -11.4]) }
+  slit = cut(slit_plan, from: 4.4, depth: 6)
+  // PUSHボタンとラッチの通り道
+  sketch push_way on xz { way = rect(5.4, 0.95, center: [0, 10.6]) }
+  push_way_cut = cut(push_way, depth: 13)
+  sketch latch_way on xz { way = rect(2.8, 0.6, center: [0, 9.5]) }
+  latch_way_cut = cut(latch_way, depth: 15)
+  // 基板の位置決め突起。図面: フランジ前面から 3.81 と 8.89、左右 ±3.81
+  sketch peg_plan on xy(-14.2) { pegs = circle(d: 1.4, center: [3.81, lip + 3.81]) + circle(d: 1.4, center: [-3.81, lip + 8.89]) }
+  pegs = extrude(peg_plan, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

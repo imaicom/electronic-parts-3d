@@ -1,0 +1,10 @@
+partdown 2
+part "端子のめっき" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#d9b44a"
+  made by plate
+  // ランドの形は図と写真から採寸
+  sketch plan on xy(1) { l = (rect(2.1, 1.82, center: [-3.81, -5.99]) + circle(d: 2.1, center: [-3.81, -5.08]) + rect(2.1, 1.82, center: [-1.27, -5.99]) + circle(d: 2.1, center: [-1.27, -5.08]) + rect(2.1, 1.82, center: [1.27, -5.99]) + circle(d: 2.1, center: [1.27, -5.08]) + rect(2.1, 1.82, center: [3.81, -5.99]) + circle(d: 2.1, center: [3.81, -5.08])) - repeat(circle(d: 0.8), at: [[-3.81, -5.08], [-1.27, -5.08], [1.27, -5.08], [3.81, -5.08]]) }
+  lands = extrude(plan, 0.04)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

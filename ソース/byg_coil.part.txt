@@ -1,0 +1,10 @@
+partdown 2
+part "コイル (簡略なダミー)" {
+  material "copper"
+  color "#c47a3d"
+  made by wind
+  // 巻線の束を1つの輪に簡略。寸法は推定
+  sketch coil_plan on xy(-17.6) { s = circle(d: 25.6, center: [0, -8]) - circle(d: 11.8, center: [0, -8]) }
+  coil = extrude(coil_plan, 3.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

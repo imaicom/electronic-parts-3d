@@ -1,0 +1,12 @@
+partdown 2
+assembly "横押しタクトスイッチ THBP07-043CB" {
+  use base = part("thbp07_base.part")
+  use bracket = part("thbp07_bracket.part")
+  use button = part("thbp07_button.part")
+  use pin1 = part("thbp07_pin.part", x: -2.5)
+  use pin2 = part("thbp07_pin.part", x: 2.5)
+  joint j1 = fixed(base.o, bracket.o, same_way: true)
+  joint j2 = fixed(base.o, button.o, same_way: true)
+  joint j3 = fixed(base.o, pin1.o, same_way: true)
+  joint j4 = fixed(base.o, pin2.o, same_way: true)
+}

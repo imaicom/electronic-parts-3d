@@ -1,0 +1,12 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp then bend
+  // rough: □0.64。樹脂から外へ6.3 (写真から採寸)
+  sketch plan on xy(-8.9) { p = rect(0.64, 0.64, center: [-2.54, 1.27]) + rect(0.64, 0.64, center: [0, 1.27]) + rect(0.64, 0.64, center: [2.54, 1.27]) }
+  leg = extrude(plan, 10.97)
+  sketch arm_plan on xz(1.6) { a = rect(0.6, 0.6, center: [-2.54, 1.75]) + rect(0.6, 0.6, center: [0, 1.75]) + rect(0.6, 0.6, center: [2.54, 1.75]) }
+  arm = extrude(arm_plan, 3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

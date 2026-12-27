@@ -1,0 +1,12 @@
+partdown 2
+part "スイッチの端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  param x: length = 3.25 in -3.3..3.3 "左右 (図面 間隔6.5)"
+  param y: length = -5.75 in -10.3..-5.7 "前後 (図面 間隔4.5、中央は中心から8)"
+  // 突出2.5 (図面)。幅と厚みは採寸
+  sketch blade_plan on yz(x - 0.15) { blade = polygon([[y - 0.35, 0], [y - 0.35, -2.1], [y - 0.15, -2.5], [y + 0.15, -2.5], [y + 0.35, -2.1], [y + 0.35, 0]]) }
+  blade = extrude(blade_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

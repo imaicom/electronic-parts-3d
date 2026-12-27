@@ -1,0 +1,13 @@
+partdown 2
+part "ヘッダーの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 14極、2.54間隔、高さ2.54 (図面)
+  sketch plan on xy(-2.54) {
+    row_plan = repeat(polygon([[-1.27, -0.65], [-0.65, -1.27], [0.65, -1.27], [1.27, -0.65], [1.27, 0.65], [0.65, 1.27], [-0.65, 1.27], [-1.27, 0.65]]), at: row(from: [-16.51, -41], to: [16.51, -41], count: 14)) + rect(33.02, 1.2, center: [0, -41])
+    outline = row_plan - repeat(rect(0.66, 0.66), at: row(from: [-16.51, -41], to: [16.51, -41], count: 14))
+  }
+  strip = extrude(plan, 2.54)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

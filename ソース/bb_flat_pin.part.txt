@@ -1,0 +1,10 @@
+partdown 2
+part "平らな端子" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp
+  // 長さ 3.5 と幅は写真からの推定
+  sketch plan on xy(-3.5) { p = rect(0.4, 1.2) }
+  pin = extrude(plan, 3.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

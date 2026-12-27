@@ -1,0 +1,15 @@
+partdown 2
+assembly "ロータリースイッチ 1回路9接点 SR1712F-0109-15K0A-B9-N-027" {
+  param panel: length = 1.5 in 0.5..2.5 "取り付ける板の厚さ"
+  use frame = part("sr17_frame.part")
+  use body = part("sr17_body.part")
+  use terms = part("sr17_terms.part")
+  use washer = part("sr17_washer.part", panel: panel)
+  use nut = part("sr17_nut.part", panel: panel)
+  use shaft = part("sr17_shaft.part")
+  joint j1 = fixed(frame.o, body.o, same_way: true)
+  joint j2 = fixed(frame.o, terms.o, same_way: true)
+  joint j3 = fixed(frame.o, washer.o, same_way: true)
+  joint j4 = fixed(frame.o, nut.o, same_way: true)
+  joint turn = revolute(frame.o, shaft.o, same_way: true, limit: 0..240 deg, at: 0 deg)
+}

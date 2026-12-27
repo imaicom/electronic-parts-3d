@@ -1,0 +1,10 @@
+partdown 2
+part "白い丸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#dcdad2"
+  made by injection_mold
+  // rough: 商品写真に写る白い丸。役割は図面に記載なし
+  sketch plan on xz(3) { dot = circle(d: 2.3, center: [-1.45, 2.2]) }
+  dot = extrude(plan, 0.5, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

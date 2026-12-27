@@ -1,0 +1,19 @@
+partdown 2
+part "下のケース" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#76695a"
+  made by injection_mold
+  // 原点は端子6本の中央、基板面。5.8角、上の黒いふたを含めて高さ5 (図面)。側面の穴は図から採寸
+  sketch plan on xy { p = rect(5.8, 5.8) }
+  block = extrude(plan, 4)
+  // 押した軸が入る空間。深さは押し切り 1.9 に合わせた推定
+  sketch well_plan on xy(4) { w = rect(3.1, 3.8) }
+  well = cut(well_plan, depth: 2)
+  sketch side_plan on xz(2.9) { s = rect(3.2, 4.2, center: [0, 2.05]) }
+  front_recess = cut(side_plan, depth: 0.35)
+  sketch side2_plan on xz(-2.55) { s = rect(3.2, 4.2, center: [0, 2.05]) }
+  back_recess = cut(side2_plan, depth: 0.35)
+  sketch dot_plan on yz(2.9) { d = circle(d: 0.6, center: [-1.9, 1.4]) + circle(d: 0.6, center: [0, 1.4]) + circle(d: 0.6, center: [1.2, 1.4]) + circle(d: 0.6, center: [1.2, 3]) }
+  dots = cut(dot_plan, depth: 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

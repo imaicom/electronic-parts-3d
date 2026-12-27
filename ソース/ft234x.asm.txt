@@ -1,0 +1,22 @@
+partdown 2
+assembly "USBシリアル変換モジュール AE-FT234X" {
+  use pcb = part("ftd_pcb.part")
+  use lands = part("ftd_lands.part")
+  use usb = part("ftd_usb.part")
+  use tongue = part("ftd_tongue.part")
+  use ic = part("ftd_ic.part")
+  use led = part("ftd_led.part")
+  use r = part("ftd_r.part")
+  use re = part("ftd_re.part")
+  use c = part("ftd_c.part")
+  use ce = part("ftd_ce.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, usb.o, same_way: true)
+  joint j3 = fixed(pcb.o, tongue.o, same_way: true)
+  joint j4 = fixed(pcb.o, ic.o, same_way: true)
+  joint j5 = fixed(pcb.o, led.o, same_way: true)
+  joint j6 = fixed(pcb.o, r.o, same_way: true)
+  joint j7 = fixed(pcb.o, re.o, same_way: true)
+  joint j8 = fixed(pcb.o, c.o, same_way: true)
+  joint j9 = fixed(pcb.o, ce.o, same_way: true)
+}

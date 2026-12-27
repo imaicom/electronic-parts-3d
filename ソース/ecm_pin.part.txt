@@ -1,0 +1,11 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by "wire drawing"
+  param x: length = 1.25 in -1.3..1.3 "位置 (図面 間隔2.5)"
+  // 下へ 5.0、中心から 2 (図面)。太さ0.5は採寸
+  sketch plan on xy(-5) { pin = circle(d: 0.5, center: [x, 2]) }
+  pin = extrude(plan, 6.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

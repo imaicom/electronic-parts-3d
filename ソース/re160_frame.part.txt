@@ -1,0 +1,22 @@
+partdown 2
+part "金具とねじ" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by die_cast
+  // ねじ M9×0.75 長さ7、足の間隔16.8、足の幅 2.0 と 4.6、足の先は本体の下 3.55 (図面)
+  // rough: 金具の板厚 0.8、廻り止め (φ3、高さ2) の形、前へ出る板 (12.5 まで、幅4) は図から採寸
+  sketch plate_plan on xy(-0.8) { p = rect(16, 16.5, center: [0, 0], corner: 1.2) + rect(4, 5, center: [0, -10]) - circle(r: 3.2) }
+  plate = extrude(plate_plan, 0.8)
+  sketch bush_half on xz { r = polygon([[3.2, -0.8], [4, -0.8], [4.27, 0], [4.5, 0.6], [4.27, 0.975], [4.5, 1.35], [4.27, 1.725], [4.5, 2.1], [4.27, 2.475], [4.5, 2.85], [4.27, 3.225], [4.5, 3.6], [4.27, 3.975], [4.5, 4.35], [4.27, 4.725], [4.5, 5.1], [4.27, 5.475], [4.5, 5.85], [4.27, 6.225], [4.27, 7], [3.2, 7]]) }
+  bush = revolve(bush_half, axis: y)
+
+  sketch pin_plan on xy(-0.4) { p = circle(d: 3, center: [0, -9.3]) & rect(4, 1.5, center: [0, -10.05]) }
+  key = extrude(pin_plan, 2.4)
+  sketch leg_plan on yz { l = polygon([[-2.3, 0], [-2.3, -5.4], [-1, -6.6], [-1, -9.6], [-0.6, -10.05], [0.6, -10.05], [1, -9.6], [1, -6.6], [2.3, -5.4], [2.3, 0]]) }
+  legs = extrude(leg_plan, 17.8, both: true)
+  sketch clear_plan on xy(-0.8) { c = rect(16, 20) }
+  leg_gap = cut(clear_plan, depth: 10)
+  sketch bore_plan on xy { b = circle(r: 3.2) }
+  bore = cut(bore_plan, depth: 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,23 @@
+partdown 2
+part "QIコネクタ用の端子 (圧着前)" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp then bend
+  // 原点は差し込み口の中央。全長11.60、箱 1.65 x 1.50 x 4.5、板厚0.2 (図面 2226T)
+  sketch box_plan on xy { b = rect(1.65, 1.5) - rect(1.25, 1.1) }
+  box = extrude(box_plan, 4.5)
+  sketch window_plan on xz(0.75) { w = rect(1.1, 2.3, center: [0, 2.4]) }
+  window = cut(window_plan, depth: 0.3)
+  // 底の板。箱から電線の側へ続く
+  sketch floor_plan on xy(4.3) { f = rect(1.1, 0.2, center: [0, 0.65]) }
+  floor = extrude(floor_plan, 7.3)
+  sketch neck_plan on xy(4.3) { u = stroke([[-0.65, -0.1], [-0.6, 0.65], [0.6, 0.65], [0.65, -0.1]], width: 0.2) }
+  neck = extrude(neck_plan, 1.75)
+  // 芯線を留める所。幅1.60、高さ1.70、長さ2.60 (図面)
+  sketch wire_plan on xy(6.2) { u = stroke([[-0.7, -0.95], [-0.45, 0.65], [0.45, 0.65], [0.7, -0.95]], width: 0.2) }
+  wire_barrel = extrude(wire_plan, 2.6)
+  // 被覆を留める所。幅2.30、高さ2.60、長さ1.60 (図面)
+  sketch cover_plan on xy(10) { u = stroke([[-1.05, -1.85], [-0.5, 0.65], [0.5, 0.65], [1.05, -1.85]], width: 0.2) }
+  cover_barrel = extrude(cover_plan, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

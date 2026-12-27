@@ -1,0 +1,11 @@
+partdown 2
+part "磁石のケース" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#2a2b2e"
+  made by stamp
+  // φ32、前の縁から 17 まで (図面)。色は商品写真
+  sketch plan on xy(-17) { m = circle(d: 32) }
+  cup = extrude(plan, 8.2)
+  rim = fillet(edges(cup.start), 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

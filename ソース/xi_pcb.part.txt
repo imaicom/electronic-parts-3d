@@ -1,0 +1,13 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#17191d"
+  made by cnc_router
+  // 原点は基板の中心、裏面。USB が -Y。17.78 x 20.955、角 R1.906 (公式DXF)
+  // rough: 厚さ1.0は推定
+  sketch plan on xy {
+    b = rect(17.78, 20.955, corner: 1.906) - repeat(circle(d: 0.85), at: row(from: [7.62, -7.62], to: [7.62, 7.62], count: 7)) - repeat(circle(d: 0.85), at: row(from: [-7.62, -7.62], to: [-7.62, 7.62], count: 7)) - repeat(circle(d: 0.7), at: row(from: [8.89, -7.62], to: [8.89, 7.62], count: 7)) - repeat(circle(d: 0.7), at: row(from: [-8.89, -7.62], to: [-8.89, 7.62], count: 7)) - circle(d: 0.7, center: [-2.89, -5.71]) - circle(d: 0.7, center: [2.89, -5.71]) - repeat(slot(from: [0, -0.5], to: [0, 0.5], width: 0.7), at: [[-4.32, -9.39], [4.32, -9.39], [-4.32, -5.21], [4.32, -5.21]])
+  }
+  board = extrude(plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

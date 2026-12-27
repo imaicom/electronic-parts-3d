@@ -1,0 +1,22 @@
+partdown 2
+part "ケース" {
+  material "Phenolic" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 胴 φ45、枠の裏から23 (図面)
+  // rough: 枠の中の台の大きさと、小ねじのくぼみは採寸
+  sketch base_plan on xy { b = rect(49.2, 47.2, center: [0, 0]) }
+  base = extrude(base_plan, 2.5)
+  sketch barrel_plan on xy { b = circle(d: 45) }
+  barrel = extrude(barrel_plan, 23, down: true)
+  sketch boss_plan on xy { b = repeat(circle(d: 7), at: [[-19, -19], [-19, 19], [19, -19], [19, 19]]) }
+  boss = extrude(boss_plan, 0.5, down: true)
+  sketch dent_plan on xy(-21.5) { d = repeat(circle(d: 5), at: [[-12.6, -10.5], [12.6, -10.5]]) }
+  dents = cut(dent_plan, depth: 2)
+  sketch lid_plan on xy(6.8) { l = rect(48.8, 17.2, center: [0, -14.8]) }
+  lid = extrude(lid_plan, 0.9)
+  sketch leg_plan on xy(2.5) { l = rect(48.8, 1.5, center: [0, -22.65]) }
+  leg = extrude(leg_plan, 4.4)
+  frame m = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

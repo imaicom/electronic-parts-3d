@@ -1,0 +1,15 @@
+partdown 2
+part "押しボタン" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#2d3136"
+  made by mold
+  param x: length = 0 in -30..30 "中心"
+  param y: length = 0 in -30..30 "中心"
+  param z0: length = 1 in 0..4 "下の面の高さ"
+  param w: length = 1 in 0.3..8 "幅"
+  param l: length = 1 in 0.3..8 "奥行"
+  param t: length = 0.5 in 0.2..3 "高さ (推定)"
+  sketch plan on xy(z0) { b = rect(w, l, center: [x, y]) }
+  box = extrude(plan, t)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

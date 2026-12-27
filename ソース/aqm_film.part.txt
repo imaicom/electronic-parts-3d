@@ -1,0 +1,9 @@
+partdown 2
+part "裏の偏光板" {
+  material "PET" (density: 0.00138 g/mm3)
+  color "#9fb0ab"
+  made by "die cutting"
+  sketch plan on xy(3.4) { p = rect(29, 12.5, center: [0, 3]) }
+  film = extrude(plan, 0.65)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

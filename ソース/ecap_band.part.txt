@@ -1,0 +1,13 @@
+partdown 2
+part "− の帯" {
+  material "Paper" (density: 0.0009 g/mm3)
+  color "#9aa0ab"
+  made by "heat-shrink sleeving"
+  param dia: length = 6.3 in 4..18 "直径"
+  param len: length = 11 in 5..40 "長さ"
+  // rough: 帯の幅は推定
+  let z0 = 0.25 * dia + 1.05
+  sketch plan on xy(z0) { band = (circle(d: dia) - circle(r: dia / 2 - 0.1)) & rect(dia, 0.5 * dia, center: [dia / 2, 0]) }
+  band = extrude(plan, len - 0.08 * dia - z0)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

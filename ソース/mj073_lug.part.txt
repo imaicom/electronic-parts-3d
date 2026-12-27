@@ -1,0 +1,11 @@
+partdown 2
+part "端子 (チップとリング)" {
+  material "C5210" (density: 0.0088 g/mm3)
+  color "#cfd2d5"
+  made by stamp
+  param side: count = 1 in -1..1 "左右"
+  // 板厚 0.25 (図面)。長さ、幅、穴は採寸。中のばねの曲がりは省略
+  sketch outline on yz(side * 2.225 - 0.125) { l = polygon([[-0.8, -5], [0.8, -5], [0.8, -17.3], [0.4, -17.7], [-0.4, -17.7], [-0.8, -17.3]]) - circle(d: 0.9, center: [0, -16.6]) }
+  lug = extrude(outline, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

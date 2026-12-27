@@ -1,0 +1,11 @@
+partdown 2
+part "可変抵抗の回転軸" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#e9edef"
+  made by injection_mold
+  // 白い軸の、外から見える先端だけ。先は中心から10.125 (図面の全幅18.2から)
+  // 原点は傾きの中心。レバーと一緒に回る
+  sketch nub_plan on yz(9.525) { nub = rect(1.1, 3.6) }
+  nub = extrude(nub_plan, 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

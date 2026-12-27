@@ -1,0 +1,16 @@
+partdown 2
+part "軸" {
+  material "6061 aluminum"
+  color "#d7d9db"
+  made by turn
+  // φ6、18山が先から10、取付面から先まで20、すり割り1.0 (図面)。左いっぱいで溝が30度 (図面)。首の径と溝の深さは図から採寸
+  sketch neck_half on xz { r = polygon([[0, -3], [2.5, -3], [2.5, 6.6], [3, 7], [3, 7.6], [2.55, 7.9], [2.55, 10], [0, 10]]) }
+  neck = revolve(neck_half, axis: y)
+
+  sketch spline_plan on xy(10) { s = circle(r: 2.72) + spin(polygon([[2.6, -0.42], [3, -0.12], [3, 0.12], [2.6, 0.42]]), count: 18) }
+  spline = extrude(spline_plan, 10)
+  tip = chamfer(edges(spline.end), 0.3)
+  sketch slit_plan on xy(20.1) { s = rect(1, 7) }
+  slit = cut(slit_plan, depth: 8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

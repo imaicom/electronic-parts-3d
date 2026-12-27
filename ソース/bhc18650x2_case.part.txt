@@ -1,0 +1,28 @@
+partdown 2
+part "ケース 18650x2本 リード線 BHC-18650-2A" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。75 x 38.9 x 20、端の板 3、側壁の高さ 16.2、切り欠き 9.5 
+  sketch plan on yz(-34.6) { outline = polygon([[-19.45, 0], [19.45, 0], [19.45, 20], [-19.45, 20]], corner: [0.4, 0.4, 0.6, 0.6]) }
+  block = extrude(plan, 69.2)
+  sketch room_plan0 on yz(34.5) { r = polygon([[-18.65, 21], [-18.65, 1], [18.65, 1], [18.65, 21]]) }
+  room0 = cut(room_plan0, depth: 69)
+  sketch low_a on xz(38.9) { l = polygon([[-34.8, 21], [-34.8, 9.5], [-7.5, 9.5], [-7.5, 16.2], [7.5, 16.2], [7.5, 9.5], [34.8, 9.5], [34.8, 21]]) }
+  lowa = cut(low_a, depth: 77.8)
+  sketch end_a on yz(-37.5) { outline = polygon([[-19.45, 0], [19.45, 0], [19.45, 20], [-19.45, 20]], corner: [0.4, 0.4, 0.6, 0.6]) }
+  enda = extrude(end_a, 3)
+  sketch end_b on yz(34.5) { outline = polygon([[-19.45, 0], [19.45, 0], [19.45, 20], [-19.45, 20]], corner: [0.4, 0.4, 0.6, 0.6]) }
+  endb = extrude(end_b, 3)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 3), at: [[-26.85, 0], [26.85, 0]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  sketch slot_plan0 on xy(1) { s = rect(40, 10, center: [0, 9.4], corner: 0.6) }
+  slot0 = cut(slot_plan0, depth: 2)
+  sketch slot_plan1 on xy(1) { s = rect(40, 10, center: [0, -9.4], corner: 0.6) }
+  slot1 = cut(slot_plan1, depth: 2)
+  sketch exit_plan0 on yz(37.51) { w = circle(d: 1.5, center: [9.4, 3]) }
+  exit0 = cut(exit_plan0, depth: 3.02)
+  sketch exit_plan1 on yz(37.51) { w = circle(d: 1.5, center: [-9.4, 3]) }
+  exit1 = cut(exit_plan1, depth: 3.02)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

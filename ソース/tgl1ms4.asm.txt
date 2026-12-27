@@ -1,0 +1,18 @@
+partdown 2
+assembly "トグルスイッチ 1MS4-T1-B1-M1-Q-N ((ON)-OFF-(ON))" {
+  use body = part("tgl_case.part")
+  use housing = part("tgl_housing.part")
+  joint j_housing = fixed(body.o, housing.o, same_way: true)
+  use bush = part("tgl_bush.part")
+  joint j_bush = fixed(body.o, bush.o, same_way: true)
+  use t1 = part("tgl_term.part", x: -4.7)
+  joint j_t1 = fixed(body.o, t1.o, same_way: true)
+  use t2 = part("tgl_term.part", x: 0)
+  joint j_t2 = fixed(body.o, t2.o, same_way: true)
+  use t3 = part("tgl_term.part", x: 4.7)
+  joint j_t3 = fixed(body.o, t3.o, same_way: true)
+  // 手を離すと中央に戻る。角度6度は図から採寸
+  use lever = part("tgl_lever.part")
+  frame pivot = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  joint tilt = revolute(pivot, lever.tilt, same_way: true, limit: -6..6 deg, at: 0 deg)
+}

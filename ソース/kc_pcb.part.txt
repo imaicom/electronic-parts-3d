@@ -1,0 +1,11 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1f8a45"
+  made by route then drill
+  // 原点は基板の中心、裏の面。20×15、端子穴 11-φ0.9、固定足の長穴 0.6×1.4 と 0.6×1.7、位置決め φ0.65 (図面)。穴の位置はプロット図から採寸。厚さ 1.2 は写真からの推定
+  sketch plan on xy { b = rect(20, 15, center: [0, 0]) - repeat(circle(d: 0.9), at: [[7.62, 5.58], [5.08, 5.58], [2.54, 5.58], [0, 5.58], [-2.54, 5.58], [-5.08, 5.58], [-7.62, 5.58], [-7.62, -2.04], [-7.62, -4.58], [7.62, -2.04], [7.62, -4.58]]) - repeat(circle(d: 0.65), at: [[-2.89, -1.22], [2.89, -1.22]]) - (rect(0.6, 0.8, center: [-4.32, -4.9]) + circle(d: 0.6, center: [-4.32, -5.3]) + circle(d: 0.6, center: [-4.32, -4.5]) + rect(0.6, 1.1, center: [-4.32, -0.72]) + circle(d: 0.6, center: [-4.32, -1.27]) + circle(d: 0.6, center: [-4.32, -0.17]) + rect(0.6, 0.8, center: [4.32, -4.9]) + circle(d: 0.6, center: [4.32, -5.3]) + circle(d: 0.6, center: [4.32, -4.5]) + rect(0.6, 1.1, center: [4.32, -0.72]) + circle(d: 0.6, center: [4.32, -1.27]) + circle(d: 0.6, center: [4.32, -0.17])) }
+  board = extrude(plan, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame u = place(origin: [0, -7.5, 1.24], z: [0, 0, 1], x: [1, 0, 0])
+}

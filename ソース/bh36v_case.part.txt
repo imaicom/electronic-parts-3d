@@ -1,0 +1,28 @@
+partdown 2
+part "ケース コードレス電話用電池 HHR-P104 専用 BH-3.6V-A" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。62 x 36 x 13.5、端の板 2、側壁の高さ 12.5、切り欠き 6 
+  sketch plan on yz(-29.1) { outline = polygon([[-18, 0], [18, 0], [18, 13.5], [-18, 13.5]], corner: [0.4, 0.4, 2.4, 2.4]) }
+  block = extrude(plan, 58.2)
+  sketch room_plan0 on yz(29) { r = polygon([[-16.5, 14.5], [-16.5, 1.5], [16.5, 1.5], [16.5, 14.5]]) }
+  room0 = cut(room_plan0, depth: 58)
+  sketch low_a on xz(36) { l = polygon([[-29.3, 14.5], [-29.3, 6], [-7.8, 6], [-7.8, 12.5], [7.8, 12.5], [7.8, 6], [29.3, 6], [29.3, 14.5]]) }
+  lowa = cut(low_a, depth: 72)
+  sketch end_a on yz(-31) { outline = polygon([[-18, 0], [18, 0], [18, 13.5], [-18, 13.5]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(29) { outline = polygon([[-18, 0], [18, 0], [18, 13.5], [-18, 13.5]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  endb = extrude(end_b, 2)
+  sketch hole_plan0 on xy(1.5) { h = repeat(circle(d: 3.5), at: [[-12.5, 0], [12.5, 0]]) }
+  holes0 = cut(hole_plan0, depth: 2.5)
+  sketch cb_plan0 on xy(1.5) { h = repeat(circle(d: 5.5), at: [[-12.5, 0], [12.5, 0]]) }
+  cbore0 = cut(cb_plan0, depth: 0.5)
+  sketch exit_plan0 on yz(31.01) { w = circle(d: 1.5, center: [8.4, 2.8]) }
+  exit0 = cut(exit_plan0, depth: 2.02)
+  sketch exit_plan1 on yz(31.01) { w = circle(d: 1.5, center: [-8.4, 2.8]) }
+  exit1 = cut(exit_plan1, depth: 2.02)
+  sketch pillar_plan on xy(0.3) { p = circle(d: 1.2, center: [-28, 15]) }
+  pillar = extrude(pillar_plan, 1.8, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

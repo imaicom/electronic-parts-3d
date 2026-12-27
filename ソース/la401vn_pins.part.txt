@@ -1,0 +1,10 @@
+partdown 2
+part "足" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#d6d3c8"
+  made by stamp
+  // 図面 2018.05 Rev.E
+  sketch plan on xy { p = repeat(rect(0.25, 0.5), at: [[-3.81, -5.08], [-3.81, -2.54], [-3.81, 0], [-3.81, 2.54], [-3.81, 5.08], [3.81, -5.08], [3.81, -2.54], [3.81, 0], [3.81, 2.54], [3.81, 5.08]]) }
+  pins = extrude(plan, 3.5, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

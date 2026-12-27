@@ -1,0 +1,11 @@
+partdown 2
+part "押す軸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // φ2.54、ねじの先から 3.53 (図面)
+  sketch plan on xy(8.5) { p = circle(d: 2.54) }
+  plunger = extrude(plan, 9.56)
+  rim = chamfer(edges(plunger.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

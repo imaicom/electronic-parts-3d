@@ -1,0 +1,10 @@
+partdown 2
+part "液晶" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#e2e4e2"
+  made by injection_mold
+  // 50 x 69.2 x 2.3、上端から 6.40 (図面)
+  sketch plan on xy(2.1) { body = rect(50, 69.2, center: [0, 2]) }
+  body = extrude(plan, 2.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

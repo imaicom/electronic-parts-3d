@@ -1,0 +1,25 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は口の面の下、軸の真下、基板の面。口が −Y。前の枠 9×11×3.5、軸の高さ 6.5、奥行 13.5 と 14.5、口 φ6 (図面)
+  // rough: 後ろの丸い胴、段、中の部屋は図と写真から採寸
+  sketch flange_plan on xz(0) { f = rect(9, 11, center: [0, 5.5]) }
+  flange = extrude(flange_plan, 3.5, down: true)
+  sketch box_plan on xz(-3.5) { b = rect(9, 6.4, center: [0, 3.2]) + circle(r: 3.8, center: [0, 6.5]) }
+  box = extrude(box_plan, 10, down: true)
+  sketch end_plan on xz(-13.5) { e = rect(2.6, 3.6, center: [-2.9, 1.8]) + rect(2.6, 3.6, center: [2.9, 1.8]) }
+  ends = extrude(end_plan, 1, down: true)
+  sketch mouth_plan on xz(0) { m = circle(d: 6, center: [0, 6.5]) }
+  mouth = cut(mouth_plan, depth: 9.4)
+  sketch room_plan on xz(-1.5) { r = rect(3.2, 4, center: [0, 3]) }
+  room = cut(room_plan, depth: 7.9)
+  sketch tail_plan on xz(-9) { t = circle(d: 1.95, center: [0, 6.5]) }
+  tail = cut(tail_plan, depth: 4.6)
+  sketch slot_plan on xy(1.2) { s = rect(2.7, 0.45, center: [0, 7.625]) }
+  slot_s = cut(slot_plan, depth: 1.2)
+  sketch side_plan on yz(4.5) { s = rect(2.7, 4.7, center: [10.75, 2.25]) }
+  side = cut(side_plan, depth: 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

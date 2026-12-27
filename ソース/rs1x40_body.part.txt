@@ -1,0 +1,16 @@
+partdown 2
+part "樹脂 丸ピンソケット" {
+  material "PPS" (density: 0.00165 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は列の中央、基板面 (端子の太い所の下)。2.54 x 40、幅2.54、樹脂の厚さ3 (図面)
+  param poles: count = 40 in 2..40 "列の数"
+  param pitch: length = 2.54 "間隔 (図面)"
+  sketch plan on xy(1.2) { outline = rect(poles * pitch, 2.54) }
+  block = extrude(plan, 3)
+  sketch notch_plan on xy(4.2) { n = repeat(polygon([[-0.7, 1.28], [0, 0.6], [0.7, 1.28]]) + polygon([[-0.7, -1.28], [0, -0.6], [0.7, -1.28]]), at: row(from: [-poles * pitch / 2, 0], to: [poles * pitch / 2, 0], count: poles + 1)) }
+  notches = cut(notch_plan, depth: 3)
+  pin_holes = hole(block.end, at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles), d: 1.84)
+  frame pins = axis(pin_holes, at: block.end)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,20 @@
+partdown 2
+assembly "I2C 双方向レベル変換モジュール AE-PCA9306" {
+  use pcb = part("pca_pcb.part")
+  use lands = part("pca_lands.part")
+  use ic = part("pca_ic.part")
+  use r = part("pca_r.part")
+  use re = part("pca_re.part")
+  use c = part("pca_c.part")
+  use ce = part("pca_ce.part")
+  use ins = part("pca_ins.part")
+  use pin = part("pca_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, r.o, same_way: true)
+  joint j4 = fixed(pcb.o, re.o, same_way: true)
+  joint j5 = fixed(pcb.o, c.o, same_way: true)
+  joint j6 = fixed(pcb.o, ce.o, same_way: true)
+  joint j7 = fixed(pcb.o, ins.o, same_way: true)
+  joint j8 = fixed(pcb.o, pin.o, same_way: true)
+}

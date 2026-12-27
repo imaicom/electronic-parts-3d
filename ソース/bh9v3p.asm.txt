@@ -1,0 +1,22 @@
+partdown 2
+assembly "電池ボックス 006P ピン BH-9V-3P24" {
+  use case = part("bh9v3p_case.part")
+  frame at_pin1 = place(origin: [24.68, 6.4, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use pin1 = part("bb_pin_1140_90.part")
+  joint j_pin1 = fixed(at_pin1, pin1.o, same_way: true)
+  frame at_pin2 = place(origin: [24.68, -6.4, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use pin2 = part("bb_pin_1140_90.part")
+  joint j_pin2 = fixed(at_pin2, pin2.o, same_way: true)
+  frame at_can1 = place(origin: [-0.35, 0, 11.45], z: [1, 0, 0], x: [0, -1, 0])
+  use can1 = part("bb_9v_can.part")
+  joint j_can1 = fixed(at_can1, can1.o, same_way: true)
+  frame at_cap1 = place(origin: [-0.35, 0, 11.45], z: [1, 0, 0], x: [0, -1, 0])
+  use cap1 = part("bb_9v_term.part")
+  joint j_cap1 = fixed(at_cap1, cap1.o, same_way: true)
+  frame at_snap_f = place(origin: [24.25, -6.35, 11.45], z: [-1, 0, 0], x: [0, 0, 1])
+  use snap_f = part("bb_snap_f_20.part")
+  joint j_snap_f = fixed(at_snap_f, snap_f.o, same_way: true)
+  frame at_snap_m = place(origin: [24.25, 6.35, 11.45], z: [-1, 0, 0], x: [0, 0, 1])
+  use snap_m = part("bb_snap_m_20.part")
+  joint j_snap_m = fixed(at_snap_m, snap_m.o, same_way: true)
+}

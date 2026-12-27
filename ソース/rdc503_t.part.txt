@@ -1,0 +1,11 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d3d1c9"
+  made by stamp then bend
+  param x: length = 0 in -2.5..2.5 "位置 (図面 間隔 5 の両端と中央)"
+  // 幅 0.8 (図面)。板厚 0.2 と曲げの位置は図から採寸
+  sketch path_plan on yz(x - 0.4) { t = stroke([[-5, 0.6], [-7, 0.6], [-7, -0.15], [-8.2, -0.15]], width: 0.2) }
+  term = extrude(path_plan, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

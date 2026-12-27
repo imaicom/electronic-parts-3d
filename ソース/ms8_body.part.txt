@@ -1,0 +1,10 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#b3261e"
+  made by injection_mold
+  // 原点は本体の中心、下の面。奥行5.08 (図面)。幅は図から採寸
+  sketch plan on xy { b = rect(9.2, 5.08) }
+  body = extrude(plan, 8.43)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

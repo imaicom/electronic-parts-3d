@@ -1,0 +1,15 @@
+partdown 2
+part "出力軸" {
+  material "360 brass"
+  color "#cfae62"
+  made by turn then machine
+  // 軸の φ5、突出10、二面幅3、平らな部分6 は図面。樹脂に埋まる深さと下の細い軸は推定
+  sketch round_plan on xy(-2.5) { r = circle(d: 5) }
+  shaft = extrude(round_plan, 12.5)
+  sketch flat_plan on xy(10) { flats = rect(6, 3) }
+  flats = cut(flat_plan, depth: 6, outside: true)
+  tip = chamfer(edges(shaft.end), 0.2)
+  sketch pivot_plan on xy(-7.6) { p = circle(d: 1.6) }
+  pivot = extrude(pivot_plan, 5.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

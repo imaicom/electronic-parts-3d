@@ -1,0 +1,11 @@
+partdown 2
+part "黒い枠" {
+  material "ABS"
+  color "#17181a"
+  made by injection_mold
+  // 71.2×25.2、基板の表から4.8、窓 58.22×13.52 (図面)。1番ピン側の端から4.95
+  sketch plan on xy(1.65) { b = rect(71.2, 25.2, center: [0.55, 0]) - rect(58.22, 13.52, center: [0.55, 0]) }
+  bezel = extrude(plan, 4.75)
+  rim = fillet(edges(bezel.end), 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // 基板の下へ 3.1、厚さ 0.32 (図面)。幅 0.5 と先の位置は採寸
+  sketch side_plan on yz { s = polygon([[-5, 2.34], [-0.16, 2.34], [-0.16, -3.1], [0.16, -3.1], [0.16, 2.66], [-5, 2.66]]) }
+  pin0 = extrude(side_plan, 0.5, from: -3.25)
+  pin1 = extrude(side_plan, 0.5, from: -1.25)
+  pin2 = extrude(side_plan, 0.5, from: 0.75)
+  pin3 = extrude(side_plan, 0.5, from: 2.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

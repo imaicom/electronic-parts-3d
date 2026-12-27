@@ -1,0 +1,25 @@
+partdown 2
+part "金属の枠" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // 原点は中央の端子、基板面 (下の爪の先)。8.7 x 4.3、高さ3.6、足の先まで5.4、足 0.4 x 0.7 間隔8.4 (図面)
+  sketch plan on xy(0.5) { o = rect(8.7, 4.3, corner: 0.3) }
+  block = extrude(plan, 3.1)
+  top_rim = fillet(edges(block.end), 0.3)
+  sketch inside_plan on xy(3.2) { i = rect(7.9, 3.5) }
+  inside = cut(inside_plan, depth: 4)
+  // つまみの出る前の窓 (採寸)
+  sketch window_plan on xz(2.15) { w = rect(4.3, 2.8, center: [0, 1.9]) }
+  window = cut(window_plan, depth: 0.5)
+  sketch leg_plan on yz(3.95) { l = polygon([[-0.35, 1], [-0.35, -1.6], [-0.15, -1.8], [0.15, -1.8], [0.35, -1.6], [0.35, 1]]) }
+  leg_r = extrude(leg_plan, 0.4)
+  sketch leg_l_plan on yz(-4.35) { l = polygon([[-0.35, 1], [-0.35, -1.6], [-0.15, -1.8], [0.15, -1.8], [0.35, -1.6], [0.35, 1]]) }
+  leg_l = extrude(leg_l_plan, 0.4)
+  // 台を押さえる爪 (採寸)
+  sketch claw_plan on yz(2.3) { c = polygon([[-2.15, 0.7], [-1.75, 0.7], [-1.75, 0.4], [-1.2, 0.4], [-1.2, 0], [-1.95, 0], [-2.15, 0.2]]) + polygon([[2.15, 0.7], [1.75, 0.7], [1.75, 0.4], [1.2, 0.4], [1.2, 0], [1.95, 0], [2.15, 0.2]]) }
+  claw_r = extrude(claw_plan, 1)
+  sketch claw_l_plan on yz(-3.3) { c = polygon([[-2.15, 0.7], [-1.75, 0.7], [-1.75, 0.4], [-1.2, 0.4], [-1.2, 0], [-1.95, 0], [-2.15, 0.2]]) + polygon([[2.15, 0.7], [1.75, 0.7], [1.75, 0.4], [1.2, 0.4], [1.2, 0], [1.95, 0], [2.15, 0.2]]) }
+  claw_l = extrude(claw_l_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,31 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1d1e20"
+  made by injection_mold
+  // 原点は2つの取付穴の中央、本体の下面。正面 -Y。左端から左の穴 5.1、穴の間隔 9.5 (図面)
+  param pitch: length = 9.5 in 9.4..9.6 "取付穴の間隔 (図面 9.5±0.1)"
+  let hx = pitch / 2
+  // 高さ 10.2 と 9.5 (図面)。段の位置と角の丸みは図から採寸。厚さ6.0も採寸
+  sketch side on xz { outline = polygon([[-9.85, 0], [9.95, 0], [9.95, 9.5], [-0.1, 9.5], [-0.85, 10.2], [-9.85, 10.2]], corner: [0.5, 0.5, 1, 0, 0, 1]) }
+  block = extrude(side, 6, both: true)
+  // 穴のまわりの座。全厚 6.4、下へ 0.4 出る (図面 2.9 と 2.5 の差)
+  sketch pads_plan on xz {
+    pad_l = polygon([[-hx - 1.79, 2.5], [-hx - 1.79, 0], [-hx - 1.3, -0.4], [-hx + 1.3, -0.4], [-hx + 1.79, 0], [-hx + 1.79, 2.5]]) + circle(r: 1.79, center: [-hx, 2.5])
+    pad_r = polygon([[hx - 1.79, 2.5], [hx - 1.79, 0], [hx - 1.3, -0.4], [hx + 1.3, -0.4], [hx + 1.79, 0], [hx + 1.79, 2.5]]) + circle(r: 1.79, center: [hx, 2.5])
+  }
+  pads = extrude(pads_plan, 6.4, both: true)
+  // 左は 2.5 x 2.35 の長穴、右は φ2.35 (図面)
+  sketch hole_plan on xz {
+    left_hole = circle(d: 2.5, center: [-hx, 2.5]) & rect(3, 2.35, center: [-hx, 2.5])
+    right_hole = circle(d: 2.35, center: [hx, 2.5])
+  }
+  holes = cut(hole_plan, depth: 8, both: true)
+  // 白い丸 (商品写真) の座。位置と径は図から採寸
+  sketch dot_plan on xz(3) { dot = circle(d: 2.3, center: [-1.45, 2.2]) }
+  dot = cut(dot_plan, depth: 0.5)
+  // rough: 押しボタンの穴
+  sketch button_plan on xy(10.2) { b = circle(d: 2.2, center: [-2.77, 0]) }
+  button_hole = cut(button_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

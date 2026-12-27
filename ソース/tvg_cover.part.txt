@@ -1,0 +1,10 @@
+partdown 2
+part "上の板" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by stamp
+  // 厚さ0.3 は推定
+  sketch plan on xy(3.2) { c = rect(10.6, 10.6, corner: 1.2) - circle(d: 6.7) - repeat(circle(d: 1.5), at: [[-3.95, -3.95], [3.95, -3.95], [-3.95, 3.95], [3.95, 3.95]]) }
+  cover = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "導光板" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#e6e8ea"
+  made by injection_mold
+  // 中の厚みの配分は推定
+  sketch plan on xy(1.6) { l = rect(69.6, 23.6, center: [0.75, 0]) }
+  light = extrude(plan, 5.2)
+  // 枠の端から 2.2 出る光源の部分。高さ4.5 (図面)、幅は図から採寸
+  sketch end_plan on xy(1.6) { e = rect(2.15, 19.6, center: [37.475, 0]) }
+  end_block = extrude(end_plan, 4.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

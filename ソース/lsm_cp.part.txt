@@ -1,0 +1,12 @@
+partdown 2
+part "コネクタの端子" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#cfd1d2"
+  made by stamp
+  // ピッチ1.0
+  sketch p0 on xy(2.9) { r = rect(0.3, 2.3, center: [-1.5, 9.75]) + rect(0.3, 2.3, center: [-0.5, 9.75]) + rect(0.3, 2.3, center: [0.5, 9.75]) + rect(0.3, 2.3, center: [1.5, 9.75]) }
+  b0 = extrude(p0, 0.3)
+  sketch p1 on xy(1.6) { r = rect(0.25, 0.7, center: [-1.5, 7.05]) + rect(0.25, 0.7, center: [-0.5, 7.05]) + rect(0.25, 0.7, center: [0.5, 7.05]) + rect(0.25, 0.7, center: [1.5, 7.05]) }
+  b1 = extrude(p1, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

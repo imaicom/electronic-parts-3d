@@ -1,0 +1,9 @@
+partdown 2
+part "銘板ラベル" {
+  material "Paper" (density: 0.0009 g/mm3)
+  color "#e9e7de"
+  made by cut
+  sketch plan on xy(-0.25) { disc = circle(d: 7) }
+  label = extrude(plan, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

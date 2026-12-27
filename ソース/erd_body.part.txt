@@ -1,0 +1,15 @@
+partdown 2
+part "本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#154f98"
+  made by injection_mold
+  // 原点は本体の中心、基板の面。10.0×10.0×5.0、台の足を入れて5.4 (図面)。数字は省略
+  param hole: length = 4 in 3..8 "回る部分の穴の径"
+  sketch plan on xy(0.4) { b = rect(10, 10, corner: 0.2) }
+  body = extrude(plan, 5)
+  sketch foot_plan on xy { f = repeat(rect(1.2, 1.2), at: [[-4.3, -4.3], [4.3, -4.3], [-4.3, 4.3], [4.3, 4.3]]) }
+  feet = extrude(foot_plan, 0.4)
+  sketch hole_plan on xy(5.4) { h = circle(d: hole) }
+  well = cut(hole_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

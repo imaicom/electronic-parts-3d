@@ -1,0 +1,14 @@
+partdown 2
+part "ブッシュ" {
+  material "360 brass"
+  color "#cfd2d5"
+  made by turn
+  // つば φ6.00、ねじ部 5.59 (図面)。10-48 UNS の外径 4.83 (規格値)。ねじ山は省略
+  // rough: 軸の通る穴 φ3.1 と、つばの厚さ0.45は採寸
+  sketch half on xz { ring = polygon([[1.55, 8.19], [3, 8.19], [3, 8.64], [2.415, 8.64], [2.415, 13.93], [2.115, 14.23], [1.55, 14.23]]) }
+  bush = revolve(half, axis: y)
+  // 廻り止めの溝。3番端子の側。幅と深さは採寸
+  sketch key_plan on xy(14.23) { key = rect(0.6, 0.66, center: [2.415, 0]) }
+  keyway = cut(key_plan, depth: 5.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,25 @@
+partdown 2
+part "樹脂 1x42 分割ロング" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は列の中央、基板面。図面 FHU-1
+  param poles: count = 42 in 2..42 "列の数"
+  param pitch: length = 2.54 "間隔 (図面)"
+  sketch plan on xy { outline = rect(poles * pitch + 0.5, 2.5) }
+  block = extrude(plan, 8.5)
+  // 折り取る溝。幅と深さは図から採寸
+  sketch groove_plan on xy(8.5) { g = repeat(rect(0.5, 0.3, center: [0, 1.1]) + rect(0.5, 0.3, center: [0, -1.1]), at: row(from: [-(poles - 2) * pitch / 2, 0], to: [(poles - 2) * pitch / 2, 0], count: poles - 1)) }
+  grooves = cut(groove_plan, depth: 8.5)
+  // 差し込み口。口の広がりは推定
+  sketch mouth0 on xy(8.5) { m = repeat(rect(1.5, 1.5, center: [0, 0]), at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles)) }
+  mouths0 = cut(mouth0, depth: 0.45)
+  sketch hole0 on xy(8.5) { m = repeat(rect(0.8, 0.8, center: [0, 0]), at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles)) }
+  holes0 = cut(hole0, depth: 7.10)
+  slots0 = hole(block.start, at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles), d: 0.77, depth: 1.6)
+  frame pins0 = axis(slots0, at: block.start)
+  // 底の逃げ (採寸)
+  sketch relief_plan on xy { r = rect(poles * pitch + 2, 1.5) }
+  relief = cut(relief_plan, depth: 0.4, from: -0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

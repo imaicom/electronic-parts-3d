@@ -1,0 +1,10 @@
+partdown 2
+part "縁の紙" {
+  material "Paper" (density: 0.0008 g/mm3)
+  color "#232326"
+  made by "die cutting"
+  // rough: 幅は写真、厚さは縁の厚さからの推定
+  sketch plan on xy(-1.8) { g = circle(d: 48.8) - circle(d: 44) }
+  gasket = extrude(plan, 1.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

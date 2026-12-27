@@ -1,0 +1,23 @@
+partdown 2
+assembly "小型ボリューム 10kΩB 基板用 JH16K6B103L20KC-H13" {
+  param panel: length = 1.5 in 0.5..3.5 "取り付ける板の厚さ"
+  use can = part("jh16_can.part")
+  use board = part("jh16_board.part")
+  use rivets = part("jh16_rivets.part")
+  use bush = part("jh16_bush.part")
+  use lug1 = part("jh16_lug.part", x: -5)
+  use lug2 = part("jh16_lug.part", x: 0)
+  use lug3 = part("jh16_lug.part", x: 5)
+  use washer = part("jh16_washer.part", panel: panel)
+  use nut = part("jh16_nut.part", panel: panel)
+  use shaft = part("jh16_shaft.part")
+  joint j1 = fixed(can.o, board.o, same_way: true)
+  joint j2 = fixed(can.o, rivets.o, same_way: true)
+  joint j3 = fixed(can.o, bush.o, same_way: true)
+  joint j4 = fixed(can.o, lug1.o, same_way: true)
+  joint j5 = fixed(can.o, lug2.o, same_way: true)
+  joint j6 = fixed(can.o, lug3.o, same_way: true)
+  joint j7 = fixed(can.o, washer.o, same_way: true)
+  joint j8 = fixed(can.o, nut.o, same_way: true)
+  joint turn = revolute(can.o, shaft.o, same_way: true, limit: -150..150 deg, at: 0 deg)
+}

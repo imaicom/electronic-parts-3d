@@ -1,0 +1,15 @@
+partdown 2
+part "レバー" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#202124"
+  made by injection_mold
+  // 根元 φ4.0、二面幅 3.0、先端は基板から 8.6 (図面)
+  sketch low_plan on xy(3.2) { l = circle(d: 7.6) }
+  low = extrude(low_plan, 0.8)
+  sketch neck_plan on xy(3.6) { n = circle(d: 4) }
+  neck = extrude(neck_plan, 2)
+  sketch top_plan on xy(5.6) { t = circle(d: 4) & rect(3, 5) }
+  top = extrude(top_plan, 3)
+  tip = chamfer(edges(top.end), 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

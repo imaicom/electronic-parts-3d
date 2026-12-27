@@ -1,0 +1,10 @@
+partdown 2
+assembly "赤色7セグメントLED LA-401VN" {
+  use body = part("la401vn_body.part")
+  use face = part("la401vn_face.part")
+  use seg = part("la401vn_seg.part")
+  use pins = part("la401vn_pins.part")
+  joint j1 = fixed(body.o, face.o, same_way: true)
+  joint j2 = fixed(body.o, seg.o, same_way: true)
+  joint j3 = fixed(body.o, pins.o, same_way: true)
+}

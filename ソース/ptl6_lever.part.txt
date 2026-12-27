@@ -1,0 +1,13 @@
+partdown 2
+part "レバー" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 厚さ2.05、根元の幅6.6、6.0、先の幅5.5、取付面から15、両側の切欠き 1.0×0.5 (図面)。中で滑る台は推定
+  sketch lever_plan on xz { l = polygon([[-3.3, -2], [3.3, -2], [3.3, 1], [3, 1.4], [3, 8.5], [2.5, 8.5], [2.5, 9.5], [3, 9.5], [2.75, 10.5], [2.75, 15], [-2.75, 15], [-2.75, 10.5], [-3, 9.5], [-2.5, 9.5], [-2.5, 8.5], [-3, 8.5], [-3, 1.4], [-3.3, 1]]) - rect(3.2, 3, center: [0, 12.7]) }
+  lever = extrude(lever_plan, 2.05, both: true)
+  sketch base_plan on xy(-4.6) { b = rect(10, 7) }
+  slider = extrude(base_plan, 2.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame x = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "XH ピン サイド型" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // □0.64、基板下3.4 (図面)。上面から2.35の高さはトップ型の寸法からの推定
+  // rough: 曲がりは直角に簡略化
+  sketch side on yz { pin = polygon([[-9, 3.55], [-8.6, 3.43], [-0.32, 3.43], [-0.32, -3], [-0.2, -3.4], [0.2, -3.4], [0.32, -3], [0.32, 4.07], [-8.6, 4.07], [-9, 3.95]]) }
+  pin = extrude(side, 0.64, both: true)
+  frame o = place(origin: [0, -4.2, 3.75], z: [0, -1, 0], x: [1, 0, 0])
+}

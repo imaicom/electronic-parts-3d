@@ -1,0 +1,22 @@
+partdown 2
+part "シェル" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp then bend
+  // 原点は左右の中央、口の先端、基板面。口が -Y。幅8.94、奥行7.35、内側 8.34 x 2.56 (図面)
+  // 上面の高さ 3.26 = 4.16 - 0.90 (図面)
+  sketch ring_plan on xz { r = rect(8.94, 3.16, center: [0, 1.68], corner: 1.57) - rect(8.34, 2.56, center: [0, 1.68], corner: 1.27) }
+  ring = extrude(ring_plan, 7.35, down: true)
+  // 足 前から2.60 (幅0.80) と 6.78 (幅1.10)、左右の間隔 8.64、下へ 0.90 (図面)
+  sketch leg_plan on yz(-4.47) { legs = polygon([[2.2, 1.7], [2.2, -0.6], [2.45, -0.9], [2.75, -0.9], [3, -0.6], [3, 1.7]]) + polygon([[6.23, 1.7], [6.23, -0.5], [6.55, -0.9], [7.01, -0.9], [7.33, -0.5], [7.33, 1.7]]) }
+  legs_l = extrude(leg_plan, 0.3)
+  sketch leg_plan2 on yz(4.17) { legs = polygon([[2.2, 1.7], [2.2, -0.6], [2.45, -0.9], [2.75, -0.9], [3, -0.6], [3, 1.7]]) + polygon([[6.23, 1.7], [6.23, -0.5], [6.55, -0.9], [7.01, -0.9], [7.33, -0.5], [7.33, 1.7]]) }
+  legs_r = extrude(leg_plan2, 0.3)
+  // 上面の後ろの切欠き。採寸
+  sketch notch_plan on xy(3.26) { n = rect(1.6, 1.2, center: [-1.9, 6.75]) + rect(1.6, 1.2, center: [1.9, 6.75]) }
+  notches = cut(notch_plan, depth: 0.3)
+  // 下の開口 (後ろ)。端子の列が通る。採寸
+  sketch open_plan on xy(0.7) { n = rect(7.2, 1.5, center: [0, 6.6]) }
+  opening = cut(open_plan, depth: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

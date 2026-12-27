@@ -1,0 +1,25 @@
+partdown 2
+part "金属の枠" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp then bend
+  // 原点は中央の端子、枠と樹脂の下面。8.8 x 3.9 x 3.5 (図面 V2.3)
+  // rough: 板厚0.3、角のすき間、下の爪は図から採寸
+  sketch top_plan on xy(3.2) { top = rect(8.8, 3.9, corner: 0.35) }
+  top = extrude(top_plan, 0.3)
+  top_rim = fillet(edges(top.end), 0.25)
+  sketch plan on xy { outline = rect(8.8, 3.9) - rect(8.2, 3.3) - repeat(rect(0.6, 0.6), at: [[-4.4, -1.95], [4.4, -1.95], [-4.4, 1.95], [4.4, 1.95]]) }
+  walls = extrude(plan, 3.3)
+  // 前後の壁の下。中央は樹脂の座、両端は 0.8 上がる
+  sketch side_plan on xz { w = rect(3.6, 0.8, center: [0, 0.4]) + rect(2.6, 1.7, center: [0, 0.85]) + rect(2, 0.8, center: [4, 0.4]) + rect(2, 0.8, center: [-4, 0.4]) }
+  side_window = cut(side_plan, depth: 6, both: true)
+  // つまみの長穴 3.6 x 1.6
+  sketch slot_plan on xy(3.5) { s = rect(3.6, 1.6) }
+  slot = cut(slot_plan, depth: 0.5)
+  // 下に折った4つの爪
+  sketch tab_front on yz(-3) { t = polygon([[-1.95, 0.1], [-1.65, 0.1], [-1.65, 0], [-1.1, -0.1], [-1.15, -0.4], [-1.85, -0.27], [-1.95, -0.1]]) + polygon([[1.95, 0.1], [1.65, 0.1], [1.65, 0], [1.1, -0.1], [1.15, -0.4], [1.85, -0.27], [1.95, -0.1]]) }
+  tabs_l = extrude(tab_front, 0.8)
+  sketch tab_r on yz(2.2) { t = polygon([[-1.95, 0.1], [-1.65, 0.1], [-1.65, 0], [-1.1, -0.1], [-1.15, -0.4], [-1.85, -0.27], [-1.95, -0.1]]) + polygon([[1.95, 0.1], [1.65, 0.1], [1.65, 0], [1.1, -0.1], [1.15, -0.4], [1.85, -0.27], [1.95, -0.1]]) }
+  tabs_r = extrude(tab_r, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

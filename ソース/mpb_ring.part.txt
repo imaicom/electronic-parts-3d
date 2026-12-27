@@ -1,0 +1,10 @@
+partdown 2
+part "光る輪" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#cfe3f7"
+  made by injection_mold
+  // 内径10.5 (図面)、外径11.9 (図面)
+  sketch plan on xy(-3) { r = circle(d: 11.9) - circle(d: 10.5) }
+  ring = extrude(plan, 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

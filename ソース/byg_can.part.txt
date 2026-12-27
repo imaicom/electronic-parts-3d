@@ -1,0 +1,15 @@
+partdown 2
+part "胴" {
+  material "304 stainless"
+  color "#c3c7ca"
+  made by stamp
+  // 外形 φ28 と深さは図面。壁の厚さ 0.6 は推定
+  sketch can_plan on xy(-19.1) { can = circle(d: 28, center: [0, -8]) }
+  can = extrude(can_plan, 18.3)
+  back_rim = fillet(edges(can.start), 0.6)
+  sketch room_plan on xy(-0.8) { room = circle(d: 26.8, center: [0, -8]) }
+  room = cut(room_plan, depth: 17.6)
+  sketch door_plan on xy(-0.8) { d = rect(12.4, 6, center: [0, -21]) }
+  door = cut(door_plan, depth: 15.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

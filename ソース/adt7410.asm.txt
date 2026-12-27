@@ -1,0 +1,22 @@
+partdown 2
+assembly "温度センサーモジュール AE-ADT7410" {
+  use pcb = part("adt_pcb.part")
+  use lands = part("adt_lands.part")
+  use ic = part("adt_ic.part")
+  use leg = part("adt_leg.part")
+  use r = part("adt_r.part")
+  use re = part("adt_re.part")
+  use c = part("adt_c.part")
+  use ce = part("adt_ce.part")
+  use ins = part("adt_ins.part")
+  use pin = part("adt_pin.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, leg.o, same_way: true)
+  joint j4 = fixed(pcb.o, r.o, same_way: true)
+  joint j5 = fixed(pcb.o, re.o, same_way: true)
+  joint j6 = fixed(pcb.o, c.o, same_way: true)
+  joint j7 = fixed(pcb.o, ce.o, same_way: true)
+  joint j8 = fixed(pcb.o, ins.o, same_way: true)
+  joint j9 = fixed(pcb.o, pin.o, same_way: true)
+}

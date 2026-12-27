@@ -1,0 +1,20 @@
+partdown 2
+assembly "ロータリーエンコーダ RE111F-4S1" {
+  use base = part("re_base.part")
+  use cover = part("re_cover.part")
+  use knob = part("re_knob.part")
+  use shaft = part("re_shaft.part")
+  use t1 = part("re_term.part", y: -2.5)
+  use t2 = part("re_term.part", y: 0)
+  use t3 = part("re_term.part", y: 2.5)
+  use t4 = part("re_term.part", y: -2.5, side: 1)
+  use t5 = part("re_term.part", y: 2.5, side: 1)
+  joint cover_on = fixed(base.o, cover.o, same_way: true)
+  joint knob_turn = revolute(base.o, knob.o, same_way: true, limit: 0..360 deg, at: 0 deg)
+  joint shaft_in = fixed(knob.o, shaft.o, same_way: true)
+  joint j1 = fixed(base.o, t1.o, same_way: true)
+  joint j2 = fixed(base.o, t2.o, same_way: true)
+  joint j3 = fixed(base.o, t3.o, same_way: true)
+  joint j4 = fixed(base.o, t4.o, same_way: true)
+  joint j5 = fixed(base.o, t5.o, same_way: true)
+}

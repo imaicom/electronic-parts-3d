@@ -1,0 +1,12 @@
+partdown 2
+assembly "LED付きスライドボリューム 60mm 10kΩB PTL60-15R0-103B2" {
+  use frame = part("ptl6_frame.part")
+  use board = part("ptl6_board.part")
+  use pins = part("ptl6_pins.part")
+  use lever = part("ptl6_lever.part")
+  use led = part("ptl6_led.part")
+  joint j1 = fixed(frame.o, board.o, same_way: true)
+  joint j2 = fixed(frame.o, pins.o, same_way: true)
+  joint slide = prismatic(frame.x, lever.x, same_way: true, limit: -30..30 mm, at: -15 mm)
+  joint led_on = fixed(lever.o, led.o, same_way: true)
+}

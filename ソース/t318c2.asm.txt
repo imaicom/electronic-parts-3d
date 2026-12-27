@@ -1,0 +1,20 @@
+partdown 2
+assembly "薄型ブロア T-318C-2" {
+  use frame_body = part("fan_frame.part")
+  use base = part("fan_base.part")
+  use cover = part("fan_cover.part")
+  use wheel = part("fan_wheel.part")
+  use screw = part("fan_screw.part")
+  use label = part("fan_label.part")
+  use red = part("fan_wire_r.part")
+  use black = part("fan_wire_k.part")
+  joint a = fixed(frame_body.o, base.o, same_way: true)
+  joint b = fixed(frame_body.o, cover.o, same_way: true)
+  // 正面から見て時計回りに回る
+  joint spin_wheel = revolute(frame_body.o, wheel.o, same_way: true, limit: -360..0 deg, at: 0 deg)
+  frame screw_place = place(origin: [21.4, -21.5, 0], z: [0, 0, 1], x: [1, 0, 0])
+  joint c = fixed(screw_place, screw.o, same_way: true)
+  joint d = fixed(frame_body.o, label.o, same_way: true)
+  joint e = fixed(frame_body.o, red.o, same_way: true)
+  joint f = fixed(frame_body.o, black.o, same_way: true)
+}

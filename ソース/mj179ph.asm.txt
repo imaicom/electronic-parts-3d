@@ -1,0 +1,12 @@
+partdown 2
+assembly "DCジャック 2.1mm MJ-179PH" {
+  use house = part("mj9_house.part")
+  use pin = part("mj9_pin.part")
+  use j = part("mj9_j.part")
+  use b = part("mj9_b.part")
+  use s = part("mj9_s.part")
+  joint j1 = fixed(house.o, pin.o, same_way: true)
+  joint j2 = fixed(house.o, j.o, same_way: true)
+  joint j3 = fixed(house.o, b.o, same_way: true)
+  joint j4 = fixed(house.o, s.o, same_way: true)
+}

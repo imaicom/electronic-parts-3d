@@ -1,0 +1,12 @@
+partdown 2
+part "軸 (光る)" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#dfe8ee"
+  made by injection_mold
+  // 先端 25.0、ローレット φ6.0 x 7.0 で18歯 (図面)。太い所 φ6.35 は採寸。歯の深さは推定
+  sketch half on xz { h = polygon([[0, 3], [2.75, 3], [2.75, 12.05], [3.15, 12.05], [3.15, 17.7], [2.75, 17.7], [2.75, 18], [3, 18], [3, 24], [2.6, 25], [0, 25]]) }
+  shaft = revolve(half, axis: y)
+  sketch tooth_plan on xy(25) { v = spin(polygon([[2.62, 0], [3.2, -0.42], [3.2, 0.42]]), count: 18) }
+  teeth = cut(tooth_plan, depth: 7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

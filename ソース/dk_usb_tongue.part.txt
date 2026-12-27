@@ -1,0 +1,10 @@
+partdown 2
+part "micro USB の舌" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#26282b"
+  made by injection_mold
+  // rough: 形は推定
+  sketch plan on xz(24.6) { t = rect(3.6, 0.6, center: [0, 3.35]) }
+  tongue = extrude(plan, 4.53, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

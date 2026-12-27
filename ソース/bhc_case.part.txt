@@ -1,0 +1,26 @@
+partdown 2
+part "ケース BHC-18650-1A" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。75 x 21 x 21、端の板 3、側面の壁の高さ 10.5 (図面)
+  // 端の板の上の絞りは図から採寸
+  sketch plan on yz(-37.5) { outline = polygon([[-10.5, 0], [10.5, 0], [10.5, 10.9], [8.1, 21], [-8.1, 21], [-10.5, 10.9]], corner: [0.3, 0.3, 0.3, 0.6, 0.6, 0.3]) }
+  block = extrude(plan, 75)
+  sketch room_plan on xy(21) { r = rect(69, 18.8) }
+  room = cut(room_plan, depth: 19.5)
+  sketch low_plan on xz(12) { l = rect(69, 12, center: [0, 16.5]) }
+  low = cut(low_plan, depth: 24)
+  // 取付穴 φ3.0 間隔 53.7、まわりの φ6.5 (図面)。φ6.5 の深さ 0.5 は推定
+  mount = hole(room.floor, at: [[-26.85, 0], [26.85, 0]], d: 3, counterbore_d: 6.5, counterbore_depth: 0.5)
+  // 底の窓は図から採寸
+  sketch window_plan on xy(1.5) { w = rect(46.4, 10, center: [-1, 0]) }
+  window = cut(window_plan, depth: 2)
+  // 線の出口 3.5 x 3.0 (図面)
+  sketch exit_plan on yz(37.5) { e = rect(3.5, 3, center: [0, 2.1]) }
+  exits = cut(exit_plan, depth: 75)
+  // 底の突起 φ1.2 x 1.5 (図面)。位置は図から採寸
+  sketch pillar_plan on xy(0.3) { p = circle(d: 1.2, center: [34.3, -9.6]) }
+  pillar = extrude(pillar_plan, 1.8, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

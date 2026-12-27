@@ -1,0 +1,11 @@
+partdown 2
+part "信号ピン" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  param x: length = 2.5 in -2.6..2.6 "左右の位置 (図面 間隔5)"
+  // 幅0.55、厚さ0.3、先端は細くなる
+  sketch blade_plan on xz { blade = polygon([[x - 0.275, 1.8], [x - 0.275, -2.5], [x - 0.14, -2.9], [x + 0.14, -2.9], [x + 0.275, -2.5], [x + 0.275, 1.8]]) }
+  blade = extrude(blade_plan, 0.3, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

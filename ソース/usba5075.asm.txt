@@ -1,0 +1,8 @@
+partdown 2
+assembly "基板取付用USBコネクター Aメス 5075AR-04-WH" {
+  use shell = part("ua_shell.part")
+  use house = part("ua_house.part")
+  use pin = part("ua_pin.part")
+  joint j1 = fixed(shell.o, house.o, same_way: true)
+  joint j2 = fixed(shell.o, pin.o, same_way: true)
+}

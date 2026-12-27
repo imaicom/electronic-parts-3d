@@ -1,0 +1,10 @@
+partdown 2
+part "裏の部品" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#26282b"
+  made by buy
+  // 高さ2.1 は 全体の最大8.5−4.8−1.6 (図面)。数と位置は推定
+  sketch plan on xy { p = rect(10, 6, center: [-18, 0]) + rect(5, 4, center: [0, 2]) + rect(6, 5, center: [18, 0]) }
+  parts = extrude(plan, 2.1, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

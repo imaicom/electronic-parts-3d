@@ -1,0 +1,13 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  param x: length = 12.7 in -13..13 "位置"
+  param y: length = 0 in -24..24 "位置"
+  // rough: 0.64角、長さ11.5 は一般的なピンヘッダーの寸法。図面に記載なし
+  sketch plan on xy(-8.54) { p = rect(0.64, 0.64, center: [x, y]) }
+  pin = extrude(plan, 11.5)
+  tips = chamfer(edges(pin.start), 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

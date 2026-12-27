@@ -1,0 +1,12 @@
+partdown 2
+part "零調整ねじ" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 中心は窓の段の下端から12 (図面)。径は採寸
+  sketch plan on xy(7.7) { k = circle(d: 8, center: [0, -18]) }
+  knob = extrude(plan, 1.7)
+  sketch slit_plan on xy(9.4) { s = rect(1.1, 7, center: [0, -18]) }
+  slit = cut(slit_plan, depth: 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

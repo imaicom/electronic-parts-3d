@@ -1,0 +1,16 @@
+partdown 2
+part "樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#eceae4"
+  made by injection_mold
+  // 色は白 (WH)。舌の大きさ、底の台は図からの採寸
+  sketch tongue_plan on xy(4.4) { s = rect(11.1, 7.6, center: [0, 4.8]) }
+  tongue = extrude(tongue_plan, 1.85)
+  sketch back_plan on xz(-8.5) { s = rect(12.5, 5.12, center: [0, 4.09]) }
+  back = extrude(back_plan, 5.35, down: true)
+  sketch base_plan on xy(0) { s = rect(12.4, 7.1, center: [0, 10.3]) }
+  base = extrude(base_plan, 1.6)
+  sketch slots_plan on xy(2.4) { s = repeat(rect(0.62, 0.27), at: [[-3.5, 13], [-1, 13], [1, 13], [3.5, 13]]) }
+  slots = cut(slots_plan, depth: 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

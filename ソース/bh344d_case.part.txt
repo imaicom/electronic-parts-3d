@@ -1,0 +1,18 @@
+partdown 2
+part "ケース 単3x4本 2列 ラグ端子 BH-344Ds" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。109 x 32 x 16.2、端の板 2、側壁の高さ 15.5、切り欠き 7.3 
+  sketch plan on yz(-52.6) { outline = polygon([[-16, 0], [16, 0], [16, 16.2], [-16, 16.2]], corner: [0.4, 0.4, 2.5, 2.5]) }
+  block = extrude(plan, 105.2)
+  sketch room_plan0 on yz(52.5) { r = polygon([[-15.2, 17.2], [-15.2, 1], [-0.35, 1], [-0.35, 4.2], [0.35, 4.2], [0.35, 1], [15.2, 1], [15.2, 17.2]]) }
+  room0 = cut(room_plan0, depth: 105)
+  sketch low_a on xz(32) { l = polygon([[-52.8, 17.2], [-52.8, 15.5], [-31.7, 15.5], [-31.7, 7.3], [-12.8, 7.3], [-12.8, 15.5], [12.8, 15.5], [12.8, 7.3], [31.7, 7.3], [31.7, 15.5], [52.8, 15.5], [52.8, 17.2]]) }
+  lowa = cut(low_a, depth: 64)
+  sketch end_a on yz(-54.5) { outline = polygon([[-16, 0], [16, 0], [16, 16.2], [-16, 16.2]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(52.5) { outline = polygon([[-16, 0], [16, 0], [16, 16.2], [-16, 16.2]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  endb = extrude(end_b, 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

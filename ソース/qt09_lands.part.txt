@@ -1,0 +1,9 @@
+partdown 2
+part "めっき" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#e2ddcb"
+  made by plate
+  sketch plan on xy(1.2) { l = repeat(circle(d: 1.9) - circle(d: 1), at: [[-7.62, 13.85], [-5.08, 13.85], [-2.54, 13.85], [0, 13.85], [2.54, 13.85], [5.08, 13.85], [7.62, 13.85]]) + repeat(circle(d: 3.2) - circle(d: 2), at: [[-11.65, -13.35], [-11.65, 13.35], [11.65, -13.35], [11.65, 13.35]]) }
+  lands = extrude(plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

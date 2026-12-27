@@ -1,0 +1,15 @@
+partdown 2
+part "金属カバー" {
+  material "304 stainless"
+  color "#d0cec8"
+  made by stamp
+  // 天板 0.3。四隅の穴から樹脂ベースのかしめが出る
+  sketch plate_plan on xy(3.2) {
+    plate = rect(6, 6, corner: 0.3)
+    window = circle(d: 3.65)
+    posts = repeat(circle(d: 1), at: [[-2.18, -2.18], [2.18, -2.18], [-2.18, 2.18], [2.18, 2.18]])
+    outline = plate - window - posts
+  }
+  plate = extrude(plate_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

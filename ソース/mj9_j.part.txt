@@ -1,0 +1,10 @@
+partdown 2
+part "センター端子 (J)" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // 厚さ 0.4、幅 3、基板の下へ 3.5 (図面)
+  sketch plan on xz(-13.5) { j = rect(3, 10, center: [0, 3]) + circle(r: 1.5, center: [0, -2]) - circle(d: 1.5, center: [0, 6.5]) - circle(d: 1.4, center: [0, 3]) - circle(d: 1.4, center: [0, -2]) }
+  lug = extrude(plan, 0.4, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

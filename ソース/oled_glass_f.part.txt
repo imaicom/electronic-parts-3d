@@ -1,0 +1,10 @@
+partdown 2
+part "表示板 (前)" {
+  material "Glass" (density: 0.0025 g/mm3)
+  color "#15181d"
+  made by "glass cutting"
+  // 24.74 x 13.86 (図面)
+  sketch plan on xy(2.05) { p = rect(24.74, 13.86, center: [0, 1.49]) - rect(21.74, 10.86, center: [0, 1.49]) }
+  glass = extrude(plan, 0.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

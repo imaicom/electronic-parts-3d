@@ -1,0 +1,10 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // 基板の上の面から先まで 9.7 (図面)。太さは推定
+  sketch p0 on xy(-8.5) { r = rect(0.6, 0.6, center: [-14.77, -5.08]) + rect(0.6, 0.6, center: [-14.77, -2.54]) + rect(0.6, 0.6, center: [-14.77, 0]) + rect(0.6, 0.6, center: [-14.77, 2.54]) + rect(0.6, 0.6, center: [-14.77, 5.08]) + rect(0.6, 0.6, center: [14.77, -2.54]) + rect(0.6, 0.6, center: [14.77, 0]) + rect(0.6, 0.6, center: [14.77, 2.54]) + rect(0.6, 0.6, center: [14.77, 5.08]) }
+  b0 = extrude(p0, 11.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,43 @@
+partdown 2
+part "ハウジング" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#232326"
+  made by injection_mold
+  // 基板面が z=0。22.10 / 20.10 / 13.25 / 7.50 / 7.30 / 8.70 / 16.80 / 12.80 / 5.40 / φ1.10 は記載寸法
+  param d_out: length = 22.1 in 21.9..22.3 "外径 (図面 φ22.10)"
+  param d_in: length = 20.1 in 20..20.3 "内径 (図面 φ20.10)"
+  param foot_y: length = 13.25 in 13.1..13.4 "中心から足の端 (図面 13.25)"
+  sketch plan on xy { outline = circle(d: d_out) + rect(7.5, foot_y - 8, center: [0, -(foot_y + 8) / 2]) }
+  body = extrude(plan, 8.7)
+  // 断面図 A-A の壁の輪郭。折れ点は採寸
+  sketch crest on yz { above = polygon([[12, 7.3], [7.4, 7.3], [5.15, 4.3], [-5.85, 4.3], [-9.57, 8.7], [-9.57, 10], [12, 10]]) }
+  crest_cut = cut(crest)
+  sketch cup_plan on xy(8.7) { cup = circle(d: d_in) }
+  cup = cut(cup_plan, depth: 6.9)
+  // 電池の抜け止め (上側の左右2か所)
+  sketch lip_plan on xy(5.7) {
+    band = circle(r: 10.3) - circle(r: 9.55)
+    sector = polygon([[0, 0], [-2.1, 12], [-10.5, 12]]) + polygon([[0, 0], [2.1, 12], [10.5, 12]])
+    lips = band & sector
+  }
+  lips = extrude(lip_plan, 1.6)
+  sketch opening_plan on xy {
+    band = circle(r: 9.8) - circle(r: 8.65)
+    sector = polygon([[0, 0], [-2.1, 12], [-10.5, 12]]) + polygon([[0, 0], [2.1, 12], [10.5, 12]])
+    slots = band & sector
+    window = rect(5.2, 2.7, center: [0, 4.88])
+    pin_hole = rect(1.04, 0.64, center: [0, 7.55])
+  }
+  openings = cut(opening_plan)
+  // ばねの逃げ。底は 1.6 から 0.8 へ傾く
+  sketch relief_plan on yz { wedge = polygon([[3.6, 1.6], [3.6, 2.5], [-6.65, 2.5], [-6.65, 0.8]]) }
+  relief = cut(relief_plan, depth: 5.2, both: true)
+  // 陽極端子の通路
+  sketch channel_plan on xy(8.7) { channel = rect(5.5, 2.3, center: [0, -11]) }
+  channel = cut(channel_plan)
+  sketch pin_groove on xy { groove = rect(1, 0.7, center: [0, -12.33]) }
+  pin_way = cut(pin_groove, from: -5.6, depth: 5.6)
+  sketch pillar_plan on xy(-0.6) { pillars = repeat(circle(d: 1.1), at: [[-8.4, 4.95], [8.4, 4.95], [0, -7.85]]) }
+  pillars = extrude(pillar_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "レンズ" {
+  material "PMMA" (density: 0.00119 g/mm3)
+  color "#1d1215"
+  made by injection_mold
+  // 発光側は左端から4.5、受光側はそこから20 (図面)
+  sketch emitter_plan on xy(11) { disc = circle(d: 6.2, center: [-10.25, 0]) }
+  disc = extrude(emitter_plan, 1.6)
+  sketch bulge_l on xz { half = path([-10.25, 12.5], line([-7.75, 12.5]), arc([-10.25, 13.3], through: [-8.9376, 13.0951])) }
+  lens_l = revolve(bulge_l, axis: y, at: -10.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

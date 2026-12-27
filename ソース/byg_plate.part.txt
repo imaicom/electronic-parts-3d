@@ -1,0 +1,20 @@
+partdown 2
+part "前の板" {
+  material "304 stainless"
+  color "#cfd2d5"
+  made by stamp
+  // 耳 R3.5、穴 φ4.2、間隔35 (図面)。軸受の穴 φ7.7 と板厚0.8は推定
+  sketch plan on xy(-0.8) {
+    disc = circle(d: 28, center: [0, -8])
+    ears = rect(35, 7, center: [0, -8]) + circle(r: 3.5, center: [-17.5, -8]) + circle(r: 3.5, center: [17.5, -8])
+    tongue = rect(12.6, 9, center: [0, -19.1])
+    holes = circle(d: 4.2, center: [-17.5, -8]) + circle(d: 4.2, center: [17.5, -8]) + circle(d: 7.7)
+    pins = circle(d: 1.1, center: [0.0000, -8.0000]) + circle(d: 1.1, center: [2.4073, -12.3999]) + circle(d: 1.1, center: [5.5764, -8.3628]) + circle(d: 1.1, center: [5.0568, -2.7120])
+    outline = disc + ears + tongue - holes - pins
+  }
+  plate = extrude(plan, 0.8)
+  // 軸受 φ9、高さ1.5 (図面)
+  sketch boss_plan on xy(-0.1) { b = circle(d: 9) - circle(d: 7.7) }
+  boss = extrude(boss_plan, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

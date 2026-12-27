@@ -1,0 +1,14 @@
+partdown 2
+part "モーターの固定側 (簡略なダミー)" {
+  material "304 stainless"
+  color "#a9adb0"
+  made by stamp
+  // 上下2段のコイルを挟む板3枚と内筒に簡略。磁極の爪は省略。外径はケースの内側いっぱい、ほかの寸法は推定
+  sketch ring_plan on xy(-18.35) { s = circle(d: 26.6, center: [0, -8]) - circle(d: 10.4, center: [0, -8]) }
+  ring = extrude(ring_plan, 9.9)
+  sketch low_plan on xy(-13.75) { s = circle(d: 40, center: [0, -8]) - circle(d: 11.6, center: [0, -8]) }
+  low_window = cut(low_plan, depth: 3.9)
+  sketch high_plan on xy(-9.15) { s = circle(d: 40, center: [0, -8]) - circle(d: 11.6, center: [0, -8]) }
+  high_window = cut(high_plan, depth: 3.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

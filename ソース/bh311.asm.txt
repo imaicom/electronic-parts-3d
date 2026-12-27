@@ -1,0 +1,19 @@
+partdown 2
+assembly "電池ボックス 単3x1本 BH-311-1A" {
+  use case = part("bh311_case.part")
+  use red = part("bh311_red.part")
+  joint j_red = fixed(case.o, red.o, same_way: true)
+  use black = part("bh311_black.part")
+  joint j_black = fixed(case.o, black.o, same_way: true)
+  frame seat1 = place(origin: [0.95, 0, 8.35], z: [1, 0, 0], x: [0, 0, 1])
+  use can1 = part("aa_can.part")
+  joint j_can1 = fixed(seat1, can1.o, same_way: true)
+  use sleeve1 = part("aa_sleeve.part")
+  joint j_sleeve1 = fixed(seat1, sleeve1.o, same_way: true)
+  use spring1 = part("aa_spring_a.part")
+  joint j_spring1 = fixed(seat1, spring1.o, same_way: true)
+  use plus1 = part("aa_plate.part", z0: 25.25)
+  joint j_plus1 = fixed(seat1, plus1.o, same_way: true)
+  use minus1 = part("aa_plate.part", z0: -27.45)
+  joint j_minus1 = fixed(seat1, minus1.o, same_way: true)
+}

@@ -1,0 +1,10 @@
+partdown 2
+assembly "電気二重層コンデンサー 1F 5.5V SE-5R5-D105VYV" {
+  use body = part("edlc_can.part")
+  use sleeve = part("edlc_sleeve.part")
+  joint j_sleeve = fixed(body.o, sleeve.o, same_way: true)
+  use front = part("edlc_tab.part", y: 2.4)
+  joint j_front = fixed(body.o, front.o, same_way: true)
+  use back = part("edlc_tab.part", y: -2.55)
+  joint j_back = fixed(body.o, back.o, same_way: true)
+}

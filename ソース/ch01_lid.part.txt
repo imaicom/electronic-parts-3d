@@ -1,0 +1,10 @@
+partdown 2
+part "ふた CR2032x2個 ふた・スイッチ付き CH01-2032-AS" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 全体の高さ 6.2 (図面) に合わせた板。爪とネジは省略
+  sketch plan on xy(4.4) { o = rect(40.25, 23.5, center: [5.875, 0], corner: 0.6) + circle(d: 23.5, center: [-14.25, 0]) }
+  lid = extrude(plan, 1.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

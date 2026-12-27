@@ -1,0 +1,12 @@
+partdown 2
+part "ランド" {
+  material "360 brass"
+  color "#d9b65c"
+  made by "plating"
+  param s: count = 1 in -1..1 "左右"
+  param y: length = 0 in -8..8 "位置 (間隔2.54)"
+  // 幅 1.626、穴 φ0.85、端の半円 φ0.7 (公式DXF)。厚さ0.05は推定
+  sketch plan on xy(1) { p = polygon([[s * 8.89, y - 0.813], [s * 8.89, y + 0.813], [s * 7.62, y + 0.813], [s * 7.62, y - 0.813]]) + circle(d: 1.626, center: [s * 7.62, y]) - circle(d: 0.85, center: [s * 7.62, y]) - circle(d: 0.7, center: [s * 8.89, y]) }
+  pad = extrude(plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

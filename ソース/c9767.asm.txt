@@ -1,0 +1,12 @@
+partdown 2
+assembly "コンデンサマイク C9767BB422LFP" {
+  use can = part("ecm_can.part")
+  use felt = part("ecm_felt.part")
+  use pcb = part("ecm_pcb.part")
+  use plus = part("ecm_pin.part", x: 1.25)
+  use minus = part("ecm_pin.part", x: -1.25)
+  joint j1 = fixed(can.o, felt.o, same_way: true)
+  joint j2 = fixed(can.o, pcb.o, same_way: true)
+  joint j3 = fixed(can.o, plus.o, same_way: true)
+  joint j4 = fixed(can.o, minus.o, same_way: true)
+}

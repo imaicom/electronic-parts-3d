@@ -1,0 +1,16 @@
+partdown 2
+assembly "USB microBコネクターパネル取付キット AE-USBmB-PNL" {
+  use pcb = part("kz_pcb.part")
+  use lands = part("kz_lands.part")
+  use ush = part("uz_shell.part")
+  use uho = part("uz_house.part")
+  use upi = part("uz_pin.part")
+  use t54l = part("kt_54l.part")
+  use t54r = part("kt_54r.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.u, ush.o, same_way: true)
+  joint j3 = fixed(pcb.u, uho.o, same_way: true)
+  joint j4 = fixed(pcb.u, upi.o, same_way: true)
+  joint j5 = fixed(pcb.tl, t54l.o, same_way: true)
+  joint j6 = fixed(pcb.tr, t54r.o, same_way: true)
+}

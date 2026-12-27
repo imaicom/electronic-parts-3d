@@ -1,0 +1,16 @@
+partdown 2
+assembly "電池ボックス コードレス電話用電池 HHR-P104 専用 BH-3.6V-A" {
+  use case = part("bh36v_case.part")
+  frame at_tab1 = place(origin: [29, 8.4, 8], z: [-1, 0, 0], x: [0, 0, -1])
+  use tab1 = part("bb_leaf_250.part")
+  joint j_tab1 = fixed(at_tab1, tab1.o, same_way: true)
+  frame at_tab2 = place(origin: [29, -8.4, 8], z: [-1, 0, 0], x: [0, 0, -1])
+  use tab2 = part("bb_leaf_250.part")
+  joint j_tab2 = fixed(at_tab2, tab2.o, same_way: true)
+  frame at_red = place(origin: [29, 8.4, 2.8], z: [1, 0, 0], x: [0, 0, 1])
+  use red = part("bb_lead_red.part")
+  joint j_red = fixed(at_red, red.o, same_way: true)
+  frame at_black = place(origin: [29, -8.4, 2.8], z: [1, 0, 0], x: [0, 0, 1])
+  use black = part("bb_lead_black.part")
+  joint j_black = fixed(at_black, black.o, same_way: true)
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "軸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#e9e2c8"
+  made by injection_mold
+  // φ3.75、上の面から7.0、すり割り 深さ1.5 (図面)。山の数は推定
+  sketch plan on xy(2.5) { s = circle(r: 1.595) + spin(polygon([[1.475, -0.3], [1.875, -0.12], [1.875, 0.12], [1.475, 0.3]]), count: 12) }
+  shaft = extrude(plan, 9.9)
+  sketch slit_plan on xy(12.5) { s = rect(6, 0.8) }
+  slit = cut(slit_plan, depth: 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

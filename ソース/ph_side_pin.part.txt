@@ -1,0 +1,10 @@
+partdown 2
+part "PH ピン サイド型" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // □0.5、基板下3.4 (図面)。上面から1.7の高さで直角に曲がる。ふくらみは省略
+  sketch side on yz { pin = polygon([[-5.25, 2.96], [-5, 2.85], [-0.25, 2.85], [-0.25, -3.1], [-0.14, -3.4], [0.14, -3.4], [0.25, -3.1], [0.25, 3.35], [-5, 3.35], [-5.25, 3.24]]) }
+  pin = extrude(side, 0.5, both: true)
+  frame o = place(origin: [0, -2.05, 3.1], z: [0, -1, 0], x: [1, 0, 0])
+}

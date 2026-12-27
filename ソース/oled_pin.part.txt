@@ -1,0 +1,11 @@
+partdown 2
+part "ピン" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  param x: length = 0 in -3.81..3.81 "位置"
+  // 0.64角。画面の側から先まで最大 11.30 (図面)。画面側の出っ張りは推定
+  sketch plan on xz(-12) { p = rect(0.64, 10.9, center: [x, -3.05]) }
+  pin = extrude(plan, 0.64, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6b054"
+  made by stamp then bend
+  // 6本。間隔 5.50 / 3.04 / 1.00、幅 0.60 / 0.56 / 0.50、厚さ 0.20、長さ 0.70、後ろの端まで 6.90 (図面)。舌の上の接点は省略
+  sketch tails_plan on xy(0) { s = rect(0.6, 0.7, center: [-2.75, 6.55]) + rect(0.6, 0.7, center: [2.75, 6.55]) + rect(0.56, 0.7, center: [-1.52, 6.55]) + rect(0.56, 0.7, center: [1.52, 6.55]) + rect(0.5, 0.7, center: [-0.5, 6.55]) + rect(0.5, 0.7, center: [0.5, 6.55]) }
+  tails = extrude(tails_plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 2
+assembly "人感センサーモジュール SB412A" {
+  use pcb = part("sbp_pcb.part")
+  use lens = part("sbp_lens.part")
+  use ic = part("sbp_ic.part")
+  use c = part("sbp_c.part")
+  use vr = part("sbp_vr.part")
+  use ins = part("sbp_ins.part")
+  use pin = part("sbp_pin.part")
+  joint j1 = fixed(pcb.o, lens.o, same_way: true)
+  joint j2 = fixed(pcb.o, ic.o, same_way: true)
+  joint j3 = fixed(pcb.o, c.o, same_way: true)
+  joint j4 = fixed(pcb.o, vr.o, same_way: true)
+  joint j5 = fixed(pcb.o, ins.o, same_way: true)
+  joint j6 = fixed(pcb.o, pin.o, same_way: true)
+}

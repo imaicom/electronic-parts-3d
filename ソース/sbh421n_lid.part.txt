@@ -1,0 +1,16 @@
+partdown 2
+part "ふた 単4x2本 ふた付き SBH-421-1A" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 長さ 61 (爪を除く)、厚さ 6。板厚と爪の幅は推定
+  sketch plan on xy(10) { o = rect(61, 26, center: [1, 0], corner: [0, 1, 1, 0]) }
+  lid = extrude(plan, 6)
+  sketch inside_plan on xy(10) { i = rect(60.7, 24.3, center: [0.3, 0], corner: 0.3) }
+  inside = cut(inside_plan, depth: 4.5, from: -4.5)
+  sketch latch_plan on xy(13.1) { l = rect(2.4, 5.3, center: [-30.3, 0]) }
+  latch = extrude(latch_plan, 1.9)
+  sketch tab_plan on yz(30) { t = rect(12, 4.2, center: [0, 8.3]) }
+  tab = extrude(tab_plan, 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

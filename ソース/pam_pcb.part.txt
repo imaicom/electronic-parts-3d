@@ -1,0 +1,15 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#17456f"
+  made by cnc_router
+  // 原点は基板の中心、裏面。10.5 x 11 (図面)
+  // rough: 厚さ1.0は推定。長穴の位置と大きさは寸法図から採寸
+  sketch plan on xy {
+    left = repeat(slot(from: [-3.8, 0], to: [-3.02, 0], width: 0.87), at: [[0, 3.81], [0, 1.27], [0, -1.27], [0, -3.81]])
+    right = slot(from: [3.83, 1.52], to: [3.83, 4.05], width: 0.82) + slot(from: [3.83, -4.05], to: [3.83, -1.52], width: 0.82)
+    b = rect(10.5, 11) - left - right
+  }
+  board = extrude(plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

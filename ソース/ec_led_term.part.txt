@@ -1,0 +1,11 @@
+partdown 2
+part "端子 1〜4" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  param x: length = 1 in -3.1..3.1 "位置 (図面 間隔2.0)"
+  // 幅 0.8、厚さ 0.3、穴の位置 7.0、下へ 2.9 (図面)
+  sketch plan on yz(x) { t = stroke([[6.6, 1.05], [7, 1.05], [7, -2.9]], width: 0.3) }
+  t = extrude(plan, 0.8, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

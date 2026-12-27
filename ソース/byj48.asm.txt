@@ -1,0 +1,12 @@
+partdown 2
+assembly "ステッピングモーター 28BYJ-48" {
+  use can = part("byj_can.part")
+  use plate = part("byj_plate.part")
+  use boss = part("byj_boss.part")
+  use cap = part("byj_cap.part")
+  joint j1 = fixed(can.o, plate.o, same_way: true)
+  joint j2 = fixed(can.o, boss.o, same_way: true)
+  joint j3 = fixed(can.o, cap.o, same_way: true)
+  use output = part("byj_shaft.part")
+  joint turn_shaft = revolute(can.o, output.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

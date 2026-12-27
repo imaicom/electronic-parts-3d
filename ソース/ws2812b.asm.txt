@@ -1,0 +1,22 @@
+partdown 2
+assembly "LED WS2812B" {
+  use body = part("ws_body.part")
+  use lens = part("ws_lens.part")
+  use ic = part("ws_chip.part")
+  use die_a = part("ws_chip.part", x: -0.6, y: 0.6, w: 0.3, l: 0.3)
+  use die_b = part("ws_chip.part", x: 0, y: 0.75, w: 0.3, l: 0.3)
+  use die_c = part("ws_chip.part", x: 0.7, y: 0.4, w: 0.3, l: 0.3)
+  use pin1 = part("ws_pad.part", sx: -1, sy: 1)
+  use pin2 = part("ws_pad.part", sx: -1, sy: -1)
+  use pin3 = part("ws_pad.part", sx: 1, sy: -1)
+  use pin4 = part("ws_pad.part", sx: 1, sy: 1)
+  joint j1 = fixed(body.o, lens.o, same_way: true)
+  joint j2 = fixed(body.o, ic.o, same_way: true)
+  joint j3 = fixed(body.o, die_a.o, same_way: true)
+  joint j4 = fixed(body.o, die_b.o, same_way: true)
+  joint j5 = fixed(body.o, die_c.o, same_way: true)
+  joint j6 = fixed(body.o, pin1.o, same_way: true)
+  joint j7 = fixed(body.o, pin2.o, same_way: true)
+  joint j8 = fixed(body.o, pin3.o, same_way: true)
+  joint j9 = fixed(body.o, pin4.o, same_way: true)
+}

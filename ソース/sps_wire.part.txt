@@ -1,0 +1,11 @@
+partdown 2
+part "電線" {
+  material "PVC" (density: 0.002 g/mm3)
+  color "#dfe3e6"
+  made by "extrusion"
+  param x: length = 0.8 in -2..2 "位置"
+  // rough: 太さ1.4は UL1007 24AWG の一般的な外径。長さは350 (資料) を8で切った形
+  sketch plan on xz(-6.4) { w = circle(d: 1.4, center: [x, 2.2]) }
+  wire = extrude(plan, 8, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

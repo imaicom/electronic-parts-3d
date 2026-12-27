@@ -1,0 +1,20 @@
+partdown 2
+part "ケース 単3x6本 2本x3列 Bスナップ BH-361B" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。111 x 48 x 17、端の板 2、側壁の高さ 16、切り欠き 8 
+  sketch plan on yz(-53.6) { outline = polygon([[-24, 0], [24, 0], [24, 17], [-24, 17]], corner: [0.4, 0.4, 3.2, 3.2]) }
+  block = extrude(plan, 107.2)
+  sketch room_plan0 on yz(53.5) { r = polygon([[-23.1, 18], [-23.1, 1], [-8.05, 1], [-8.05, 4.2], [-7.35, 4.2], [-7.35, 1], [7.35, 1], [7.35, 4.2], [8.05, 4.2], [8.05, 1], [23.1, 1], [23.1, 18]]) }
+  room0 = cut(room_plan0, depth: 107)
+  sketch low_a on xz(48) { l = polygon([[-53.8, 18], [-53.8, 16], [-31.7, 16], [-31.7, 8], [-12.8, 8], [-12.8, 16], [12.8, 16], [12.8, 8], [31.7, 8], [31.7, 16], [53.8, 16], [53.8, 18]]) }
+  lowa = cut(low_a, depth: 96)
+  sketch end_a on yz(-55.5) { outline = polygon([[-24, 0], [24, 0], [24, 17], [-24, 17]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  enda = extrude(end_a, 2)
+  sketch end_b on yz(53.5) { outline = polygon([[-24, 0], [24, 0], [24, 17], [-24, 17]], corner: [0.4, 0.4, 3.5, 3.5]) }
+  endb = extrude(end_b, 2)
+  sketch hole_plan0 on xy(1) { h = repeat(circle(d: 3.2), at: [[0, 15.2]]) }
+  holes0 = cut(hole_plan0, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

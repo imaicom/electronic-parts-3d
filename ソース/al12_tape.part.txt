@@ -1,0 +1,10 @@
+partdown 2
+part "両面テープ" {
+  material "ABS"
+  color "#e8e6de"
+  made by cut
+  // 厚さ0.2 は図から採寸
+  sketch plan on xy(1.2) { t = rect(28, 10, center: [1, 0.45]) }
+  tape = extrude(plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

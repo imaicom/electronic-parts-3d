@@ -1,0 +1,16 @@
+partdown 2
+assembly "電池ボックス 単4x1本 ピン BH-411-4P24" {
+  use case = part("bh411p_case.part")
+  frame at_pin1 = place(origin: [22.4, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use pin1 = part("bb_pin_670_149.part")
+  joint j_pin1 = fixed(at_pin1, pin1.o, same_way: true)
+  frame at_pin2 = place(origin: [-22.4, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use pin2 = part("bb_pin_670_149.part")
+  joint j_pin2 = fixed(at_pin2, pin2.o, same_way: true)
+  frame at_can1 = place(origin: [0.22, 0, 6.7], z: [1, 0, 0], x: [0, 0, 1])
+  use can1 = part("bb_aaas_can.part")
+  joint j_can1 = fixed(at_can1, can1.o, same_way: true)
+  frame at_sleeve1 = place(origin: [0.22, 0, 6.7], z: [1, 0, 0], x: [0, 0, 1])
+  use sleeve1 = part("bb_aaas_sleeve.part")
+  joint j_sleeve1 = fixed(at_sleeve1, sleeve1.o, same_way: true)
+}

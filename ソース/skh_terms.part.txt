@@ -1,0 +1,10 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // 0.7×0.3、間隔4.5、長さ3.5 (図面)
+  sketch plan on xy(-3.5) { t = repeat(rect(0.7, 0.3), at: [[-2.25, 0], [2.25, 0]]) }
+  terms = extrude(plan, 4.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

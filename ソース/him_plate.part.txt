@@ -1,0 +1,10 @@
+partdown 2
+part "金属板" {
+  material "304 stainless"
+  color "#c6b48c"
+  made by stamp
+  // rough: 板厚 0.3 は推定。色は商品写真 (真ちゅう色に見える)
+  sketch plan on xy(3.2) { plate = polygon([[-5.2, -4.7], [-4.7, -5.2], [4.7, -5.2], [5.2, -4.7], [5.2, 4.7], [4.7, 5.2], [-4.7, 5.2], [-5.2, 4.7]]) - circle(d: 7.4) - repeat(circle(d: 1), at: [[-3.9, -3.9], [3.9, -3.9], [-3.9, 3.9], [3.9, 3.9]]) }
+  plate = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 2
+part "樹脂 1x40 低オス 9.54mm" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は列の中央、基板面。商品ページ (長さは実測値) と図面 2211
+  param poles: count = 40 in 2..40 "列の数"
+  param pitch: length = 2.54 "間隔 (図面)"
+  sketch plan on xy { outline = rect(poles * pitch, 2.54) }
+  block = extrude(plan, 2.54)
+  // 折り取る溝。深さは図から採寸
+  sketch notch_plan on xy(2.54) { n = repeat(polygon([[-0.62, 1.28], [0, 0.77], [0.62, 1.28]]) + polygon([[-0.62, -1.28], [0, -0.77], [0.62, -1.28]]), at: row(from: [-poles * pitch / 2, 0], to: [poles * pitch / 2, 0], count: poles + 1)) }
+  notches = cut(notch_plan, depth: 2.54)
+  // 角ピンの通る穴は丸で簡略化
+  pin_holes = hole(block.end, at: row(from: [-(poles - 1) * pitch / 2, 0], to: [(poles - 1) * pitch / 2, 0], count: poles), d: 0.92)
+  frame pins = axis(pin_holes, at: block.end)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

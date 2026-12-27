@@ -1,0 +1,19 @@
+partdown 2
+part "ケース" {
+  material "DAP" (density: 0.0017 g/mm3)
+  color "#c5221f"
+  made by injection_mold
+  // 原点は中央の端子、基板面 (支えの金具の肩)。端子の列が X
+  // rough: 幅8.13は図から採寸 (同じシリーズの 2MS3 と同じ値)。足の下端は図では基板面より約0.4低いが、基板面にそろえた
+  sketch plan on xy(0.65) { outline = rect(8.13, 5.08, corner: 0.2) }
+  block = extrude(plan, 7.42)
+  sketch feet_plan on xy { feet = rect(0.6, 5.08, center: [-3.765, 0]) + rect(0.6, 5.08, center: [3.765, 0]) }
+  feet = extrude(feet_plan, 1)
+  sketch front_plan on xz(2.54) { f = polygon([[-3.6, 8.2], [-3.6, 2.7], [-2.2, 1.4], [2.2, 1.4], [3.6, 2.7], [3.6, 8.2]]) - rect(3.7, 1.8, center: [0, 3]) }
+  front_step = cut(front_plan, depth: 0.3)
+  sketch back_plan on xz(-2.24) { f = polygon([[-3.6, 8.2], [-3.6, 2.7], [-2.2, 1.4], [2.2, 1.4], [3.6, 2.7], [3.6, 8.2]]) - rect(3.7, 1.8, center: [0, 3]) }
+  back_step = cut(back_plan, depth: 0.3)
+  sketch top_plan on xy(8.07) { t = rect(7.2, 6) }
+  top_step = cut(top_plan, depth: 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

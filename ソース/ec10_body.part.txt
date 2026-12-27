@@ -1,0 +1,12 @@
+partdown 2
+part "樹脂の本体" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は端子の列の中央、基板の面。軸の中心は高さ9、上の端は軸から3.6、下の端は軸から5、幅9.8 (図面)
+  sketch plan on xz { b = polygon([[3.9, 4], [4.4, 5.5], [4.4, 7], [4.4, 10.5], [2.675, 11.409], [2.116, 11.912], [1.464, 12.289], [0.748, 12.521], [0, 12.6], [-0.748, 12.521], [-1.464, 12.289], [-2.116, 11.912], [-2.675, 11.409], [-4.4, 10.5], [-4.4, 7], [-4.4, 5.5], [-3.9, 4]]) - circle(r: 1.55, center: [0, 9]) }
+  block = extrude(plan, 4.6, both: true)
+  sketch trim_plan on xy(20) { t = rect(20, 10, center: [0, -5.4]) }
+  trim = cut(trim_plan, depth: 20)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

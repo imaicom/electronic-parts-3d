@@ -1,0 +1,9 @@
+partdown 2
+part "リード線 黒 GND" {
+  material "PVC wire" (density: 0.004 g/mm3)
+  color "#1c1c1e"
+  made by mold
+  // 図面: AWG30 φ0.7。rough: 長さと取り回しは推定
+  wire = tube(along: spline([[-3.983, -3.048, -0.19], [-11.415, -9.740, -0.19], [-19.589, -17.100, -0.19], [-24.129, -21.026, -0.19], [-28.668, -24.951, -0.19]]), d: 0.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

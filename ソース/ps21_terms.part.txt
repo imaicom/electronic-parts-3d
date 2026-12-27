@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // 間隔4.7、幅3.0、長さ5.8、穴1 (図面)。板厚は推定
+  sketch plan on yz { t = polygon([[-1.5, -22.43], [1.5, -22.43], [1.5, -23.6], [1, -24.2], [1.1, -25.2], [1.5, -26.2], [1.5, -27.1], [0.8, -28.23], [-0.8, -28.23], [-1.5, -27.1], [-1.5, -26.2], [-1.1, -25.2], [-1, -24.2], [-1.5, -23.6]]) - circle(d: 1, center: [0, -26.6]) }
+  terms = extrude(plan, 5.5, both: true)
+  sketch gap_plan on xy(-22) { g = rect(3.9, 5) }
+  gap = cut(gap_plan, depth: 8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

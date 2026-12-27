@@ -1,0 +1,21 @@
+partdown 2
+part "PUSHボタン" {
+  material "360 brass"
+  color "#c9cdd1"
+  made by stamp then bend then coat
+  // 側面図の L 字。前面から 3.9 前へ出る (採寸)
+  sketch side on yz { l = stroke([-3.5, 16.7], line([-3.5, 12.1]), arc([-2, 10.6], center: [-2, 12.1], way: ccw), line([12.5, 10.6]), width: 0.8) }
+  l = extrude(side, 10, both: true)
+  // 正面から見た角丸 10 x 5.8、奥は幅5
+  sketch trim on xz(6) {
+    tab = rect(10, 5.8, center: [0, 13.8], corner: 2.2)
+    neck = rect(5, 3, center: [0, 11])
+    outline = tab + neck
+  }
+  shape = cut(trim, outside: true)
+  sketch narrow_plan on xy(12) { sides = rect(4, 20, center: [4.5, 8.1]) + rect(4, 20, center: [-4.5, 8.1]) }
+  narrow = cut(narrow_plan, depth: 3)
+  sketch word_plan on xz(3.9) { push = text("PUSH", height: 1.9, font: sans, at: [0, 13.1], align: center) }
+  words = cut(word_plan, depth: 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

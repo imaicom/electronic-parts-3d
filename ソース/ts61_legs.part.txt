@@ -1,0 +1,12 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp then bend
+  // 幅0.7、間隔4.5、厚さ0.3、全幅9.0 (図面)。曲がりは採寸
+  sketch side_plan on xz { a = polygon([[3.05, 0.9], [3.45, 0.9], [3.45, 0.3], [4.5, 0.3], [4.5, 0], [3.15, 0], [3.15, 0.6], [3.05, 0.6]]) + polygon([[-3.05, 0.9], [-3.45, 0.9], [-3.45, 0.3], [-4.5, 0.3], [-4.5, 0], [-3.15, 0], [-3.15, 0.6], [-3.05, 0.6]]) }
+  long = extrude(side_plan, 5.2, both: true)
+  sketch gap_plan on yz(9) { g = rect(3.8, 10) }
+  gap = cut(gap_plan, depth: 18)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

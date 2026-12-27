@@ -1,0 +1,17 @@
+partdown 2
+part "回転子" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#3b3d41"
+  made by injection_mold
+  // 穴は φ3.5 の D 形で、平らな面までの寸法は 2.5 (図面)。0度は平らな面が +Y を向く位置
+  // rough: 外径、つば、裏の段の深さは図から採寸と推定
+  sketch half on xz { h = polygon([[0, 0], [2.25, 0], [2.25, 0.6], [3.1, 0.6], [3.1, 1], [2.25, 1], [2.25, 2.4], [2.07, 2.6], [0, 2.6]]) }
+  hub = revolve(half, axis: y)
+  sketch bore_plan on xy(2.6) { d = circle(d: 3.5) - rect(6, 3, center: [0, 2.25]) }
+  bore = cut(bore_plan, depth: 2.6)
+  sketch step_plan on xy(0) { s = rect(2, 0.5, center: [0, 1]) }
+  back_step = cut(step_plan, depth: 0.5, from: -0.5)
+  sketch notch_plan on xy(2.6) { s = rect(1.5, 0.95, center: [0, 1.225]) }
+  front_notch = cut(notch_plan, depth: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+part "リード" {
+  material "360 brass"
+  color "#d8b04a"
+  made by "wire drawing" then stamp
+  param side: count = 1 in -1..1 "左右"
+  // φ0.47、全長 41.8 (どちらも最大値、図面)。中心からのずれ0.24と薄い所の厚み0.2は採寸
+  let z0 = 0.9 - side * 0.24
+  sketch wire_plan on yz(side * 11.7 - 9.2) { w = circle(d: 0.47, center: [0, z0]) }
+  wire = extrude(wire_plan, 18.4)
+  sketch blade_plan on xz { b = polygon([[side * 2.6, z0 - 0.1], [side * -0.35, z0 - 0.1], [side * -0.35, z0 + 0.1], [side * 2.6, z0 + 0.1]]) }
+  blade = extrude(blade_plan, 0.8, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

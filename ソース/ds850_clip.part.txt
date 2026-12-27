@@ -1,0 +1,11 @@
+partdown 2
+part "留め爪" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  param side: count = 1 in -1..1 "左右"
+  // rough: 形と張り出し 10.0 は図から採寸。ばねのように縮む部分だが、ここでは広がった形
+  sketch side_plan on xz { p = polygon([[side * 8.5, -8.2], [side * 9.3, -8.2], [side * 10, -3.4], [side * 9.5, -2.6], [side * 9.5, 0], [side * 8.8, 0], [side * 8.5, -4]]) }
+  clip = extrude(side_plan, 6.6, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "リード線" {
+  material "Tin-plated steel" (density: 0.00785 g/mm3)
+  color "#d3d1c9"
+  made by "wire drawing"
+  param x: length = 1.25 in -4..4 "位置 (カタログ F の半分)"
+  param d: length = 0.5 in 0.4..1 "線の径 φd (カタログ)"
+  param out: length = 15 in 3..30 "長さ (カタログ: 15以上、+側は4以上長い)"
+  sketch plan on xy(-out) { wire = circle(d: d, center: [x, 0]) }
+  wire = extrude(plan, out)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

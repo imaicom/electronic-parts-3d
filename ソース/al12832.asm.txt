@@ -1,0 +1,18 @@
+partdown 2
+assembly "有機ELディスプレイ 0.91インチ 128×32 AL12832AWWB-H-U02" {
+  use pcb = part("al12_pcb.part")
+  use lands = part("al12_lands.part")
+  use tape = part("al12_tape.part")
+  use low = part("al12_low.part")
+  use up = part("al12_up.part")
+  use area = part("al12_area.part")
+  use fpc = part("al12_fpc.part")
+  use parts = part("al12_parts.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, tape.o, same_way: true)
+  joint j3 = fixed(pcb.o, low.o, same_way: true)
+  joint j4 = fixed(pcb.o, up.o, same_way: true)
+  joint j5 = fixed(pcb.o, area.o, same_way: true)
+  joint j6 = fixed(pcb.o, fpc.o, same_way: true)
+  joint j7 = fixed(pcb.o, parts.o, same_way: true)
+}

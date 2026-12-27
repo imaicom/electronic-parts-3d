@@ -1,0 +1,22 @@
+partdown 2
+part "陰極ばね" {
+  material "360 brass"
+  color "#cfd3d6"
+  made by stamp then bend then coat
+  param t: length = 0.2 in 0.15..0.3 "板厚 (図面 0.2)"
+  param tip: length = 4.8 in 4..5.5 "底からのばね先端の高さ (図面 4.80)"
+  sketch base_plan on xy(1.8) {
+    head = polygon([[-0.5, 8], [0.5, 8], [1.4, 6.4], [2.05, 6.4], [2.05, 5.6], [1.6, 5.6], [1.6, 4.9], [2.05, 4.9], [2.05, 4], [1.45, 3.6], [1.45, 3.4], [-1.45, 3.4], [-1.45, 3.6], [-2.05, 4], [-2.05, 4.9], [-1.6, 4.9], [-1.6, 5.6], [-2.05, 5.6], [-2.05, 6.4], [-1.4, 6.4]])
+  }
+  base = extrude(base_plan, t)
+  // 断面図の曲線を採寸
+  sketch arm_side on yz { arm = stroke([3.7, 1.8 + t / 2], spline([[1.6, 2.1], [0, 2.6], [-2.5, 4.25], [-4.4, 1.7 + tip]]), width: t) }
+  arm = extrude(arm_side, 2.9, both: true)
+  sketch fork_plan on xy(9) { gap = rect(0.8, 9, center: [0, -1]) }
+  fork = cut(fork_plan, depth: 7.3)
+  // 図面: 端子 0.60 x 1.00、突出 4.10
+  sketch pin_plan on xy(-4.1) { pin = rect(1, 0.6, center: [0, 7.55]) }
+  pin = extrude(pin_plan, 6.0)
+  pin_tip = chamfer(edges(pin.start, pin.sides), 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

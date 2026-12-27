@@ -1,0 +1,10 @@
+partdown 2
+part "フィルター" {
+  material "PTFE" (density: 0.0022 g/mm3)
+  color "#ece6da"
+  made by cut
+  // 空気の入口の白い布。大きさは図からの採寸
+  sketch p0 on xy(8.4) { r = rect(7.4, 11.4, center: [8.7, -3.6]) }
+  b0 = extrude(p0, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

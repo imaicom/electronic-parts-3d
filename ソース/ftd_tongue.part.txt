@@ -1,0 +1,10 @@
+partdown 2
+part "USBの中の板" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1d1e20"
+  made by injection_mold
+  // 位置と大きさは規格の口からの概略
+  sketch plan on xz(-3.9) { s = rect(3.6, 0.6, center: [0, 2.55]) }
+  tongue = extrude(plan, 4, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

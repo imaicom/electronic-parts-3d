@@ -1,0 +1,14 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1d4f94"
+  made by cnc_router
+  // 原点は基板の中心、裏面。画面が +Z、端子が +Y。24.7 x 27 x 1.2 (図面)
+  sketch plan on xy { p = rect(24.7, 27) - rect(13.95, 2, center: [0, -12.5]) }
+  board = extrude(plan, 1.2)
+  // 取付穴 φ2.8、間隔 20.5 x 23、上の端から 2.0 (図面)
+  mounts = hole(board.end, at: [[-10.25, 11.5], [10.25, 11.5], [-10.25, -11.5], [10.25, -11.5]], d: 2.8)
+  // 端子の穴。上の端から 1.5、間隔 2.54 (図面)。径は採寸
+  pins = hole(board.end, at: row(from: [-3.81, 12], to: [3.81, 12], count: 4), d: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

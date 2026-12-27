@@ -1,0 +1,24 @@
+partdown 2
+part "TO-220 押さえばね" {
+  material "Spring steel" (density: 0.00785 g/mm3)
+  color "#b9bec4"
+  made by stamp then bend
+  param t: length = 0.4 in 0.2..0.6 "板厚 (図から採寸 0.4)"
+  // 溝にはまる板。上端の段と窓は図から採寸
+  sketch plate_plan on xz {
+    plate = polygon([[-4.2, 0], [4.2, 0], [4.2, 14.5], [-0.37, 14.5], [-0.37, 16.5], [-4.2, 16.5]], corner: 0.2)
+    window = rect(3.1, 9.4, center: [-0.12, 7.75], corner: 0.2)
+    outline = plate - window
+  }
+  plate = extrude(plate_plan, t, down: true)
+  // 切り起こした押さえ舌
+  sketch tongue_plan on yz {
+    tongue = polygon([[0, 2.6], [0.4, 2.6], [0.4, 3.2], [4.7, 9.4], [4.7, 11.4], [4.3, 11.4], [4.3, 9.5], [0, 3.3]])
+  }
+  tongue = extrude(tongue_plan, 2.7, both: true)
+  // 部品の上端を止める爪
+  sketch stop_plan on xz(-0.2) { stop = rect(0.4, 1, center: [-0.57, 16]) }
+  stop = extrude(stop_plan, 3.5, down: true)
+  // rough: 下端の丸め部と小さな抜け止め爪は省略
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

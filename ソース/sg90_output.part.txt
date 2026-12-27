@@ -1,0 +1,18 @@
+partdown 2
+part "出力軸 SG90" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#f1f3f5"
+  made by injection_mold
+  // rough: 歯数21、外径4.8、高さ、ねじ穴は、どれも資料に数字がなく写真と同じ大きさのサーボからの推定
+  param d: length = 4.8 in 4.6..5 "外径 (推定)"
+  param teeth: count = 21 in 20..25 "歯数 (推定)"
+  let r = d / 2
+  sketch gear_plan on xy(10.7) {
+    core = circle(r: r - 0.3)
+    tooth = polygon([[r - 0.4, -0.3], [r - 0.33, -0.3], [r, -0.08], [r, 0.08], [r - 0.33, 0.3], [r - 0.4, 0.3]])
+    outline = core + spin(tooth, count: teeth)
+  }
+  spline = extrude(gear_plan, 3.2)
+  screw = hole(spline.end, at: [0, 0], d: 1.9, depth: 2.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

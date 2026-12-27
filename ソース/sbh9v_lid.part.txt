@@ -1,0 +1,18 @@
+partdown 2
+part "ふた 006P ふた・スイッチ付き SBH-9VAS" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+  // 長さ 67 (爪を除く)、厚さ 6.6。板厚と爪の幅は推定
+  sketch plan on xy(14.7) { o = rect(67, 33, center: [1, 0], corner: [0, 1, 1, 0]) }
+  lid = extrude(plan, 6.6)
+  sketch inside_plan on xy(14.7) { i = rect(66.7, 31.3, center: [0.3, 0], corner: 0.3) }
+  inside = cut(inside_plan, depth: 5.1, from: -5.1)
+  sketch latch_plan on xy(18.4) { l = rect(2.4, 5.3, center: [-33.3, 0]) }
+  latch = extrude(latch_plan, 1.9)
+  sketch tab_plan on yz(33) { t = rect(12, 4.2, center: [0, 13]) }
+  tab = extrude(tab_plan, 1.5)
+  sketch screw_plan on xy(21.3) { s = circle(d: 2.5, center: [29.7, -8.5]) }
+  screw_hole = cut(screw_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

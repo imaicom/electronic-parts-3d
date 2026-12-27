@@ -1,0 +1,10 @@
+partdown 2
+part "基板" {
+  material "Phenolic" (density: 0.0014 g/mm3)
+  color "#b5692f"
+  made by punch
+  // 端までの長さ 11.5 (図面)。幅と厚さは図から採寸
+  sketch plan on xy(-3) { b = circle(r: 8.3) + rect(14.6, 11.5, center: [0, -5.75]) - circle(r: 2.7) }
+  board = extrude(plan, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

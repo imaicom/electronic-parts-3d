@@ -1,0 +1,10 @@
+partdown 2
+part "フェルト" {
+  material "Felt" (density: 0.0003 g/mm3)
+  color "#232325"
+  made by "die cutting"
+  // rough: 厚さ0.2と径8.8は商品写真に合わせた推定。全高6.7に含めた
+  sketch plan on xy(6.5) { felt = circle(d: 8.8) }
+  felt = extrude(plan, 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+part "006P電池 (端子)" {
+  material "304 stainless"
+  color "#d0d3d6"
+  made by stamp
+  // 間隔 12.7。径は推定
+  sketch m_plan on xy(22.15) { m = circle(d: 5.6, center: [6.35, 0]) }
+  male = extrude(m_plan, 2.1)
+  sketch f_plan on xy(22.15) { f = circle(d: 8, center: [-6.35, 0]) - circle(d: 5.9, center: [-6.35, 0]) }
+  female = extrude(f_plan, 2.1)
+  sketch base_plan on xy(22.15) { b = rect(24, 14, corner: 2) }
+  base = extrude(base_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

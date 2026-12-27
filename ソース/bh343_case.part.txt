@@ -1,0 +1,26 @@
+partdown 2
+part "ケース 単3x4本 背中合わせ リード線 BH-343-3A" {
+  material "PP" (density: 0.00091 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は底の中央。58 x 32 x 28、端の板 1.8、側壁の高さ 26、切り欠き 10 
+  sketch plan on yz(-27.3) { outline = polygon([[-16, 0], [16, 0], [16, 28], [-16, 28]], corner: [3, 3, 3, 3]) }
+  block = extrude(plan, 54.6)
+  sketch room_plan0 on yz(27.2) { r = polygon([[-15.2, -1], [-15.2, 13.35], [-0.35, 13.35], [-0.35, 10.15], [0.35, 10.15], [0.35, 13.35], [15.2, 13.35], [15.2, -1]]) }
+  room0 = cut(room_plan0, depth: 54.4)
+  sketch room_plan1 on yz(27.2) { r = polygon([[-15.2, 29], [-15.2, 14.65], [-0.35, 14.65], [-0.35, 17.85], [0.35, 17.85], [0.35, 14.65], [15.2, 14.65], [15.2, 29]]) }
+  room1 = cut(room_plan1, depth: 54.4)
+  sketch low_a on xz(32) { l = polygon([[-27.5, 29], [-27.5, 27], [-8, 27], [-8, 19], [8, 19], [8, 27], [27.5, 27], [27.5, 29]]) }
+  lowa = cut(low_a, depth: 64)
+  sketch low_b on xz(32) { l = polygon([[-27.5, -1], [-27.5, 1], [-8, 1], [-8, 9], [8, 9], [8, 1], [27.5, 1], [27.5, -1]]) }
+  lowb = cut(low_b, depth: 64)
+  sketch end_a on yz(-29) { outline = polygon([[-16, 0], [16, 0], [16, 28], [-16, 28]], corner: [3.5, 3.5, 3.5, 3.5]) }
+  enda = extrude(end_a, 1.8)
+  sketch end_b on yz(27.2) { outline = polygon([[-16, 0], [16, 0], [16, 28], [-16, 28]], corner: [3.5, 3.5, 3.5, 3.5]) }
+  endb = extrude(end_b, 1.8)
+  sketch exit_plan0 on yz(29.01) { w = circle(d: 1.5, center: [1.5, 14]) }
+  exit0 = cut(exit_plan0, depth: 1.82)
+  sketch exit_plan1 on yz(29.01) { w = circle(d: 1.5, center: [-1.5, 14]) }
+  exit1 = cut(exit_plan1, depth: 1.82)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

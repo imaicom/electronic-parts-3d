@@ -1,0 +1,12 @@
+partdown 2
+part "透明樹脂" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#eef0e6"
+  made by mold
+  // 高さ 0.84 (図面)。幅1.44は側面図から採寸
+  sketch plan on xy(0.28) { l = rect(1.44, 2) }
+  lens = extrude(plan, 0.56)
+  sketch chip_plan on xy(0.38) { chips = rect(0.76, 0.42, center: [-0.1, 0.4]) + repeat(rect(0.16, 0.18), at: [[-0.33, -0.23], [-0.01, -0.23], [0.3, -0.23]]) }
+  chip_seats = cut(chip_plan, depth: 0.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+part "本体" {
+  material "ABS"
+  color "#e4e2dc"
+  made by injection_mold
+  // 原点は表示面の中心の真下、本体の下の面。12.7×19×8 (図面 REV A/1)
+  sketch plan on xy { b = rect(12.7, 19, corner: 0.15) }
+  body = extrude(plan, 7.75)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

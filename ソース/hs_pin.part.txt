@@ -1,0 +1,12 @@
+partdown 2
+part "基板固定ピン" {
+  material "360 brass"
+  color "#c9ccd0"
+  bought
+  param d: length = 1.4 in 1..2 "直径 (図面 φ1.4)"
+  param out: length = 4.5 in 3..8 "突き出し (図面 4.5)"
+  sketch plan on xy { rod = circle(d: d) }
+  // rough: 埋まっている長さ 5.8 は推定
+  pin = extrude(plan, out + 5.8)
+  frame seat = place(origin: [0, 0, out], z: [0, 0, 1], x: [1, 0, 0])
+}

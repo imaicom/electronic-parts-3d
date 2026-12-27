@@ -1,0 +1,22 @@
+partdown 2
+assembly "LED付きロータリーエンコーダ EC12PLBRSDVF" {
+  use base = part("ec_base.part")
+  use cover = part("ec_cover.part")
+  use term_a = part("ec_term.part", x: -2.5)
+  use term_c = part("ec_term.part", x: 0)
+  use term_b = part("ec_term.part", x: 2.5)
+  use led4 = part("ec_led_term.part", x: -3)
+  use led3 = part("ec_led_term.part", x: -1)
+  use led2 = part("ec_led_term.part", x: 1)
+  use led1 = part("ec_led_term.part", x: 3)
+  joint j1 = fixed(base.o, cover.o, same_way: true)
+  joint j2 = fixed(base.o, term_a.o, same_way: true)
+  joint j3 = fixed(base.o, term_c.o, same_way: true)
+  joint j4 = fixed(base.o, term_b.o, same_way: true)
+  joint j5 = fixed(base.o, led4.o, same_way: true)
+  joint j6 = fixed(base.o, led3.o, same_way: true)
+  joint j7 = fixed(base.o, led2.o, same_way: true)
+  joint j8 = fixed(base.o, led1.o, same_way: true)
+  use shaft = part("ec_shaft.part")
+  joint turn_shaft = revolute(base.o, shaft.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

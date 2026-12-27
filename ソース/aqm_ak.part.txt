@@ -1,0 +1,12 @@
+partdown 2
+part "バックライトの端子" {
+  material "360 brass"
+  color "#d6d3c8"
+  made by stamp
+  // 2.0×0.6、裏の面から3.0、穴 φ0.8 が先から1.0、内側の間隔33.6、端子側の端から3.5 (図面)
+  sketch plan on xy { p = repeat(rect(2, 0.6), at: [[-17.8, -9.235], [17.8, -9.235]]) }
+  tabs = extrude(plan, 3, down: true)
+  sketch hole_plan on xz { h = repeat(circle(d: 0.8), at: [[-17.8, -2], [17.8, -2]]) }
+  holes = cut(hole_plan, depth: 40, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

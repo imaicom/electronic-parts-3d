@@ -1,0 +1,13 @@
+partdown 2
+part "回転つまみ" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#e8e4d8"
+  made by injection_mold
+  param d: length = 9.5 in 9..9.55 "外径 (図面 φ9.5)"
+  param top: length = 9.1 in 8.5..9.5 "上端の高さ (図面 6.5 + 2.6)"
+  // rough: 穴 φ4.06 は採寸。奥の段は付属シャフトに合わせた推定
+  sketch half on xz { ring = polygon([[1.35, 3.8], [2.2, 3.8], [2.2, 3], [d / 2, 3], [d / 2, top], [2.2, top], [2.03, top - 0.17], [2.03, 6.1], [1.55, 5.8], [1.55, 4.85], [1.35, 4.7]]) }
+  ring = revolve(half, axis: y)
+  soft = fillet(edges(near: [d / 2, 0, top]), 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

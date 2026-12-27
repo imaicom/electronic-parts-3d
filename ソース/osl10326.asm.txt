@@ -1,0 +1,10 @@
+partdown 2
+assembly "赤色7セグメントLED OSL10326-LRA" {
+  use body = part("osl10326_body.part")
+  use face = part("osl10326_face.part")
+  use seg = part("osl10326_seg.part")
+  use pins = part("osl10326_pins.part")
+  joint j1 = fixed(body.o, face.o, same_way: true)
+  joint j2 = fixed(body.o, seg.o, same_way: true)
+  joint j3 = fixed(body.o, pins.o, same_way: true)
+}

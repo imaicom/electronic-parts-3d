@@ -1,0 +1,14 @@
+partdown 2
+part "押しスイッチ" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#3b3d42"
+  made by injection_mold
+  // 手前端は 21.7 - 10.1 = 11.6 (図面の全奥行21.7)。高さ方向の形は採寸
+  sketch seat_plan on xy { seat = rect(9, 5.0, center: [0, -9.1], corner: [0.6, 0.6, 0, 0]) }
+  seat = extrude(seat_plan, 1.9)
+  sketch body_plan on seat.top { body = rect(7.2, 4.0, center: [0, -9.1]) }
+  body = extrude(body_plan, 2.8)
+  sketch rivet_plan on body.top { rivets = repeat(circle(d: 1.4), at: [[-2.2, -10.2], [2.2, -10.2]]) }
+  rivets = extrude(rivet_plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "ランド (1列)" {
+  material "Solder" (density: 0.0085 g/mm3)
+  color "#c9ccce"
+  made by "etch"
+  param y: length = 0 in -18..18 "列の位置"
+  // rough: 外径 1.9 は図から採寸。厚さ 0.05 は推定
+  sketch plan on xy { l = repeat(circle(d: 1.9) - circle(d: 1), at: row(from: [-30.48, y], to: [30.48, y], count: 25)) }
+  lands = extrude(plan, 0.05, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

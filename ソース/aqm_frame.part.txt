@@ -1,0 +1,17 @@
+partdown 2
+part "バックライトの枠" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#dfe3e4"
+  made by injection_mold
+  // 原点は枠の中心、裏の面。43.6×25.47、厚さ6.0 (図面の最大値)。端子側が −Y
+  // 位置決めの突起 2-φ1.5 高さ1.5、端子側の端から3.0 (図面)。隅の柱の形は図から採寸
+  sketch plan on xy { b = rect(43.6, 25.47) }
+  body = extrude(plan, 6)
+  sketch pocket_plan on xy(6) { p = rect(41.4, 23.27) + rect(33, 40) }
+  pocket = cut(pocket_plan, depth: 3)
+  sketch notch_plan on xy(3) { n = rect(24, 1.3, center: [0, -12.2]) }
+  notch = cut(notch_plan, depth: 3)
+  sketch peg_plan on xy { p = repeat(circle(d: 1.5), at: [[-21.05, -9.735], [21.05, -9.735]]) }
+  pegs = extrude(peg_plan, 1.5, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

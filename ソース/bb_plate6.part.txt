@@ -1,0 +1,10 @@
+partdown 2
+part "接点の板" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp
+  // 厚さ 0.3 と大きさは推定
+  sketch plan on xy { p = rect(6, 6, corner: 1) }
+  plate = extrude(plan, 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

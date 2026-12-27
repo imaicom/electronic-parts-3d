@@ -1,0 +1,10 @@
+partdown 2
+part "SDカードスロット" {
+  material "304 stainless"
+  color "#c9ccd0"
+  made by stamp
+  // 裏面図から左右を反転して採寸。高さは図面の部品の最大 2.20 とした
+  sketch plan on xy(-2.2) { s = polygon([[-7, 15.2], [-12, 15.2], [-14.5, 16.6], [-23.5, 16.6], [-23.5, -9.2], [-7, -9.2]]) }
+  shell = extrude(plan, 2.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

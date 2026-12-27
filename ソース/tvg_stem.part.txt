@@ -1,0 +1,15 @@
+partdown 2
+part "軸" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#17181a"
+  made by injection_mold
+  // 台 φ6.7、首1.2、頭 3.8角×1.8、下の面から先まで7.5 (図面の表)。台の高さ1.0 は引き算、首の径は採寸
+  sketch dome_plan on xy(1.6) { d = circle(d: 6.7) }
+  dome = extrude(dome_plan, 2.9)
+  rim = fillet(edges(dome.end), 0.4)
+  sketch neck_plan on xy(4.5) { k = rect(2.8, 2.8) }
+  neck = extrude(neck_plan, 1.2)
+  sketch top_plan on xy(5.7) { t = rect(3.8, 3.8, corner: 0.2) }
+  top = extrude(top_plan, 1.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

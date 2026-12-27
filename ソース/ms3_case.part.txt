@@ -1,0 +1,17 @@
+partdown 2
+part "ケース" {
+  material "DAP" (density: 0.0017 g/mm3)
+  color "#c5221f"
+  made by injection_mold
+  // 原点は中央の端子、基板面。8.13 が X、5.08 が Y (図面)
+  sketch plan on xy { outline = rect(8.13, 5.08, corner: 0.2) }
+  block = extrude(plan, 8.19)
+  // 金属の枠が入る段 (板厚0.3は推定、幅7.2と下端1.7は採寸)
+  sketch front_plan on xz(2.54) { f = polygon([[-3.6, 8.2], [-3.6, 3], [-2.2, 1.7], [2.2, 1.7], [3.6, 3], [3.6, 8.2]]) - rect(4, 1.1, center: [0, 3.35]) }
+  front_step = cut(front_plan, depth: 0.3)
+  sketch back_plan on xz(-2.24) { f = polygon([[-3.6, 8.2], [-3.6, 3], [-2.2, 1.7], [2.2, 1.7], [3.6, 3], [3.6, 8.2]]) - rect(4, 1.1, center: [0, 3.35]) }
+  back_step = cut(back_plan, depth: 0.3)
+  sketch top_plan on xy(8.19) { t = rect(7.2, 6) }
+  top_step = cut(top_plan, depth: 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

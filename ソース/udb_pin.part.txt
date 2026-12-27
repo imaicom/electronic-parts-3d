@@ -1,0 +1,12 @@
+partdown 2
+part "足" {
+  material "C2680" (density: 0.0085 g/mm3)
+  color "#d6d3c8"
+  made by draw
+  // φ0.6、間隔 7.6、下へ 6.0 と 4.5。長い方が + (図面)
+  sketch long_plan on xy(2.6) { p = circle(d: 0.6, center: [3.8, 0]) }
+  plus = extrude(long_plan, 8.6, down: true)
+  sketch short_plan on xy(2.6) { p = circle(d: 0.6, center: [-3.8, 0]) }
+  minus = extrude(short_plan, 7.1, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

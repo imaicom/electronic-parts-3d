@@ -1,0 +1,7 @@
+partdown 2
+assembly "ピンソケット 1x42 分割ロング" {
+  param poles: count = 42 in 2..42 "列の数"
+  use housing = part("fhu1x42_body.part", poles: poles)
+  use pins0 = part("fhu1x42_pin.part", copies: poles)
+  joint seats0 = fixed(housing.pins0, pins0.o, same_way: true)
+}
