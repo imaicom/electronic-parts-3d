@@ -10,6 +10,8 @@
 
 ![部品を並べた図](画像/hero.jpg)
 
+**使い方**: 緑の「Code」ボタン →「Download ZIP」で全部まとめて手に入ります。1点だけなら `STEP/` か `STL/` のファイルを開いてダウンロードしてください。`カタログ.html` は、ダウンロードしてからブラウザで開くと、画像つきで寸法・注意・出典を見られます。
+
 > Free 3D models (STEP / STL) of 216 electronic parts, drawn from public datasheets. Unofficial. Not yet checked against real parts. CC BY 4.0.
 
 | 秋月コード | 型番 | 名称 | 等級 | ファイル名 |
