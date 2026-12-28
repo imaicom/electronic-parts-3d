@@ -4,6 +4,8 @@
 
 版 1.14.0 / 2026-12-28 / 単位 mm
 
+**合計 303 種 (うち M5Stack 公式データ 64 種)** の3Dデータです。
+
 秋月電子通商で買える電子部品を中心にした 239 種 (秋月コード 244 件、形状ファイル 264 種) を、公開されているデータシートやカタログの数字から起こした3Dモデルです。角度センサー RDC50 の4種は秋月での取り扱いを確認できておらず、メーカーカタログから作りました。
 **実物ではまだ測っていません。** 基板・ケース・治具を作る前に、使う部品を測り、詳しい人に確認してもらってください。
 秋月電子通商および各メーカーとは関係のない、個人が作った非公式のモデルです。
@@ -14,9 +16,9 @@
 
 **使い方**: 緑の「Code」ボタン →「Download ZIP」で全部まとめて手に入ります。1点だけなら `STEP/` か `STL/` のファイルを開いてダウンロードしてください。`カタログ.html` は、ダウンロードしてからブラウザで開くと、画像つきで寸法・注意・出典を見られます。
 
-**M5Stack の製品**は、公式が公開しているデータ (MIT) から外形を取り出し、製品写真に合わせて色と画面などを足して、[`M5Stack/`](M5Stack/) に64種入れました。上の数には含めていません。
+**M5Stack の製品**は、公式が公開しているデータ (MIT) から外形を取り出し、製品写真に合わせて色と画面などを足して、[`M5Stack/`](M5Stack/) に64種入れました。こちらは STL と、色付きの 3MF です。
 
-> Free 3D models (STEP / STL) of 239 electronic parts, drawn from public datasheets. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` folder is taken from the official M5Stack repository and stays under the MIT License.
+> Free 3D models of 303 electronic parts and boards: 239 (STEP / STL) drawn from public datasheets, and 64 M5Stack products (STL / 3MF) based on official data. Unofficial. Not yet checked against real parts. CC BY 4.0. The `M5Stack/` folder is taken from the official M5Stack repository and stays under the MIT License.
 
 | 秋月コード | 型番 | 名称 | 等級 | ファイル名 |
 |---|---|---|---|---|
