@@ -6,3 +6,4 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 
 Exception: the M5Stack/ folder is taken from https://github.com/m5stack/M5_Hardware and is licensed under
 the MIT License, Copyright (c) 2021 M5Stack. See M5Stack/LICENSE.
+The same applies to the files made from it for the catalog: catalog/mesh/m5_* and catalog/thumb/m5_*.

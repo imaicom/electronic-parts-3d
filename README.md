@@ -381,7 +381,7 @@ Corrections are welcome. Please open an issue or a pull request.
 Provided "as is", without warranty of any kind. Use at your own risk.
 
 ## ライセンス
-`M5Stack/` フォルダは [MIT ライセンス](M5Stack/LICENSE) (Copyright (c) 2021 M5Stack) です。それ以外は次のとおりです。
+`M5Stack/` フォルダは [MIT ライセンス](M5Stack/LICENSE) (Copyright (c) 2021 M5Stack) です。カタログ用に作った表示データと縮小画像 (`catalog/mesh/m5_*`、`catalog/thumb/m5_*`) も同じです。それ以外は次のとおりです。
 
 [クリエイティブ・コモンズ 表示 4.0 国際 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ja)。商用利用、改変、再配布ができます。
 
