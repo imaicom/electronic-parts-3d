@@ -35,7 +35,7 @@ async function load(){
   if(M){gl.deleteBuffer(M.a);gl.deleteBuffer(M.b);gl.deleteVertexArray(vaoM)}
   vaoM=gl.createVertexArray();gl.bindVertexArray(vaoM);const A=gl.createBuffer(),B=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,A);gl.bufferData(gl.ARRAY_BUFFER,S,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.UNSIGNED_SHORT,true,12,0);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.BYTE,true,12,8);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,B);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,J,gl.STATIC_DRAW);gl.bindVertexArray(null);
   const lin=h=>[1,3,5].map(i=>Math.pow(parseInt(h.slice(i,i+2),16)/255,2.2));
-  M={a:A,b:B,H,hi:D.f[cur].hi,g:H.g.map(g=>({c:lin(g[0]),m:metal.has(g[0])?1:0,a:clear.has(g[0])?.38:1,o:g[1],n:g[2]})).sort((a,b)=>b.a-a.a)};
+  M={a:A,b:B,H,hi:D.f[cur].hi,dm:D.f[cur].dm,g:H.g.map(g=>({c:lin(g[0]),m:metal.has(g[0])?1:0,a:clear.has(g[0])?.38:1,o:g[1],n:g[2]})).sort((a,b)=>b.a-a.a)};
   $('#msg').textContent='';mode(true);view()}catch(e){if(my===tk)fail('3Dを読み込めませんでした。写真を表示しています。通信を確かめて、ページを開き直してください。')}
 }
 const lab=[0,1,2].map(()=>{const e=document.createElement('div');e.className='d';e.hidden=true;box.append(e);return e});
@@ -53,7 +53,7 @@ function paint(){if(!M||cv.style.visibility==='hidden')return;const w=box.client
   for(const g of M.g){gl.uniform3fv(u.col,g.c);gl.uniform1f(u.met,g.m);gl.uniform1f(u.al,g.a);gl.depthMask(g.a===1);gl.drawElements(gl.TRIANGLES,g.n,gl.UNSIGNED_INT,g.o*4)}gl.depthMask(true);
   const sx=C.d[0]>0,sy=C.d[1]>0,z=el>0?lo[2]:hi[2],fx=sx?hi[0]:lo[0],fy=sy?hi[1]:lo[1],bx=C.X[0]>0?hi[0]:lo[0],by=C.X[1]>0?hi[1]:lo[1];
   const Q=[[[C.c[0],fy,z],hi[0]-lo[0],'横'],[[fx,C.c[1],z],hi[1]-lo[1],'奥行'],[[bx,by,C.c[2]],hi[2]-lo[2],'高さ']];const pos=[];
-  Q.forEach(([p,v,t],i)=>{const e=lab[i];if(!showD){e.hidden=true;return}const a=[0,1,3].map(k=>C.m[k]*p[0]+C.m[4+k]*p[1]+C.m[8+k]*p[2]+C.m[12+k]);let x=(a[0]/a[2]*.5+.5)*w,y=(.5-a[1]/a[2]*.5)*h;e.hidden=false;e.textContent=t+' '+(v>=100?v.toFixed(0):v.toFixed(1));const W=e.offsetWidth,Hh=e.offsetHeight;
+  Q.forEach(([p,v,t],i)=>{if(M.dm)v=M.dm[i];const e=lab[i];if(!showD){e.hidden=true;return}const a=[0,1,3].map(k=>C.m[k]*p[0]+C.m[4+k]*p[1]+C.m[8+k]*p[2]+C.m[12+k]);let x=(a[0]/a[2]*.5+.5)*w,y=(.5-a[1]/a[2]*.5)*h;e.hidden=false;e.textContent=t+' '+(v>=100?v.toFixed(0):v.toFixed(1));const W=e.offsetWidth,Hh=e.offsetHeight;
     if(i===2)x+=W/2+8;else y+=Hh/2+8;x=Math.min(w-W/2-4,Math.max(W/2+4,x));y=Math.min(h-Hh/2-4,Math.max(Hh/2+4,y));for(const o of pos)if(Math.abs(o.x-x)<(o.W+W)/2+3&&Math.abs(o.y-y)<Hh+3)y=o.y+(y<o.y||o.y+Hh*2>h?-1:1)*(Hh+4);pos.push({x,y,W});e.style.transform=`translate(${x-W/2}px,${y-Hh/2}px)`})}
 function mode(d){cv.style.visibility=d?'':'hidden';img.style.display=d?'none':'';$('#t3').setAttribute('aria-pressed',d);$('#tp').setAttribute('aria-pressed',!d);if(!d)lab.forEach(e=>e.hidden=true);view()}
 $('#t3').onclick=()=>M?mode(true):load();$('#tp').onclick=()=>mode(false);$('#td').onclick=e=>{showD=!showD;e.target.setAttribute('aria-pressed',showD);view()};

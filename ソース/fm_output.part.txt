@@ -1,0 +1,20 @@
+partdown 2
+part "出力軸 21歯" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#f1f3f5"
+  made by injection_mold
+  param d: length = 4.86 in 4.8..4.9 "外径 (図面 φ4.86)"
+  param teeth: count = 21 in 21..21 "歯数 (図面 21T)"
+  // rough: 歯の深さ (0.35) と山の形は推定。図面は外径と歯数だけ
+  let r = d / 2
+  let half = 360 deg / teeth / 2
+  sketch gear_plan on xy(11) {
+    core = circle(r: r - 0.3)
+    tooth = polygon([[r - 0.4, -0.3], [r - 0.33, -0.3], [r, -0.08], [r, 0.08], [r - 0.33, 0.3], [r - 0.4, 0.3]])
+    outline = core + spin(tooth, count: teeth)
+  }
+  spline = extrude(gear_plan, 3)
+  // rough: ねじ穴の径と深さは図から採寸と推定
+  screw = hole(spline.end, at: [0, 0], d: 1.9, depth: 2.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

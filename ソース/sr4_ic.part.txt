@@ -1,0 +1,10 @@
+partdown 2
+part "IC" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#232427"
+  made by injection_mold
+  // rough: 位置は裏面の写真からの採寸
+  sketch p0 on xy(-1.6) { r = repeat(rect(8.65, 3.9), at: [[0, 0.4], [18.1, -0.4]]) + rect(3.9, 8.65, center: [-18.3, 0.3]) }
+  b0 = extrude(p0, 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

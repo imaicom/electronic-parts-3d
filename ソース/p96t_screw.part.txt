@@ -1,0 +1,12 @@
+partdown 2
+part "端子のねじ" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9cccf"
+  made by turn
+  // M2.6 (図面)。頭はプラスの溝だけの簡略形
+  sketch plan on xy(6) { s = repeat(circle(d: 3.8), at: [[0, 0], [5.08, 0]]) }
+  screw = extrude(plan, 3.2)
+  sketch cross_plan on xy(9.2) { c = rect(3, 0.6, center: [0, 0]) + rect(0.6, 3, center: [0, 0]) + rect(3, 0.6, center: [5.08, 0]) + rect(0.6, 3, center: [5.08, 0]) }
+  cross = cut(cross_plan, depth: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

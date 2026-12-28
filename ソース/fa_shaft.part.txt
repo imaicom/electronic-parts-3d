@@ -1,0 +1,11 @@
+partdown 2
+part "軸" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by turn
+  // φ2.0、全長 38.0、取付面から先まで 9.5 (図面)
+  sketch shaft_plan on xy(-28.5) { s = circle(d: 2, center: [0, 0]) }
+  shaft = extrude(shaft_plan, 38)
+  tip = chamfer(edges(shaft.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

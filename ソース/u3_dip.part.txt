@@ -1,0 +1,14 @@
+partdown 2
+part "マイコン ATmega328P (DIP)" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#232427"
+  made by injection_mold
+  // rough: DIP-28 の一般的な大きさ 34.7×7.1×3.3。位置は写真からの採寸
+  sketch body_plan on xy(6.2) { s = rect(7.1, 34.7, center: [10.33, 12.21]) }
+  body = extrude(body_plan, 3.3)
+  sketch notch_plan on xy(9.5) { s = circle(d: 2.6, center: [10.33, 29.56]) }
+  notch = cut(notch_plan, depth: 0.6)
+  sketch dots_plan on xy(9.5) { s = circle(d: 2.6, center: [10.33, 2.71]) + circle(d: 2.6, center: [10.33, 22.71]) }
+  dots = cut(dots_plan, depth: 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

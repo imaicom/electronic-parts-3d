@@ -1,0 +1,11 @@
+partdown 2
+part "モーターの缶" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#b9bec4"
+  made by stamp
+  // 厚さ 15.00 (図面)。原点はモーターの前の面。130 サイズ
+  // rough: 幅 20.1 は FA-130 と同じとした。缶と樹脂の境は推定
+  sketch can_plan on xy(-19.6) { s = (circle(d: 20.1) & rect(22, 15)) }
+  can = extrude(can_plan, 19.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

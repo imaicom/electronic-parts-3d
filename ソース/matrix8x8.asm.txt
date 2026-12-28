@@ -1,0 +1,8 @@
+partdown 2
+assembly "8×8 ドットマトリクスLED OSL641501" {
+  use body = part("mx8_body.part")
+  use dot = part("mx8_dot.part")
+  use pin = part("mx8_pin.part")
+  joint j1 = fixed(body.o, dot.o, same_way: true)
+  joint j2 = fixed(body.o, pin.o, same_way: true)
+}

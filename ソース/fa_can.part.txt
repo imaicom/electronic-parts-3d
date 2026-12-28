@@ -1,0 +1,16 @@
+partdown 2
+part "モーターの缶" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#b9bec4"
+  made by stamp
+  // 原点は軸の中心と、取付面 (前の面)。軸が +Z。φ20.1、平らな面の間 15.0、全長 24.8 (後ろの樹脂 5.2 を含む)、前の軸受け φ6.0 高さ 1.7 (図面)
+  // rough: 印と、かしめは省略。中身は省略して詰めた形
+  sketch can_plan on xy(-19.6) { s = (circle(d: 20.1) & rect(22, 15)) }
+  can = extrude(can_plan, 19.6)
+  rim = fillet(edges(can.end), 0.8)
+  sketch boss_plan on xy(0) { s = circle(d: 6, center: [0, 0]) }
+  boss = extrude(boss_plan, 1.7)
+  sketch bore_plan on xy(1.7) { s = circle(d: 2.1, center: [0, 0]) }
+  bore = cut(bore_plan, depth: 21.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

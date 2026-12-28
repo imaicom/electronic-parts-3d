@@ -1,0 +1,14 @@
+partdown 2
+part "羽根" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#26272a"
+  made by injection_mold
+  // 5枚 (資料の表)。rough: 曲がりは見た目に合わせた形
+  sketch b_plan on yz(5) { s = polygon([[-3.942, 9.369], [-1.918, 7.952], [0.322, 5.915], [2.335, 3.601], [3.63, 2.206], [2.97, 1.594], [1.665, 2.999], [-0.322, 5.285], [-2.482, 7.248], [-4.458, 8.631]]) }
+  b = extrude(b_plan, 10)
+  sketch i_plan on xy(12) { s = circle(d: 16.5, center: [0, 0]) }
+  i = cut(i_plan, depth: 12)
+  sketch e_plan on xy(12) { s = circle(d: 40, center: [0, 0]) - circle(d: 27.8, center: [0, 0]) }
+  e = cut(e_plan, depth: 12)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

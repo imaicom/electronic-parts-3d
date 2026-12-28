@@ -1,0 +1,15 @@
+partdown 2
+part "後ろの樹脂" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#e8e2c4"
+  made by injection_mold
+  // 後ろの凸 φ8.5 (図面)
+  // rough: 凸の高さ 1.8 と溝は採寸
+  sketch cap_plan on xy(-30.5) { s = circle(d: 24, center: [0, 0]) - rect(3.1, 0.5, center: [0, 9.1]) - rect(3.1, 0.5, center: [0, -9.1]) }
+  cap = extrude(cap_plan, 1.9)
+  sketch bump_plan on xy(-32.3) { s = circle(d: 8.5, center: [0, 0]) }
+  bump = extrude(bump_plan, 1.8)
+  sketch bore_plan on xy(-28.6) { s = circle(d: 2.1, center: [0, 0]) }
+  bore = cut(bore_plan, depth: 3.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

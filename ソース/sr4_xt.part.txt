@@ -1,0 +1,11 @@
+partdown 2
+part "水晶" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cdc9b8"
+  made by stamp
+  // rough: HC-49/S の一般的な大きさ 11.05×4.65、高さ 3.5
+  sketch body_plan on xy(1.6) { s = rect(6.4, 4.65, center: [0, 7.3]) + circle(d: 4.65, center: [-3.2, 7.3]) + circle(d: 4.65, center: [3.2, 7.3]) }
+  body = extrude(body_plan, 3.5)
+  rim = fillet(edges(body.end), 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

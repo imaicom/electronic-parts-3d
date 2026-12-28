@@ -1,0 +1,15 @@
+partdown 2
+part "タイヤ" {
+  material "Silicone" (density: 0.0011 g/mm3)
+  color "#1c1d1f"
+  made by injection_mold
+  // φ60、幅 8 (商品ページと資料)
+  // rough: 内側の溝と、細かい歯の数 90 は写真に合わせた値
+  sketch a_plan on xy(0) { s = circle(d: 59, center: [0, 0]) + spin(polygon([[29.4, -0.45], [30, -0.45], [30, 0.45], [29.4, 0.45]]), count: 90) - circle(d: 50.6, center: [0, 0]) }
+  a = extrude(a_plan, 1.5)
+  sketch b_plan on xy(1.5) { s = circle(d: 59, center: [0, 0]) + spin(polygon([[29.4, -0.45], [30, -0.45], [30, 0.45], [29.4, 0.45]]), count: 90) - circle(d: 56, center: [0, 0]) }
+  b = extrude(b_plan, 5)
+  sketch c_plan on xy(6.5) { s = circle(d: 59, center: [0, 0]) + spin(polygon([[29.4, -0.45], [30, -0.45], [30, 0.45], [29.4, 0.45]]), count: 90) - circle(d: 50.6, center: [0, 0]) }
+  c = extrude(c_plan, 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

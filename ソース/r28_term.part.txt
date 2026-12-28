@@ -1,0 +1,13 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#c9a24a"
+  made by stamp
+  // 厚さ 0.3、外側の間 18.5 (図面)
+  // rough: 幅 3 と長さ 4.6 は採寸
+  sketch t0_plan on xz(-8.95) { s = rect(3, 6.4, center: [0, -31.8]) - circle(d: 1.3, center: [0, -33.6]) }
+  t0 = extrude(t0_plan, 0.3, down: true)
+  sketch t1_plan on xz(9.25) { s = rect(3, 6.4, center: [0, -31.8]) - circle(d: 1.3, center: [0, -33.6]) }
+  t1 = extrude(t1_plan, 0.3, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

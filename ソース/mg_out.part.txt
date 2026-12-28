@@ -1,0 +1,13 @@
+partdown 2
+part "出力軸 25歯" {
+  material "6061 aluminum"
+  color "#d8d9da"
+  made by cnc_mill
+  // 底から先まで 42.7 (表)
+  // rough: 歯数 25、外径 5.9、ねじ穴 M3 相当は、この形のサーボで一般的な値
+  sketch spline_plan on xy(11.4) { s = circle(r: 2.65) + spin(polygon([[2.5, -0.34], [2.62, -0.34], [2.95, -0.1], [2.95, 0.1], [2.62, 0.34], [2.5, 0.34]]), count: 25) }
+  spline = extrude(spline_plan, 4.5)
+  sketch hole_plan on xy(15.9) { s = circle(d: 2.5, center: [0, 0]) }
+  hole = cut(hole_plan, depth: 4.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

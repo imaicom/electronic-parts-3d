@@ -1,0 +1,12 @@
+partdown 2
+part "L形のピン" {
+  material "360 brass"
+  color "#d8d9da"
+  made by stamp then bend
+  // □0.64、2.54 間隔。rough: 先へ出る長さ 6 は推定
+  sketch v_plan on xy(-1.59) { s = repeat(rect(0.64, 0.64), at: [[-3.81, -8.6], [-1.27, -8.6], [1.27, -8.6], [3.81, -8.6]]) }
+  v = extrude(v_plan, 4.69)
+  sketch h_plan on xz(18.65) { s = repeat(rect(0.64, 0.64), at: [[-3.81, -1.27], [-1.27, -1.27], [1.27, -1.27], [3.81, -1.27]]) }
+  h = extrude(h_plan, 10.37, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

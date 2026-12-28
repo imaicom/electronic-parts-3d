@@ -1,0 +1,11 @@
+partdown 2
+part "基板" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#1d56a5"
+  made by route then drill
+  // 原点は基板の中心、裏の面。45.2×20.4、取付穴 4×φ1.8 が 42.4×17.4、振動子の足の間 26 と 10、水晶の足の間 5.08、ピンの間 2.54 (図面)。
+  // rough: 厚さ 1.6、足の穴の径、ピンと水晶の足の Y は採寸か推定
+  sketch plan on xy { b = rect(45.2, 20.4, center: [0, 0]) - repeat(circle(d: 1.8), at: [[-21.2, -8.7], [-21.2, 8.7], [21.2, -8.7], [21.2, 8.7]]) - repeat(circle(d: 1), at: [[-3.81, -8.6], [-1.27, -8.6], [1.27, -8.6], [3.81, -8.6]]) - repeat(circle(d: 1.2), at: [[-13, -5], [-13, 5], [13, -5], [13, 5]]) - repeat(circle(d: 0.8), at: [[-2.54, 7.3], [2.54, 7.3]]) }
+  board = extrude(plan, 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

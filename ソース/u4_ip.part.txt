@@ -1,0 +1,10 @@
+partdown 2
+part "ICSP ピンヘッダのピン" {
+  material "360 brass"
+  color "#d9b44a"
+  made by stamp
+  // □0.64。rough: 長さは一般的な値
+  sketch p0 on xy(-1.5) { r = repeat(rect(0.64, 0.64), at: [[-3.81, 29.34], [-1.27, 29.34], [1.27, 29.34], [-3.81, 31.88], [-1.27, 31.88], [1.27, 31.88]]) }
+  b0 = extrude(p0, 11)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

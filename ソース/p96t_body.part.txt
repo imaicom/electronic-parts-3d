@@ -1,0 +1,19 @@
+partdown 2
+part "端子台 2P" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#4f9a4a"
+  made by injection_mold
+  // 原点は端の足の中心、基板に当たる面。奥行7.6、高さ10.0、足の後ろ4.2、ピッチ5.08 (TB111 の図面)。電線の口が −Y
+  // rough: 斜面、口、ねじ穴、溝は図からの採寸。両脇のかみ合わせの突起は省略
+  sketch side_plan on yz(2.54) { s = polygon([[-3.4, 0], [-3.4, 6.5], [-2.5, 10], [2.7, 10], [4.2, 7.6], [4.2, 0]]) }
+  body = extrude(side_plan, 10.16, both: true)
+  sketch mouth_plan on xz(3.4) { m = rect(4, 5.1, center: [0, 3.35]) + rect(4, 5.1, center: [5.08, 3.35]) }
+  mouth = cut(mouth_plan, depth: 5.2)
+  sketch leg_plan on xy(1) { l = repeat(circle(d: 1.1), at: [[0, 0], [5.08, 0]]) }
+  leg_hole = cut(leg_plan, depth: 2)
+  sketch screw_plan on xy(10) { h = repeat(circle(d: 4), at: [[0, 0], [5.08, 0]]) }
+  screw_hole = cut(screw_plan, depth: 5)
+  sketch test_plan on xy(10) { g = repeat(circle(d: 1), at: [[0, 2.1], [5.08, 2.1]]) }
+  test_hole = cut(test_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

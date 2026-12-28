@@ -1,0 +1,28 @@
+partdown 2
+assembly "マイコンボード XIAO ESP32S3" {
+  use pcb = part("xi_pcb.part")
+  use lands = part("xs_lands.part")
+  use can = part("xs_can.part")
+  use lbl = part("xs_lbl.part")
+  use met = part("xs_met.part")
+  use wh = part("xs_wh.part")
+  use knob = part("xs_knob.part")
+  use gold = part("xs_gold.part")
+  use r = part("xs_r.part")
+  use re = part("xs_re.part")
+  use ufl = part("xs_ufl.part")
+  joint j1 = fixed(pcb.o, lands.o, same_way: true)
+  joint j2 = fixed(pcb.o, can.o, same_way: true)
+  joint j3 = fixed(pcb.o, lbl.o, same_way: true)
+  joint j4 = fixed(pcb.o, met.o, same_way: true)
+  joint j5 = fixed(pcb.o, wh.o, same_way: true)
+  joint j6 = fixed(pcb.o, knob.o, same_way: true)
+  joint j7 = fixed(pcb.o, gold.o, same_way: true)
+  joint j8 = fixed(pcb.o, r.o, same_way: true)
+  joint j9 = fixed(pcb.o, re.o, same_way: true)
+  joint j10 = fixed(pcb.o, ufl.o, same_way: true)
+  // USBコネクターは、取付穴の間隔 (8.64 / 4.18 / 5.78) が同じ 5077CR のモデルを借りた。実物の型番は未確認
+  use usb = assembly("usbc5077.asm")
+  frame at_usb = place(origin: [0, -11.99, 1], z: [0, 0, 1], x: [1, 0, 0])
+  joint put_usb = fixed(at_usb, usb.shell.o, same_way: true)
+}

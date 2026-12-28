@@ -1,0 +1,12 @@
+partdown 2
+part "miniB の端子" {
+  material "360 brass"
+  color "#d6b054"
+  made by stamp
+  // rough: 表面実装の足は写真からの採寸
+  sketch tails_plan on xy(0) { s = rect(0.4, 0.95, center: [-1.6, 10.325]) + rect(0.4, 0.95, center: [-0.8, 10.325]) + rect(0.4, 0.95, center: [0, 10.325]) + rect(0.4, 0.95, center: [0.8, 10.325]) + rect(0.4, 0.95, center: [1.6, 10.325]) }
+  tails = extrude(tails_plan, 0.2)
+  sketch con_plan on xy(1.35) { s = rect(0.4, 5, center: [-1.6, 4.2]) + rect(0.4, 5, center: [-0.8, 4.2]) + rect(0.4, 5, center: [0, 4.2]) + rect(0.4, 5, center: [0.8, 4.2]) + rect(0.4, 5, center: [1.6, 4.2]) }
+  con = extrude(con_plan, 0.15, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

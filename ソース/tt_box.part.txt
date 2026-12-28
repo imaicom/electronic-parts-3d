@@ -1,0 +1,30 @@
+partdown 2
+part "ギヤボックス" {
+  material "ABS"
+  color "#e8c400"
+  made by injection_mold
+  // 原点は出力軸の中心と、軸の出る面。軸が +Z、モーターが +Y。幅 22.40、厚さ 18.75、耳の端から 41.87 / 53.19 (図面)
+  // 位置決めの突起 φ3.98 高さ 1.97、軸の根元 φ7.16 高さ 0.22、耳 幅 5.00・厚さ 2.80・穴 φ3.04 (図面)
+  // rough: 取付穴の径 3.0、角の丸み 4.3、モーターを抱える枠の厚さ 17.4 は図から採寸。爪と押さえの帯は省略。中の歯車は省略して詰めた形
+  sketch body_plan on xy(-18.75) { s = rect(22.4, 32.67, center: [0, 9.315]) + rect(13.8, 5.3, center: [0, -8.67]) + circle(d: 8.6, center: [-6.9, -7.02]) + circle(d: 8.6, center: [6.9, -7.02]) }
+  body = extrude(body_plan, 18.75)
+  sketch seam_plan on xy(-10.05) { s = rect(30, 37.2, center: [0, 7]) - (rect(21.9, 32.67, center: [0, 9.315]) + rect(13.8, 5.05, center: [0, -8.545]) + circle(d: 8.1, center: [-6.9, -7.02]) + circle(d: 8.1, center: [6.9, -7.02])) }
+  seam = cut(seam_plan, depth: 0.2)
+  sketch hold_plan on xy(-18.75) { s = rect(22.4, 11.82, center: [0, 31.06]) }
+  hold = extrude(hold_plan, 17.4)
+  sketch pocket_plan on xz(-25.7) { s = circle(d: 20.1, center: [0, -10]) & rect(22, 15, center: [0, -10]) }
+  pocket = cut(pocket_plan, depth: 12)
+  sketch ear_plan on xy(-11.55) { s = rect(5, 5.9, center: [0, -13.27]) - circle(d: 3.04, center: [0, -13.81]) }
+  ear = extrude(ear_plan, 2.8)
+  sketch peg_plan on xy(0) { s = circle(d: 3.98, center: [0, 11]) }
+  peg = extrude(peg_plan, 1.97)
+  peg_r = fillet(edges(peg.end), 0.5)
+  sketch collar_plan on xy(0) { s = circle(d: 7.16, center: [0, 0]) }
+  collar = extrude(collar_plan, 0.22)
+  sketch mount_plan on xy(0) { s = circle(d: 3, center: [-8.77, 20.01]) + circle(d: 3, center: [8.77, 20.01]) }
+  mount = cut(mount_plan, depth: 18.75)
+  sketch screw_plan on xy(0) { s = circle(d: 2.6, center: [-6.12, 22.75]) + circle(d: 2.6, center: [6.12, 22.75]) }
+  screw = cut(screw_plan, depth: 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame m = place(origin: [0, 25.701, -10], z: [0, -1, 0], x: [1, 0, 0])
+}

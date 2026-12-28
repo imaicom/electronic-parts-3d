@@ -1,0 +1,10 @@
+partdown 2
+part "モーターの軸" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by turn
+  // φ2.00、出 0.80 (図面)
+  sketch p_plan on xy(-27.8) { s = circle(d: 2, center: [0, 0]) }
+  p = extrude(p_plan, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "モーターの缶" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c6c4bc"
+  made by stamp
+  // φ12、平らな面の間 10、前の面から後ろまで 24.2 (図面)
+  // rough: 後ろの樹脂との境は図からの採寸。中身は省略して詰めた形
+  sketch c_plan on xy(-23.1) { s = circle(d: 12, center: [0, 0]) & rect(10, 13) }
+  c = extrude(c_plan, 14.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

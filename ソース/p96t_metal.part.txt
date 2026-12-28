@@ -1,0 +1,12 @@
+partdown 2
+part "端子の金具" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#cfd1d2"
+  made by stamp then bend
+  // 足 φ0.95、長さ3.8 (図面)。中の金具は口から見える所だけの簡略形
+  sketch cage_plan on xz(2.4) { c = rect(3.6, 4.4, center: [0, 3.2]) - circle(d: 2.7, center: [0, 3.1]) + rect(3.6, 4.4, center: [5.08, 3.2]) - circle(d: 2.7, center: [5.08, 3.1]) }
+  cage = extrude(cage_plan, 3.6, down: true)
+  sketch leg_plan on xy(1.2) { l = repeat(circle(d: 0.95), at: [[0, 0], [5.08, 0]]) }
+  leg = extrude(leg_plan, 5, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

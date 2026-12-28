@@ -1,0 +1,10 @@
+partdown 2
+part "端子" {
+  material "360 brass"
+  color "#c9a24a"
+  made by stamp
+  // rough: 形は写真からの推定。配線用の穴は省略
+  sketch p0 on xy(-24.6) { r = repeat(rect(0.4, 3), at: [[-9.7, 0], [9.7, 0]]) }
+  b0 = extrude(p0, 5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

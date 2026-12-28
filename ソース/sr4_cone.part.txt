@@ -1,0 +1,12 @@
+partdown 2
+part "振動子の底" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#2a2b2e"
+  made by injection_mold
+  // rough: 中の形は省略し、底の面と中央の円すいの代わりの円だけ
+  sketch base_plan on xy(9.6) { s = circle(d: 13, center: [-13, 0]) + circle(d: 13, center: [13, 0]) }
+  base = extrude(base_plan, 0.6)
+  sketch dome_plan on xy(10.2) { s = circle(d: 5, center: [-13, 0]) + circle(d: 5, center: [13, 0]) }
+  dome = extrude(dome_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

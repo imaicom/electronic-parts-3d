@@ -1,0 +1,14 @@
+partdown 2
+assembly "ギヤードモーター MG1012 1:50" {
+  use pl = part("mg10_pl.part")
+  use g = part("mg10_g.part")
+  use can = part("mg10_can.part")
+  use cap = part("mg10_cap.part")
+  use t = part("mg10_t.part")
+  use shaft = part("mg10_s.part")
+  joint j1 = fixed(pl.o, g.o, same_way: true)
+  joint j2 = fixed(pl.o, can.o, same_way: true)
+  joint j3 = fixed(pl.o, cap.o, same_way: true)
+  joint j4 = fixed(pl.o, t.o, same_way: true)
+  joint turn = revolute(pl.o, shaft.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

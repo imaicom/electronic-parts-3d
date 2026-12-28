@@ -1,0 +1,16 @@
+partdown 2
+part "白いシリコーン" {
+  material "Silicone" (density: 0.0011 g/mm3)
+  color "#f1f1ee"
+  made by coat
+  // rough: 上下の厚さは「1.3 未満」、横は「2 未満」(図面)。モデルは 1.0
+  sketch t_plan on xy(6) { s = rect(12, 9, center: [1, 0]) }
+  t = extrude(t_plan, 1)
+  sketch u_plan on xy(0) { s = rect(12, 9, center: [1, 0]) }
+  u = extrude(u_plan, 1, down: true)
+  sketch s_plan on xy(0.3) { s = rect(15.5, 1, center: [14.75, -5]) }
+  s = extrude(s_plan, 5.4)
+  sketch s2_plan on xy(-1) { s = rect(1, 1, center: [6.5, -5]) }
+  s2 = extrude(s2_plan, 8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

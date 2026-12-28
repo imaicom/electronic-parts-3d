@@ -1,0 +1,16 @@
+partdown 2
+part "可動鉄心と押し棒" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#c9ccd0"
+  made by turn
+  // φ4、枠の上の板から先まで 4.2、押し棒 φ1.6 と頭 φ3、全長 29.1 (図面)。通電して押し出した位置
+  // rough: 鉄心の下の端 6.0 と、頭の厚さ 1.0 は図からの採寸
+  sketch core_plan on xy(6) { s = circle(d: 4, center: [0, 0]) }
+  core = extrude(core_plan, 18.2)
+  tip = chamfer(edges(core.end), 0.3)
+  sketch rod_plan on xy(-4.9) { s = circle(d: 1.6, center: [0, 0]) }
+  rod = extrude(rod_plan, 11)
+  sketch head_plan on xy(-4.9) { s = circle(d: 3, center: [0, 0]) }
+  head = extrude(head_plan, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

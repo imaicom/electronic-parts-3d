@@ -1,0 +1,12 @@
+partdown 2
+assembly "ギヤードモーター TTY1048D 1:48" {
+  use box = part("tt_box.part")
+  use can = part("tt_can.part")
+  use cap = part("tt_cap.part")
+  use pin = part("tt_pin.part")
+  use shaft = part("tt_shaft.part")
+  joint j1 = fixed(box.m, can.o, same_way: true)
+  joint j2 = fixed(box.m, cap.o, same_way: true)
+  joint j3 = fixed(box.m, pin.o, same_way: true)
+  joint turn = revolute(box.o, shaft.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

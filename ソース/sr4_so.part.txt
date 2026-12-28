@@ -1,0 +1,12 @@
+partdown 2
+part "はんだ" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#c9ccd0"
+  made by cast
+  // rough: 足のはんだを箱で表した
+  sketch p0 on xy(-0.9) { r = repeat(rect(1.8, 1.8), at: [[-13, -5], [-13, 5], [13, -5], [13, 5]]) }
+  b0 = extrude(p0, 0.88)
+  sketch p1 on xy(-0.7) { r = repeat(rect(1.4, 1.4), at: [[-2.54, 7.3], [2.54, 7.3]]) }
+  b1 = extrude(p1, 0.68)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

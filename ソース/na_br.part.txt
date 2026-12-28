@@ -1,0 +1,10 @@
+partdown 2
+part "コンデンサなど" {
+  material "Ceramic" (density: 0.004 g/mm3)
+  color "#a58a63"
+  made by sinter
+  // rough: 位置は公式の図と写真からの採寸、高さは一般的な部品の寸法
+  sketch p0 on xy(-0.8) { r = repeat(rect(0.8, 1.6), at: [[-4.97, 9.78], [-0.32, 8.11], [5.3, 6.92], [2.7, -1.73], [2.7, -4.81], [5.78, -14.59]]) + rect(1.6, 0.8, center: [-0.22, -17.14]) }
+  b0 = extrude(p0, 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

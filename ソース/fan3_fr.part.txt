@@ -1,0 +1,15 @@
+partdown 2
+part "ファンの枠" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 原点は中央、ラベル側の面。30×30×10.5、取付穴 4×φ3.0 が 24×24 (図面)
+  // rough: 口の径 28.6、角の丸み 2.7、支えの幅 2 と厚さ 1.2、電線の切欠きは図からの採寸と推定
+  sketch b_plan on xy(0) { s = rect(30, 30, corner: 2.7) - circle(d: 28.6, center: [0, 0]) - repeat(circle(d: 3), at: [[-12, -12], [-12, 12], [12, -12], [12, 12]]) }
+  b = extrude(b_plan, 10.5)
+  sketch d_plan on xy(0) { s = circle(d: 17, center: [0, 0]) + spin(rect(7, 2, center: [11.2, 0]), count: 3) }
+  d = extrude(d_plan, 1.2)
+  sketch n_plan on xy(1.6) { s = rect(3, 2.2, center: [-2, -14.4]) }
+  n = cut(n_plan, depth: 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

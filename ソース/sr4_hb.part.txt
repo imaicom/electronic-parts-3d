@@ -1,0 +1,13 @@
+partdown 2
+part "ピンヘッダの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 2.54 間隔 (図面)
+  // rough: 位置と大きさは写真からの採寸
+  sketch b_plan on xy(-2.54) { s = rect(10.16, 2.5, center: [0, -11.4]) }
+  b = extrude(b_plan, 2.54)
+  sketch h_plan on xz(12.65) { s = repeat(rect(0.64, 0.64), at: [[-3.81, -1.27], [-1.27, -1.27], [1.27, -1.27], [3.81, -1.27]]) }
+  h = cut(h_plan, depth: 2.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

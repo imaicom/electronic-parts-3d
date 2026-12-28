@@ -1,0 +1,6 @@
+partdown 2
+assembly "ギヤードモーター FM90" {
+  use case = part("fm_case.part")
+  use output = part("fm_output.part")
+  joint turn = revolute(case.o, output.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

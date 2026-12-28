@@ -1,0 +1,11 @@
+partdown 2
+part "シールド" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cdc9b8"
+  made by stamp
+  // rough: 大きさと位置は公式の写真からの採寸、高さ 1.6 は推定
+  sketch can_plan on xy(1) { s = rect(12.4, 10.5, center: [-0.15, 2.1]) }
+  can = extrude(can_plan, 1.6)
+  rim = fillet(edges(can.end), 0.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

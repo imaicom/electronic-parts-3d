@@ -1,0 +1,17 @@
+partdown 2
+part "樹脂" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 舌 4.60×1.60、後ろの端まで 9.85 (図面)
+  // rough: 舌の高さの位置と、後ろの台の形は採寸
+  sketch tongue_plan on xz(-1.3) { s = rect(4.6, 1.6, center: [0, 2.15]) }
+  tongue = extrude(tongue_plan, 5.8, down: true)
+  sketch back_plan on xz(-7) { s = polygon([[-3.4, 3.45], [-3.4, 2.12], [-2.9, 1.47], [-2.9, 0.45], [2.9, 0.45], [2.9, 1.47], [3.4, 2.12], [3.4, 3.45]]) }
+  back = extrude(back_plan, 2.2, down: true)
+  sketch foot_plan on xy(0) { s = rect(5.8, 2.6, center: [0, 7.9]) }
+  foot = extrude(foot_plan, 0.5)
+  sketch tail_plan on xy(0.05) { s = rect(4.8, 0.75, center: [0, 9.475]) }
+  tail = extrude(tail_plan, 2.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

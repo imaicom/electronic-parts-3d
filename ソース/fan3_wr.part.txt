@@ -1,0 +1,10 @@
+partdown 2
+part "リード線" {
+  material "Silicone" (density: 0.0011 g/mm3)
+  color "#c0392b"
+  made by extrude
+  // rough: 太さ 1.1。長さは根元だけ (商品は 100)
+  sketch w_plan on xz(21) { s = circle(d: 1.1, center: [-1.4, 0.8]) }
+  w = extrude(w_plan, 12.4, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

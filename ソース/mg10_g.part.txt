@@ -1,0 +1,20 @@
+partdown 2
+part "歯車" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#b9bec4"
+  made by cnc_mill
+  // rough: 歯車の数・径・位置は見た目に合わせた形。歯は省略。減速比 50:1 は再現していない
+  sketch a_plan on xy(-3.3) { s = spin(polygon([[0, -0.2], [3.5, -0.14], [3.5, 0.14], [0, 0.2]]), count: 28) - circle(d: 3.05, center: [0, 0]) + (circle(d: 6.3, center: [0, 0]) - circle(d: 3.05, center: [0, 0])) }
+  a = extrude(a_plan, 2.2)
+  sketch b_plan on xy(-5) { s = circle(d: 1.7, center: [0, 4.4]) }
+  b = extrude(b_plan, 4)
+  sketch c_plan on xy(-5) { s = circle(d: 3.1, center: [0, 4.4]) }
+  c = extrude(c_plan, 1.5)
+  sketch d_plan on xy(-8.1) { s = circle(d: 3.6, center: [-2, -2.6]) }
+  d = extrude(d_plan, 1.2)
+  sketch e_plan on xy(-6.9) { s = circle(d: 1.6, center: [-2, -2.6]) }
+  e = extrude(e_plan, 1)
+  sketch f_plan on xy(-7.1) { s = circle(d: 4.8, center: [1.2, 1.5]) }
+  f = extrude(f_plan, 1.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+part "巻き枠" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#2a2b2e"
+  made by injection_mold
+  // rough: 図からの採寸
+  sketch lo_plan on xy(1) { s = rect(9.9, 10.8, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  lo = extrude(lo_plan, 1)
+  sketch hi_plan on xy(17.9) { s = rect(9.9, 10.8, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  hi = extrude(hi_plan, 1)
+  sketch tube_plan on xy(2) { s = circle(d: 4.7, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  tube = extrude(tube_plan, 15.9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

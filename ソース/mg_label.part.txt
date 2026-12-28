@@ -1,0 +1,10 @@
+partdown 2
+part "銘板" {
+  material "Paper" (density: 0.0008 g/mm3)
+  color "#47206b"
+  made by print
+  // rough: 文字は省略
+  sketch l_plan on xy(10.05) { s = rect(10.1, 15.2, center: [-17.65, 0]) }
+  l = extrude(l_plan, 0.15)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

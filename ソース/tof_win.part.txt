@@ -1,0 +1,10 @@
+partdown 2
+part "センサーの窓" {
+  material "PC" (density: 0.0012 g/mm3)
+  color "#6b5a2a"
+  made by injection_mold
+  // rough: 発光と受光の窓。位置は見た目に合わせた
+  sketch w_plan on xy(2.6) { s = circle(d: 0.7, center: [0.12, 1.3]) + circle(d: 1.1, center: [0.12, -0.9]) }
+  w = extrude(w_plan, 0.03)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

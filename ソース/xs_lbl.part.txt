@@ -1,0 +1,10 @@
+partdown 2
+part "白いラベル" {
+  material "Paint" (density: 0.0012 g/mm3)
+  color "#f1f1ee"
+  made by print
+  // rough: 印刷の文字は省略
+  sketch l_plan on xy(2.6) { s = rect(12.2, 10.3, center: [-0.06, 1.78]) }
+  l = extrude(l_plan, 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

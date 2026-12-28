@@ -1,0 +1,22 @@
+partdown 2
+assembly "DCファン 5V 30×30×10mm" {
+  use frame = part("fan3_fr.part")
+  use hub = part("fan3_hub.part")
+  use label = part("fan3_lb.part")
+  use wr = part("fan3_wr.part")
+  use wk = part("fan3_wk.part")
+  use bl0 = part("fan3_bl.part")
+  use bl1 = part("fan3_bl.part")
+  use bl2 = part("fan3_bl.part")
+  use bl3 = part("fan3_bl.part")
+  use bl4 = part("fan3_bl.part")
+  joint j0 = fixed(frame.o, label.o, same_way: true)
+  joint j1 = fixed(frame.o, wr.o, same_way: true)
+  joint j2 = fixed(frame.o, wk.o, same_way: true)
+  joint f0 = fixed(hub.b0, bl0.o, same_way: true)
+  joint f1 = fixed(hub.b1, bl1.o, same_way: true)
+  joint f2 = fixed(hub.b2, bl2.o, same_way: true)
+  joint f3 = fixed(hub.b3, bl3.o, same_way: true)
+  joint f4 = fixed(hub.b4, bl4.o, same_way: true)
+  joint turn = revolute(frame.o, hub.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

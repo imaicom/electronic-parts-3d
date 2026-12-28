@@ -1,0 +1,25 @@
+partdown 2
+part "ホイール" {
+  material "ABS"
+  color "#232427"
+  made by injection_mold
+  // 原点は軸の中心と、サーボ側の面。軸が Z。溝の山 φ56、幅 8、板の取付穴の間隔 12.7 (1/2")、スポークの長穴の幅 2.3 → 1.7 (図面)
+  // rough: 縁 φ50.6 と φ47.3、ハブ φ18.9、取付穴 3.3、中央の穴、山の幅 5.0 は図からの採寸。軸をはめる側の歯は丸穴で代用
+  sketch rim_plan on xy(0) { s = circle(d: 50.6, center: [0, 0]) - circle(d: 47.3, center: [0, 0]) }
+  rim = extrude(rim_plan, 8)
+  sketch ridge_plan on xy(1.5) { s = circle(d: 56, center: [0, 0]) - circle(d: 49, center: [0, 0]) }
+  ridge = extrude(ridge_plan, 5)
+  sketch web_plan on xy(2) { s = circle(d: 18.9, center: [0, 0]) + spin(polygon([[-2.95, 8], [-2.95, 14], [-2.7, 24.2], [2.7, 24.2], [2.95, 14], [2.95, 8]]) - polygon([[-1.15, 12.2], [-0.85, 20.9], [-0.4, 21.6], [0.4, 21.6], [0.85, 20.9], [1.15, 12.2], [0.5, 11.4], [-0.5, 11.4]]), count: 5) }
+  web = extrude(web_plan, 4)
+  sketch hub_plan on xy(0) { s = circle(d: 9, center: [0, 0]) }
+  hub = extrude(hub_plan, 3)
+  sketch sock_plan on xy(3.2) { s = circle(d: 4.9, center: [0, 0]) }
+  sock = cut(sock_plan, depth: 3.2)
+  sketch screw_plan on xy(6) { s = circle(d: 2.4, center: [0, 0]) }
+  screw = cut(screw_plan, depth: 3)
+  sketch head_plan on xy(6) { s = circle(d: 4, center: [0, 0]) }
+  head = cut(head_plan, depth: 0.8)
+  sketch mount_plan on xy(6) { s = circle(d: 3.3, center: [-6.35, 0]) + circle(d: 3.3, center: [6.35, 0]) }
+  mount = cut(mount_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

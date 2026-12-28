@@ -1,0 +1,16 @@
+partdown 2
+part "羽根車の軸" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#26272a"
+  made by injection_mold
+  // rough: φ16.5 は図からの採寸
+  sketch h_plan on xy(1.6) { s = circle(d: 16.5, center: [0, 0]) }
+  h = extrude(h_plan, 8.4)
+  rim = fillet(edges(h.end), 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b0 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0.94, 0.342, 0])
+  frame b1 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [-0.035, 0.999, 0])
+  frame b2 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [-0.961, 0.276, 0])
+  frame b3 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [-0.559, -0.829, 0])
+  frame b4 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0.616, -0.788, 0])
+}

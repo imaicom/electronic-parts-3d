@@ -1,0 +1,10 @@
+partdown 2
+part "金属の部品と足" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#c9ccd0"
+  made by plate
+  // rough: 位置は公式の図と写真からの採寸、高さは一般的な部品の寸法
+  sketch p0 on xy(1) { r = repeat(rect(1.4, 2.3), at: [[6.07, -9.08], [-5.89, -9.08]]) }
+  b0 = extrude(p0, 0.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,32 @@
+partdown 2
+part "サーボ本体" {
+  material "ABS"
+  color "#2b2c2f"
+  made by injection_mold
+  // 原点は出力軸の軸線と、取付フランジの下面の交点。長さ 40.9、幅 20、フランジ 54、底からフランジの下まで 26.8、底から上の面まで 37 (秋月の資料の表)
+  // 取付穴 φ3.90、間隔 10.00×48.60、軸から遠い穴まで 34.35 (資料の図)
+  // rough: フランジの幅 17.8・厚さ 2.5、穴の切れ目 2.8、段の高さ、角の丸みは採寸と推定
+  sketch body_plan on xy(-26.8) { s = rect(40.9, 20, center: [-10.05, 0], corner: 1) }
+  body = extrude(body_plan, 36)
+  sketch flange_plan on xy(0) { s = rect(54, 17.8, center: [-10.05, 0], corner: 2) }
+  flange = extrude(flange_plan, 2.5)
+  sketch holes_plan on xy(2.5) { s = repeat(circle(d: 3.9), at: [[-34.35, -5], [-34.35, 5], [14.25, -5], [14.25, 5]]) + rect(4, 2.8, center: [-36.35, -5]) + rect(4, 2.8, center: [-36.35, 5]) + rect(4, 2.8, center: [16.25, -5]) + rect(4, 2.8, center: [16.25, 5]) }
+  holes = cut(holes_plan, depth: 2.5)
+  sketch rib_plan on xy(2.5) { s = rect(3.8, 1.4, center: [-31.95, 0]) + rect(3.8, 1.4, center: [11.85, 0]) }
+  rib = extrude(rib_plan, 1.6)
+  sketch deck_plan on xy(9.2) { s = circle(d: 19.4, center: [0, 0]) + rect(23.9, 17.5, center: [-11.95, 0]) + circle(d: 9.8, center: [-21.4, 0]) }
+  deck = extrude(deck_plan, 1)
+  sketch ringb_plan on xy(10.2) { s = circle(d: 12.9, center: [0, 0]) }
+  ringb = extrude(ringb_plan, 1.2)
+  sketch label_cut_plan on xy(10.2) { s = rect(10.3, 15.4, center: [-17.65, 0]) }
+  label_cut = cut(label_cut_plan, depth: 0.15)
+  sketch seam1_plan on xy(-18.9) { s = rect(50, 30, center: [-10.05, 0]) - rect(40.5, 19.6, center: [-10.05, 0], corner: 0.8) }
+  seam1 = cut(seam1_plan, depth: 0.25)
+  sketch seam2_plan on xy(4.6) { s = rect(50, 30, center: [-10.05, 0]) - rect(40.5, 19.6, center: [-10.05, 0], corner: 0.8) }
+  seam2 = cut(seam2_plan, depth: 0.25)
+  sketch screws_plan on xy(-25.6) { s = circle(d: 3, center: [-27.85, -7.6]) + circle(d: 3, center: [-27.85, 7.6]) + circle(d: 3, center: [7.75, -7.6]) + circle(d: 3, center: [7.75, 7.6]) }
+  screws = cut(screws_plan, depth: 1.2)
+  sketch lead_plan on xy(-23) { s = rect(3, 7, center: [11.4, 0]) }
+  lead = extrude(lead_plan, 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

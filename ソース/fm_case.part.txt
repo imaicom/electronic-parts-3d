@@ -1,0 +1,45 @@
+partdown 2
+part "ギヤードモーター本体" {
+  material "ABS"
+  color "#2352cf"
+  made by injection_mold
+  // 原点は出力軸の軸線と、取付フランジの下面の交点
+  param below: length = 15.7 in 15..17 "フランジ下面から底まで (図面 15.7)"
+  param length: length = 22.5 in 22.4..22.6 "本体の長さ (図面 22.5±0.1)"
+  param width: length = 12.1 in 12..12.2 "本体の幅 (図面 12.1±0.1)"
+  param flange: length = 32.3 in 32.2..32.4 "フランジの長さ (図面 32.3±0.1)"
+  param pitch: length = 27.7 in 27.6..27.8 "取付穴の間隔 (図面 27.7±0.1)"
+  param hole_to_axis: length = 8.7 in 8.6..8.8 "取付穴から軸 (図面 8.7±0.1)"
+  let mid_x = hole_to_axis - pitch / 2
+  // 本体。上面は底から below + 6.7
+  sketch body_plan on xy(-below) { outline = rect(length, width, center: [mid_x, 0], corner: 0.4) }
+  body = extrude(body_plan, below + 6.7)
+  // 下ケースの合わせ目と、底の四隅の逃げ
+  sketch seam_plan on xy(-10.95) { ring = rect(length + 2, width + 2, center: [mid_x, 0]) - rect(length - 0.3, width - 0.3, center: [mid_x, 0], corner: 0.3) }
+  seam = cut(seam_plan, depth: 0.2)
+  sketch base_plan on xy(-below) { step = rect(length + 1, width + 1, center: [mid_x, 0]) - rect(length - 0.5, width - 0.5, center: [mid_x, 0], corner: 0.3) - repeat(rect(2.4, 2.4), at: [[mid_x - length / 2 + 1.2, width / 2 - 1.2], [mid_x + length / 2 - 1.2, width / 2 - 1.2], [mid_x - length / 2 + 1.2, -width / 2 + 1.2], [mid_x + length / 2 - 1.2, -width / 2 + 1.2]]) }
+  base_step = cut(base_plan, depth: 0.7, from: -0.7)
+  // フランジ 厚さ2.5 (18.2 - 15.7)
+  sketch flange_plan on xy { outline = rect(flange, width, center: [mid_x, 0], corner: 0.3) }
+  ears = extrude(flange_plan, 2.5)
+  // 取付穴と、端まで抜ける切れ目 (幅は採寸)
+  let end_x = flange / 2 + 1
+  sketch holes_plan on ears.bottom {
+    holes = repeat(circle(d: 2.2), at: [[hole_to_axis, 0], [hole_to_axis - pitch, 0]])
+    slit_r = rect(end_x - (hole_to_axis - mid_x), 1.1, center: [(end_x + mid_x + hole_to_axis) / 2, 0])
+    slit_l = rect(end_x - (hole_to_axis - mid_x), 1.1, center: [(mid_x - end_x + hole_to_axis - pitch) / 2, 0])
+  }
+  mount_holes = cut(holes_plan, depth: 2.5)
+  // 出力軸まわりの塔。上面は底から below + 11.0
+  sketch tower_plan on xy(6.7) {
+    big = circle(d: width)
+    small = circle(d: 5.1, center: [-5.8, 0])
+    outline = big + small
+  }
+  tower = extrude(tower_plan, 4.3)
+  tower_rim = fillet(edges(tower.end), 0.2)
+  // 銘板のくぼみ (位置と大きさは採寸)
+  sketch label_plan on xy(6.7) { label = rect(6.4, 9.5, center: [-12.4, 0], corner: 0.3) }
+  label = cut(label_plan, depth: 0.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

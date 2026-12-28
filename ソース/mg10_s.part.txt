@@ -1,0 +1,12 @@
+partdown 2
+part "出力軸" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#cfd2d5"
+  made by turn
+  // φ3、D カットの厚さ 2.5、取付面から先まで 10、カットの長さ 9 (図面)
+  sketch r_plan on xy(-5.1) { s = circle(d: 3, center: [0, 0]) }
+  r = extrude(r_plan, 6.1)
+  sketch d_plan on xy(1) { s = circle(d: 3, center: [0, 0]) & rect(4, 3, center: [0, -0.5]) }
+  d = extrude(d_plan, 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

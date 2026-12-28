@@ -1,0 +1,10 @@
+partdown 2
+part "ICSP ピンヘッダの樹脂" {
+  material "PBT" (density: 0.0014 g/mm3)
+  color "#1b1c1e"
+  made by injection_mold
+  // 2×3、2.54 間隔。rough: 樹脂 2.5、上の長さは一般的な値
+  sketch plan on xy(1) { i = (rect(7.58, 5.04, center: [-1.27, 30.61])) - repeat(rect(0.64, 0.64), at: [[-3.81, 29.34], [-1.27, 29.34], [1.27, 29.34], [-3.81, 31.88], [-1.27, 31.88], [1.27, 31.88]]) }
+  ins = extrude(plan, 2.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

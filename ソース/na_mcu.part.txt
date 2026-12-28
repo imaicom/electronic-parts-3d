@@ -1,0 +1,12 @@
+partdown 2
+part "マイコン ATmega328P" {
+  material "Epoxy" (density: 0.0012 g/mm3)
+  color "#232427"
+  made by injection_mold
+  // rough: 5×5 の QFN。45度の向きと位置は写真からの採寸
+  sketch body_plan on xy(1.6) { s = polygon([[0.11, -9.696], [3.646, -6.16], [0.11, -2.624], [-3.426, -6.16]]) }
+  body = extrude(body_plan, 0.9)
+  sketch dot_plan on xy(2.5) { s = circle(d: 0.5, center: [0.11, -3.56]) }
+  dot = cut(dot_plan, depth: 0.05)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+assembly "ソレノイド ZHO-0420S-05A4.5" {
+  use frame = part("sol_frame.part")
+  use coil = part("sol_coil.part")
+  use bob = part("sol_bob.part")
+  use pl = part("sol_pl.part")
+  use ring = part("sol_ring.part")
+  use sp = part("sol_sp.part")
+  joint j1 = fixed(frame.o, coil.o, same_way: true)
+  joint j2 = fixed(frame.o, bob.o, same_way: true)
+  joint j3 = fixed(frame.o, pl.o, same_way: true)
+  joint j4 = fixed(frame.o, ring.o, same_way: true)
+  joint j5 = fixed(frame.o, sp.o, same_way: true)
+}

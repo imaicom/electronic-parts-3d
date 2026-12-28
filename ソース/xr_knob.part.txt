@@ -1,0 +1,10 @@
+partdown 2
+part "押しボタン" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#2d3136"
+  made by injection_mold
+  // rough: 写真からの採寸
+  sketch p0 on xy(2.2) { r = repeat(rect(1, 1), at: [[4.17, 9.08], [-4.08, 9.08]]) }
+  b0 = extrude(p0, 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

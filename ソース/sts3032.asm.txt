@@ -1,0 +1,6 @@
+partdown 2
+assembly "シリアルサーボ STS3032" {
+  use case = part("st3_case.part")
+  use output = part("st3_out.part")
+  joint turn = revolute(case.o, output.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

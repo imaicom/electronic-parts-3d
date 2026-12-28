@@ -1,0 +1,10 @@
+partdown 2
+part "ラベル" {
+  material "Paper" (density: 0.0008 g/mm3)
+  color "#d9a441"
+  made by print
+  // rough: 文字は省略
+  sketch l_plan on xy(0) { s = circle(d: 15, center: [0, 0]) }
+  l = extrude(l_plan, 0.05, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

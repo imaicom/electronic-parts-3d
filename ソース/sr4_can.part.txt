@@ -1,0 +1,14 @@
+partdown 2
+part "超音波振動子の筒" {
+  material "6061 aluminum"
+  color "#c9ccd0"
+  made by stamp
+  // 中心の間 26 (図面)
+  // rough: 径 16.0・高さ 12.0・口の径 13.0 は、この形の振動子で一般的な値
+  sketch body_plan on xy(1.6) { s = circle(d: 16, center: [-13, 0]) + circle(d: 16, center: [13, 0]) }
+  body = extrude(body_plan, 12)
+  sketch mouth_plan on xy(13.6) { s = circle(d: 13, center: [-13, 0]) + circle(d: 13, center: [13, 0]) }
+  mouth = cut(mouth_plan, depth: 4)
+  rim = fillet(edges(body.end), 0.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+partdown 2
+assembly "DCモーター RE-280RA-2865" {
+  use can = part("r28_can.part")
+  use cap = part("r28_cap.part")
+  use term = part("r28_term.part")
+  use shaft = part("r28_shaft.part")
+  joint j1 = fixed(can.o, cap.o, same_way: true)
+  joint j2 = fixed(can.o, term.o, same_way: true)
+  joint turn = revolute(can.o, shaft.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

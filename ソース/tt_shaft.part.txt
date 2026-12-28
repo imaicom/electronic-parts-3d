@@ -1,0 +1,15 @@
+partdown 2
+part "出力軸" {
+  material "POM" (density: 0.00141 g/mm3)
+  color "#f2f2ee"
+  made by injection_mold
+  // φ5.41、二面幅 3.73 の長さ 7.91、背の面から先まで 27.58 (図面)
+  // rough: ねじ穴 φ2 深さ 6 は図から採寸と推定
+  sketch root_plan on xy(0.22) { s = circle(d: 5.41, center: [0, 0]) }
+  root = extrude(root_plan, 0.7)
+  sketch shaft_plan on xy(0.92) { s = circle(d: 5.41, center: [0, 0]) & rect(3.73, 6, center: [0, 0]) }
+  shaft = extrude(shaft_plan, 7.91)
+  sketch hole_plan on xy(8.83) { s = circle(d: 2, center: [0, 0]) }
+  hole = cut(hole_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

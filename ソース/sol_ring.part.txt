@@ -1,0 +1,10 @@
+partdown 2
+part "止め輪" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#1b1c1e"
+  made by stamp
+  // rough: φ7、厚さ 0.7、位置は図からの採寸
+  sketch r_plan on xy(22.1) { s = circle(d: 7, center: [0, 0]) - circle(d: 4, center: [0, 0]) - rect(2.4, 2.4, center: [0, -2.6]) }
+  r = extrude(r_plan, 0.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

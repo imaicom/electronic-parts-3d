@@ -1,0 +1,12 @@
+partdown 2
+part "ZH コネクター" {
+  material "PA66" (density: 0.00114 g/mm3)
+  color "#e6dcc0"
+  made by injection_mold
+  // rough: 幅 10.5、奥行 7、高さ 4.3 は写真と図からの採寸と推定。差し込み口は外 (−X)
+  sketch b_plan on xy(1.6) { s = rect(7, 10.5, center: [-11, 0]) }
+  b = extrude(b_plan, 4.3)
+  sketch m_plan on yz(-9) { s = rect(9, 3.1, center: [0, 3.8]) }
+  m = cut(m_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

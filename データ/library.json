@@ -1,7 +1,7 @@
 {
  "name": "電子部品 3Dライブラリ",
- "version": "1.12.1",
- "date": "2026-12-27",
+ "version": "1.14.0",
+ "date": "2026-12-28",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
  "credit": "電子部品 3Dライブラリ / sin1's studio",
@@ -60,7 +60,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/thbp07.step"
@@ -258,7 +258,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/tvdp01.step"
@@ -437,7 +437,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/tcf062.step"
@@ -613,7 +613,7 @@
    "motion": "2軸。どの向きにも、合成した傾きで23°まで (斜め45°なら各16.4°)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/rkjxv122400r.step",
@@ -885,7 +885,7 @@
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/fs90.step"
@@ -1079,7 +1079,7 @@
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/fs90r.step"
@@ -1274,7 +1274,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/gp2y0a21yk.step"
@@ -1518,7 +1518,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/esp32_wroom32e.step"
@@ -1744,7 +1744,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/b2b_ph_2p.step",
@@ -2332,7 +2332,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/s2b_ph_2p.step",
@@ -2915,7 +2915,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/b2b_xh_2p.step",
@@ -3515,7 +3515,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/s2b_xh_2p.step",
@@ -4095,7 +4095,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ch224.step"
@@ -4257,7 +4257,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ss10gl13.step"
@@ -4494,7 +4494,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/st005g.step"
@@ -4756,7 +4756,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/him1273.step"
@@ -4960,7 +4960,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ms3_toggle.step"
@@ -5151,7 +5151,7 @@
    "motion": "出力軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/byj48.step"
@@ -5371,7 +5371,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/msp2807.step"
@@ -5762,7 +5762,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/hs30pc030.step"
@@ -5909,7 +5909,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/re111f.step"
@@ -6096,7 +6096,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/mpj8004_3p.step"
@@ -6316,7 +6316,7 @@
    "motion": "羽根 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/t318c2.step"
@@ -6516,7 +6516,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ecap_px_5x11.step",
@@ -6780,7 +6780,7 @@
    "motion": "レバー ±11° (推定)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ms1_toggle.step"
@@ -6976,7 +6976,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/mka10110.step"
@@ -7089,7 +7089,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/sps320.step"
@@ -7254,7 +7254,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/led5_red.step",
@@ -7552,7 +7552,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ws2812b.step"
@@ -7677,7 +7677,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ws2812c2020.step"
@@ -7809,7 +7809,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/c9767.step"
@@ -7948,7 +7948,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/cr2032.step"
@@ -8050,7 +8050,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/dcjack18742.step"
@@ -8261,7 +8261,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/usbc5077.step"
@@ -8559,7 +8559,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ec12led.step"
@@ -8844,7 +8844,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/jt8p.step"
@@ -9092,7 +9092,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/pam8012.step"
@@ -9199,7 +9199,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/xiao_esp32c3.step"
@@ -9377,7 +9377,12 @@
     "基板の厚さ",
     "シールドの高さ",
     "USBの上面の高さ"
-   ]
+   ],
+   "official_cad": {
+    "label": "公式の3Dデータ",
+    "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/",
+    "checked": "2026-12-28"
+   }
   },
   {
    "id": "esp32_devkitc",
@@ -9432,7 +9437,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/esp32_devkitc.step"
@@ -9813,7 +9818,7 @@
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/sg90.step"
@@ -9963,7 +9968,7 @@
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "メーカーの商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/sg92r.step"
@@ -10086,7 +10091,7 @@
    "motion": "出力軸 −90〜+90°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "メーカーの商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/mg90s.step"
@@ -10203,7 +10208,7 @@
    "motion": "つまみ 2mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ss12d01g4.step"
@@ -10405,7 +10410,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/rdc501.step"
@@ -10681,7 +10686,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/rdc502.step"
@@ -10898,7 +10903,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/rdc503.step"
@@ -11157,7 +11162,7 @@
    "motion": "回転部 360° (電気的に有効なのは 320°)",
    "color_basis": "カタログの写真を見て合わせた近似",
    "shape_source": "メーカーカタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/rdc506.step"
@@ -11399,7 +11404,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ 3mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/bat3aaa.step"
@@ -11498,7 +11503,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ph1x40.step"
@@ -11889,7 +11894,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ph1x40_low95.step"
@@ -12271,7 +12276,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ph1x40_low77.step"
@@ -12647,7 +12652,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ph1x40l.step"
@@ -13015,7 +13020,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ph2x40l.step"
@@ -13623,7 +13628,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/fh2x7.step"
@@ -13851,7 +13856,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/fhu1x42.step"
@@ -14239,7 +14244,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/fh2mm1x10.step"
@@ -14435,7 +14440,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/rs1x40.step"
@@ -14810,7 +14815,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/qi_2p.step"
@@ -14903,7 +14908,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/qi_3p.step"
@@ -14998,7 +15003,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/qi_contact.step"
@@ -15134,7 +15139,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/bh311.step"
@@ -15268,7 +15273,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/bhc18650.step"
@@ -15429,7 +15434,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ 3mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/sbh321.step"
@@ -15574,7 +15579,7 @@
    "motion": "つまみ 3mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ss12f15g6.step"
@@ -15762,7 +15767,7 @@
    "motion": "つまみ 2mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/sk12d11vg3.step"
@@ -15946,7 +15951,7 @@
    "motion": "レバー (角度は推定)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/tgl1ms1.step"
@@ -16099,7 +16104,7 @@
    "motion": "レバー (角度は推定)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/tgl1ms4.step"
@@ -16267,7 +16272,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/edlc1f.step"
@@ -16378,7 +16383,7 @@
    "motion": "出力軸 連続回転",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/sg90hv.step"
@@ -16524,7 +16529,7 @@
    "motion": "回転子を回すと4段の歯車と出力軸が連動。前の板は上に外れる",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "図面と公開の分解記事",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/byj48_gears.step"
@@ -16731,7 +16736,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/oled096.step"
@@ -16999,7 +17004,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/aqm0802a.step"
@@ -17255,7 +17260,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/las216h.step"
@@ -17422,7 +17427,7 @@
    "motion": "押し込み。オンの位置 1.1mm、押し切り 1.9mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/pb22e60l.step"
@@ -17645,7 +17650,7 @@
    "motion": "操作部 左右あわせて 30°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/ds850k.step"
@@ -17816,7 +17821,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/mj14.step"
@@ -17992,7 +17997,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/mj073h.step"
@@ -18141,7 +18146,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/led516s.step"
@@ -18253,7 +18258,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/way50.step"
@@ -18365,7 +18370,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "files": {
     "step": [
      "STEP/univ_c.step"
@@ -18542,7 +18547,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -18749,7 +18754,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -18958,7 +18963,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19094,7 +19099,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19330,7 +19335,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19531,7 +19536,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19650,7 +19655,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19769,7 +19774,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -19881,7 +19886,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20070,7 +20075,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20191,7 +20196,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20329,7 +20334,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20488,7 +20493,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20649,7 +20654,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20760,7 +20765,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -20915,7 +20920,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21047,7 +21052,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21208,7 +21213,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21321,7 +21326,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21434,7 +21439,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21546,7 +21551,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21667,7 +21672,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21805,7 +21810,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -21926,7 +21931,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22063,7 +22068,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22186,7 +22191,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22285,7 +22290,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22407,7 +22412,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22530,7 +22535,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22634,7 +22639,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22771,7 +22776,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -22910,7 +22915,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23008,7 +23013,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23122,7 +23127,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23248,7 +23253,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23408,7 +23413,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23530,7 +23535,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23637,7 +23642,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23749,7 +23754,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -23902,7 +23907,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24002,7 +24007,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24101,7 +24106,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24253,7 +24258,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24405,7 +24410,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24568,7 +24573,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24733,7 +24738,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -24935,7 +24940,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25039,7 +25044,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25144,7 +25149,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25247,7 +25252,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25351,7 +25356,7 @@
    "motion": "ふた (上に外れる)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25455,7 +25460,7 @@
    "motion": "ふた (上に外れる)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25560,7 +25565,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "カタログ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25665,7 +25670,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25763,7 +25768,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -25902,7 +25907,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26042,7 +26047,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26219,7 +26224,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26318,7 +26323,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26470,7 +26475,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26582,7 +26587,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26694,7 +26699,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26846,7 +26851,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "商品ページ",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -26945,7 +26950,7 @@
    "motion": "ふた (上に外れる)、スイッチのつまみ",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27073,7 +27078,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27196,7 +27201,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27302,7 +27307,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27402,7 +27407,7 @@
    "motion": "軸 −150〜+150°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27576,7 +27581,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27807,7 +27812,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -27938,7 +27943,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28078,7 +28083,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28208,7 +28213,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28357,7 +28362,7 @@
    "motion": "レバー −22.5〜+22.5mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28560,7 +28565,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28716,7 +28721,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -28858,7 +28863,7 @@
    "motion": "軸 0〜330°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29013,7 +29018,7 @@
    "motion": "つまみ 4つ (前後に 2.2mm)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29203,7 +29208,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29524,7 +29529,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29696,7 +29701,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -29859,7 +29864,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30180,7 +30185,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30367,7 +30372,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30648,7 +30653,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -30834,7 +30839,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31022,7 +31027,7 @@
    "motion": "円盤 −135〜+135°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31202,7 +31207,7 @@
    "motion": "軸 −150〜+150°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31416,7 +31421,7 @@
    "motion": "レバー −30〜+30mm",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31614,7 +31619,7 @@
    "motion": "軸 360°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -31775,7 +31780,7 @@
    "motion": "軸 0〜240°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32037,7 +32042,7 @@
    "motion": "軸 0〜324°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32199,7 +32204,7 @@
    "motion": "円盤 0〜337.5°",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32351,7 +32356,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32506,7 +32511,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32637,7 +32642,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32809,7 +32814,7 @@
    "motion": "つまみ 4つ (上下に 1.3mm)",
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -32991,7 +32996,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33090,7 +33095,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33189,7 +33194,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33288,7 +33293,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33397,7 +33402,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33557,7 +33562,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33699,7 +33704,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -33846,7 +33851,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34016,7 +34021,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34222,7 +34227,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34488,7 +34493,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34707,7 +34712,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -34895,7 +34900,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35003,7 +35008,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35162,7 +35167,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35389,7 +35394,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35548,7 +35553,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35677,7 +35682,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -35953,7 +35958,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36101,7 +36106,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36312,7 +36317,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36462,7 +36467,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36643,7 +36648,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36772,7 +36777,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -36919,7 +36924,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37021,7 +37026,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37121,7 +37126,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37340,7 +37345,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37532,7 +37537,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37711,7 +37716,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -37898,7 +37903,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38096,7 +38101,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38225,7 +38230,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38356,7 +38361,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38527,7 +38532,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38741,7 +38746,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -38889,7 +38894,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39092,7 +39097,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39322,7 +39327,7 @@
    "motion": null,
    "color_basis": "秋月の商品写真を見て合わせた近似",
    "shape_source": "データシート",
-   "model_version": "1.12.1",
+   "model_version": "1.14.0",
    "same_shape_as": null,
    "files": {
     "step": [
@@ -39460,6 +39465,6102 @@
     "基板の厚さ 1.2",
     "ねじ穴の間隔 (組み立てた後)",
     "パネルの面から口の先まで"
+   ]
+  },
+  {
+   "id": "pico",
+   "title": "Raspberry Pi Pico",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "116132",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g116132/"
+    }
+   ],
+   "mpn": "SC0915",
+   "manufacturer": "Raspberry Pi",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/pico-datasheet.pdf",
+    "version": "Raspberry Pi Pico Datasheet (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "基板・端子・取付穴・USB の位置は図面の数字どおり。部品は採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y",
+   "terminals": "上から見て USB を手前にした時、右 (+X) の列が USB 側から 1〜20、左 (−X) の列が奥から 21〜40。40=VBUS、39=VSYS、38=GND、36=3V3(OUT)",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形。抵抗などの一部は省略"
+   ],
+   "estimated": [
+    "部品の位置と大きさ (図から採寸)",
+    "部品の高さ",
+    "USB コネクターの形 (幅が同じ ZX62 の形を使った)",
+    "角の丸み"
+   ],
+   "cautions": [
+    "部品の高さは、USB などを除いて推定。ケースを作る前に実測する",
+    "端の半円の穴 φ1 は x=±10.5",
+    "ピンヘッダーは付いていない形",
+    "USB は基板の端から 1.3 出る (図面の typ 値)"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/pico.step"
+    ],
+    "stl": [
+     "STL/pico.stl"
+    ],
+    "source": [
+     "ソース/pico.asm.txt"
+    ],
+    "image": "画像/pico.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "pico",
+     "name": "幅",
+     "nominal": 21.0,
+     "tolerance": 0.02,
+     "model": 21.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "長さ",
+     "nominal": 51.0,
+     "tolerance": 0.02,
+     "model": 51.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "厚さ",
+     "nominal": 1.0,
+     "tolerance": 0.02,
+     "model": 1.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "USBの張り出し",
+     "nominal": 1.3,
+     "tolerance": 0.02,
+     "model": 1.3,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "USBのつばの幅",
+     "nominal": 8.0,
+     "tolerance": 0.02,
+     "model": 8.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "取付穴の横の間隔",
+     "nominal": 11.4,
+     "tolerance": 0.02,
+     "model": 11.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "取付穴の縦の間隔",
+     "nominal": 47.0,
+     "tolerance": 0.02,
+     "model": 47.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "取付穴の横の端から",
+     "nominal": 4.8,
+     "tolerance": 0.02,
+     "model": 4.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "端子の列の間",
+     "nominal": 17.78,
+     "tolerance": 0.02,
+     "model": 17.78,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "端子の並び",
+     "nominal": 48.26,
+     "tolerance": 0.02,
+     "model": 48.26,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "端子穴の横の端から",
+     "nominal": 1.61,
+     "tolerance": 0.02,
+     "model": 1.61,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "端子穴の数",
+     "nominal": 40.0,
+     "tolerance": 0.0,
+     "model": 40.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico",
+     "name": "デバッグ穴の端から",
+     "nominal": 1.6,
+     "tolerance": 0.02,
+     "model": 1.6,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "取付穴は ±0.05。端子は基板にある穴の位置",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.1,
+      "x": 5.7,
+      "y": -23.5
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.1,
+      "x": -5.7,
+      "y": -23.5
+     },
+     {
+      "name": "取付穴 3",
+      "d": 2.1,
+      "x": 5.7,
+      "y": 23.5
+     },
+     {
+      "name": "取付穴 4",
+      "d": 2.1,
+      "x": -5.7,
+      "y": 23.5
+     },
+     {
+      "name": "1",
+      "d": 1,
+      "x": 8.89,
+      "y": -24.13
+     },
+     {
+      "name": "2",
+      "d": 1,
+      "x": 8.89,
+      "y": -21.59
+     },
+     {
+      "name": "3",
+      "d": 1,
+      "x": 8.89,
+      "y": -19.05
+     },
+     {
+      "name": "4",
+      "d": 1,
+      "x": 8.89,
+      "y": -16.51
+     },
+     {
+      "name": "5",
+      "d": 1,
+      "x": 8.89,
+      "y": -13.97
+     },
+     {
+      "name": "6",
+      "d": 1,
+      "x": 8.89,
+      "y": -11.43
+     },
+     {
+      "name": "7",
+      "d": 1,
+      "x": 8.89,
+      "y": -8.89
+     },
+     {
+      "name": "8",
+      "d": 1,
+      "x": 8.89,
+      "y": -6.35
+     },
+     {
+      "name": "9",
+      "d": 1,
+      "x": 8.89,
+      "y": -3.81
+     },
+     {
+      "name": "10",
+      "d": 1,
+      "x": 8.89,
+      "y": -1.27
+     },
+     {
+      "name": "11",
+      "d": 1,
+      "x": 8.89,
+      "y": 1.27
+     },
+     {
+      "name": "12",
+      "d": 1,
+      "x": 8.89,
+      "y": 3.81
+     },
+     {
+      "name": "13",
+      "d": 1,
+      "x": 8.89,
+      "y": 6.35
+     },
+     {
+      "name": "14",
+      "d": 1,
+      "x": 8.89,
+      "y": 8.89
+     },
+     {
+      "name": "15",
+      "d": 1,
+      "x": 8.89,
+      "y": 11.43
+     },
+     {
+      "name": "16",
+      "d": 1,
+      "x": 8.89,
+      "y": 13.97
+     },
+     {
+      "name": "17",
+      "d": 1,
+      "x": 8.89,
+      "y": 16.51
+     },
+     {
+      "name": "18",
+      "d": 1,
+      "x": 8.89,
+      "y": 19.05
+     },
+     {
+      "name": "19",
+      "d": 1,
+      "x": 8.89,
+      "y": 21.59
+     },
+     {
+      "name": "20",
+      "d": 1,
+      "x": 8.89,
+      "y": 24.13
+     },
+     {
+      "name": "21",
+      "d": 1,
+      "x": -8.89,
+      "y": 24.13
+     },
+     {
+      "name": "22",
+      "d": 1,
+      "x": -8.89,
+      "y": 21.59
+     },
+     {
+      "name": "23",
+      "d": 1,
+      "x": -8.89,
+      "y": 19.05
+     },
+     {
+      "name": "24",
+      "d": 1,
+      "x": -8.89,
+      "y": 16.51
+     },
+     {
+      "name": "25",
+      "d": 1,
+      "x": -8.89,
+      "y": 13.97
+     },
+     {
+      "name": "26",
+      "d": 1,
+      "x": -8.89,
+      "y": 11.43
+     },
+     {
+      "name": "27",
+      "d": 1,
+      "x": -8.89,
+      "y": 8.89
+     },
+     {
+      "name": "28",
+      "d": 1,
+      "x": -8.89,
+      "y": 6.35
+     },
+     {
+      "name": "29",
+      "d": 1,
+      "x": -8.89,
+      "y": 3.81
+     },
+     {
+      "name": "30",
+      "d": 1,
+      "x": -8.89,
+      "y": 1.27
+     },
+     {
+      "name": "31",
+      "d": 1,
+      "x": -8.89,
+      "y": -1.27
+     },
+     {
+      "name": "32",
+      "d": 1,
+      "x": -8.89,
+      "y": -3.81
+     },
+     {
+      "name": "33",
+      "d": 1,
+      "x": -8.89,
+      "y": -6.35
+     },
+     {
+      "name": "34",
+      "d": 1,
+      "x": -8.89,
+      "y": -8.89
+     },
+     {
+      "name": "35",
+      "d": 1,
+      "x": -8.89,
+      "y": -11.43
+     },
+     {
+      "name": "36",
+      "d": 1,
+      "x": -8.89,
+      "y": -13.97
+     },
+     {
+      "name": "37",
+      "d": 1,
+      "x": -8.89,
+      "y": -16.51
+     },
+     {
+      "name": "38",
+      "d": 1,
+      "x": -8.89,
+      "y": -19.05
+     },
+     {
+      "name": "39",
+      "d": 1,
+      "x": -8.89,
+      "y": -21.59
+     },
+     {
+      "name": "40",
+      "d": 1,
+      "x": -8.89,
+      "y": -24.13
+     },
+     {
+      "name": "デバッグ 1 (−X から)",
+      "d": 1,
+      "x": -2.54,
+      "y": 23.9
+     },
+     {
+      "name": "デバッグ 2 (−X から)",
+      "d": 1,
+      "x": 0,
+      "y": 23.9
+     },
+     {
+      "name": "デバッグ 3 (−X から)",
+      "d": 1,
+      "x": 2.54,
+      "y": 23.9
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "14項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 51×21×1.0",
+    "取付穴の間隔 11.4×47",
+    "いちばん高い部品",
+    "USB の張り出し 1.3"
+   ],
+   "official_cad": {
+    "label": "公式の3Dデータ",
+    "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "pico2w",
+   "title": "Raspberry Pi Pico 2 W",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "130330",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g130330/"
+    }
+   ],
+   "mpn": "SC1633",
+   "manufacturer": "Raspberry Pi",
+   "datasheet": {
+    "url": "https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-2-pico-2-w-datasheet.pdf",
+    "version": "Raspberry Pi Pico 2 W Datasheet (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "基板・端子・取付穴・USB の位置は図面の数字どおり。部品は採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y",
+   "terminals": "上から見て USB を手前にした時、右 (+X) の列が USB 側から 1〜20、左 (−X) の列が奥から 21〜40。40=VBUS、39=VSYS、38=GND、36=3V3(OUT)",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形。抵抗などの一部は省略"
+   ],
+   "estimated": [
+    "部品の位置と大きさ (図から採寸)",
+    "部品の高さ",
+    "USB コネクターの形 (幅が同じ ZX62 の形を使った)",
+    "角の丸み",
+    "無線モジュールのふたの大きさと高さ 1.6"
+   ],
+   "cautions": [
+    "部品の高さは、USB などを除いて推定。ケースを作る前に実測する",
+    "端の半円の穴 φ1 は x=±10.5",
+    "ピンヘッダーは付いていない形",
+    "USB は基板の端から 1.3 出る (図面の typ 値)",
+    "アンテナは無線モジュールの奥 (+Y の端)。14×9 の範囲は、金属を近づけない (データシートの指示)"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/pico2w.step"
+    ],
+    "stl": [
+     "STL/pico2w.stl"
+    ],
+    "source": [
+     "ソース/pico2w.asm.txt"
+    ],
+    "image": "画像/pico2w.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "pico2w",
+     "name": "幅",
+     "nominal": 21.0,
+     "tolerance": 0.02,
+     "model": 21.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "長さ",
+     "nominal": 51.0,
+     "tolerance": 0.02,
+     "model": 51.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "厚さ",
+     "nominal": 1.0,
+     "tolerance": 0.02,
+     "model": 1.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "USBの張り出し",
+     "nominal": 1.3,
+     "tolerance": 0.02,
+     "model": 1.3,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "USBのつばの幅",
+     "nominal": 8.0,
+     "tolerance": 0.02,
+     "model": 8.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "取付穴の横の間隔",
+     "nominal": 11.4,
+     "tolerance": 0.02,
+     "model": 11.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "取付穴の縦の間隔",
+     "nominal": 47.0,
+     "tolerance": 0.02,
+     "model": 47.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "取付穴の横の端から",
+     "nominal": 4.8,
+     "tolerance": 0.02,
+     "model": 4.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "端子の列の間",
+     "nominal": 17.78,
+     "tolerance": 0.02,
+     "model": 17.78,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "端子の並び",
+     "nominal": 48.26,
+     "tolerance": 0.02,
+     "model": 48.26,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "端子穴の横の端から",
+     "nominal": 1.61,
+     "tolerance": 0.02,
+     "model": 1.61,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "端子穴の数",
+     "nominal": 40.0,
+     "tolerance": 0.0,
+     "model": 40.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "デバッグ穴の後ろの端から",
+     "nominal": 19.8,
+     "tolerance": 0.02,
+     "model": 19.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "pico2w",
+     "name": "デバッグ穴の横の端から",
+     "nominal": 7.376,
+     "tolerance": 0.02,
+     "model": 7.376,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "取付穴は ±0.05。端子は基板にある穴の位置",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.1,
+      "x": 5.7,
+      "y": -23.5
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.1,
+      "x": -5.7,
+      "y": -23.5
+     },
+     {
+      "name": "取付穴 3",
+      "d": 2.1,
+      "x": 5.7,
+      "y": 23.5
+     },
+     {
+      "name": "取付穴 4",
+      "d": 2.1,
+      "x": -5.7,
+      "y": 23.5
+     },
+     {
+      "name": "1",
+      "d": 1,
+      "x": 8.89,
+      "y": -24.13
+     },
+     {
+      "name": "2",
+      "d": 1,
+      "x": 8.89,
+      "y": -21.59
+     },
+     {
+      "name": "3",
+      "d": 1,
+      "x": 8.89,
+      "y": -19.05
+     },
+     {
+      "name": "4",
+      "d": 1,
+      "x": 8.89,
+      "y": -16.51
+     },
+     {
+      "name": "5",
+      "d": 1,
+      "x": 8.89,
+      "y": -13.97
+     },
+     {
+      "name": "6",
+      "d": 1,
+      "x": 8.89,
+      "y": -11.43
+     },
+     {
+      "name": "7",
+      "d": 1,
+      "x": 8.89,
+      "y": -8.89
+     },
+     {
+      "name": "8",
+      "d": 1,
+      "x": 8.89,
+      "y": -6.35
+     },
+     {
+      "name": "9",
+      "d": 1,
+      "x": 8.89,
+      "y": -3.81
+     },
+     {
+      "name": "10",
+      "d": 1,
+      "x": 8.89,
+      "y": -1.27
+     },
+     {
+      "name": "11",
+      "d": 1,
+      "x": 8.89,
+      "y": 1.27
+     },
+     {
+      "name": "12",
+      "d": 1,
+      "x": 8.89,
+      "y": 3.81
+     },
+     {
+      "name": "13",
+      "d": 1,
+      "x": 8.89,
+      "y": 6.35
+     },
+     {
+      "name": "14",
+      "d": 1,
+      "x": 8.89,
+      "y": 8.89
+     },
+     {
+      "name": "15",
+      "d": 1,
+      "x": 8.89,
+      "y": 11.43
+     },
+     {
+      "name": "16",
+      "d": 1,
+      "x": 8.89,
+      "y": 13.97
+     },
+     {
+      "name": "17",
+      "d": 1,
+      "x": 8.89,
+      "y": 16.51
+     },
+     {
+      "name": "18",
+      "d": 1,
+      "x": 8.89,
+      "y": 19.05
+     },
+     {
+      "name": "19",
+      "d": 1,
+      "x": 8.89,
+      "y": 21.59
+     },
+     {
+      "name": "20",
+      "d": 1,
+      "x": 8.89,
+      "y": 24.13
+     },
+     {
+      "name": "21",
+      "d": 1,
+      "x": -8.89,
+      "y": 24.13
+     },
+     {
+      "name": "22",
+      "d": 1,
+      "x": -8.89,
+      "y": 21.59
+     },
+     {
+      "name": "23",
+      "d": 1,
+      "x": -8.89,
+      "y": 19.05
+     },
+     {
+      "name": "24",
+      "d": 1,
+      "x": -8.89,
+      "y": 16.51
+     },
+     {
+      "name": "25",
+      "d": 1,
+      "x": -8.89,
+      "y": 13.97
+     },
+     {
+      "name": "26",
+      "d": 1,
+      "x": -8.89,
+      "y": 11.43
+     },
+     {
+      "name": "27",
+      "d": 1,
+      "x": -8.89,
+      "y": 8.89
+     },
+     {
+      "name": "28",
+      "d": 1,
+      "x": -8.89,
+      "y": 6.35
+     },
+     {
+      "name": "29",
+      "d": 1,
+      "x": -8.89,
+      "y": 3.81
+     },
+     {
+      "name": "30",
+      "d": 1,
+      "x": -8.89,
+      "y": 1.27
+     },
+     {
+      "name": "31",
+      "d": 1,
+      "x": -8.89,
+      "y": -1.27
+     },
+     {
+      "name": "32",
+      "d": 1,
+      "x": -8.89,
+      "y": -3.81
+     },
+     {
+      "name": "33",
+      "d": 1,
+      "x": -8.89,
+      "y": -6.35
+     },
+     {
+      "name": "34",
+      "d": 1,
+      "x": -8.89,
+      "y": -8.89
+     },
+     {
+      "name": "35",
+      "d": 1,
+      "x": -8.89,
+      "y": -11.43
+     },
+     {
+      "name": "36",
+      "d": 1,
+      "x": -8.89,
+      "y": -13.97
+     },
+     {
+      "name": "37",
+      "d": 1,
+      "x": -8.89,
+      "y": -16.51
+     },
+     {
+      "name": "38",
+      "d": 1,
+      "x": -8.89,
+      "y": -19.05
+     },
+     {
+      "name": "39",
+      "d": 1,
+      "x": -8.89,
+      "y": -21.59
+     },
+     {
+      "name": "40",
+      "d": 1,
+      "x": -8.89,
+      "y": -24.13
+     },
+     {
+      "name": "デバッグ 1 (−X から)",
+      "d": 1,
+      "x": -5.664,
+      "y": 5.7
+     },
+     {
+      "name": "デバッグ 2 (−X から)",
+      "d": 1,
+      "x": -3.124,
+      "y": 5.7
+     },
+     {
+      "name": "デバッグ 3 (−X から)",
+      "d": 1,
+      "x": -0.584,
+      "y": 5.7
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "15項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 51×21×1.0",
+    "取付穴の間隔 11.4×47",
+    "ふたの高さ",
+    "USB の張り出し 1.3"
+   ]
+  },
+  {
+   "id": "uno_r3",
+   "title": "Arduino UNO Rev3",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "107385",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g107385/"
+    }
+   ],
+   "mpn": "A000066",
+   "manufacturer": "Arduino",
+   "datasheet": {
+    "url": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+    "version": "公式データシート (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板の外形と取付穴は図面の数字どおり。端子の並びは規格の位置、部品は写真から採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y",
+   "terminals": "−X の列がデジタル (USB 側から SCL SDA AREF GND 13〜8、7〜0)、+X の列が電源 (空き IOREF RESET 3.3V 5V GND GND VIN) と A0〜A5。奥の 2×3 は ICSP",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形。抵抗などの一部は省略",
+    "ピンソケットは、並んだ2本を1本につないだ形"
+   ],
+   "estimated": [
+    "部品の位置と大きさ (公式の写真から採寸)",
+    "部品の高さ",
+    "DC ジャックの形と張り出し (MJ-179PH の形を使った)",
+    "端子の穴の径 1.0",
+    "角の丸み",
+    "基板の厚さ 1.6",
+    "USB の張り出し 6.3 (形は 5075BR の形を使った)",
+    "IC ソケットとマイコンの形"
+   ],
+   "cautions": [
+    "部品の高さは、USB などを除いて推定。ケースを作る前に実測する",
+    "色は公式の写真に近づけた近似"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/uno_r3.step"
+    ],
+    "stl": [
+     "STL/uno_r3.stl"
+    ],
+    "source": [
+     "ソース/uno_r3.asm.txt"
+    ],
+    "image": "画像/uno_r3.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "uno_r3",
+     "name": "幅",
+     "nominal": 53.34,
+     "tolerance": 0.02,
+     "model": 53.34,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "長さ",
+     "nominal": 68.58,
+     "tolerance": 0.02,
+     "model": 68.58,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "穴1 左から",
+     "nominal": 13.97,
+     "tolerance": 0.02,
+     "model": 13.97,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "穴1 上から",
+     "nominal": 50.8,
+     "tolerance": 0.02,
+     "model": 50.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "穴2 左から",
+     "nominal": 15.24,
+     "tolerance": 0.02,
+     "model": 15.24,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "穴2 上から",
+     "nominal": 2.54,
+     "tolerance": 0.02,
+     "model": 2.54,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "右の穴 左から",
+     "nominal": 66.04,
+     "tolerance": 0.02,
+     "model": 66.04,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "右の穴 上から (近い方)",
+     "nominal": 17.78,
+     "tolerance": 0.02,
+     "model": 17.78,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r3",
+     "name": "右の穴 上から (遠い方)",
+     "nominal": 45.72,
+     "tolerance": 0.02,
+     "model": 45.72,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "径は基板の穴 (端子の穴は推定)。上に重ねる基板では、同じ位置にピンが来る。10番と7番の間だけ 4.06 あく",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3.2,
+      "x": 24.13,
+      "y": -20.32
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3.2,
+      "x": -24.13,
+      "y": -19.05
+     },
+     {
+      "name": "取付穴 3",
+      "d": 3.2,
+      "x": -8.89,
+      "y": 31.75
+     },
+     {
+      "name": "取付穴 4",
+      "d": 3.2,
+      "x": 19.05,
+      "y": 31.75
+     },
+     {
+      "name": "D: SCL",
+      "d": 1,
+      "x": -24.13,
+      "y": -15.494
+     },
+     {
+      "name": "D: SDA",
+      "d": 1,
+      "x": -24.13,
+      "y": -12.954
+     },
+     {
+      "name": "D: AREF",
+      "d": 1,
+      "x": -24.13,
+      "y": -10.414
+     },
+     {
+      "name": "D: GND",
+      "d": 1,
+      "x": -24.13,
+      "y": -7.874
+     },
+     {
+      "name": "D: 13",
+      "d": 1,
+      "x": -24.13,
+      "y": -5.334
+     },
+     {
+      "name": "D: 12",
+      "d": 1,
+      "x": -24.13,
+      "y": -2.794
+     },
+     {
+      "name": "D: 11",
+      "d": 1,
+      "x": -24.13,
+      "y": -0.254
+     },
+     {
+      "name": "D: 10",
+      "d": 1,
+      "x": -24.13,
+      "y": 2.286
+     },
+     {
+      "name": "D: 9",
+      "d": 1,
+      "x": -24.13,
+      "y": 4.826
+     },
+     {
+      "name": "D: 8",
+      "d": 1,
+      "x": -24.13,
+      "y": 7.366
+     },
+     {
+      "name": "D: 7",
+      "d": 1,
+      "x": -24.13,
+      "y": 11.43
+     },
+     {
+      "name": "D: 6",
+      "d": 1,
+      "x": -24.13,
+      "y": 13.97
+     },
+     {
+      "name": "D: 5",
+      "d": 1,
+      "x": -24.13,
+      "y": 16.51
+     },
+     {
+      "name": "D: 4",
+      "d": 1,
+      "x": -24.13,
+      "y": 19.05
+     },
+     {
+      "name": "D: 3",
+      "d": 1,
+      "x": -24.13,
+      "y": 21.59
+     },
+     {
+      "name": "D: 2",
+      "d": 1,
+      "x": -24.13,
+      "y": 24.13
+     },
+     {
+      "name": "D: 1 TX",
+      "d": 1,
+      "x": -24.13,
+      "y": 26.67
+     },
+     {
+      "name": "D: 0 RX",
+      "d": 1,
+      "x": -24.13,
+      "y": 29.21
+     },
+     {
+      "name": "電源: 空き",
+      "d": 1,
+      "x": 24.13,
+      "y": -6.35
+     },
+     {
+      "name": "電源: IOREF",
+      "d": 1,
+      "x": 24.13,
+      "y": -3.81
+     },
+     {
+      "name": "電源: RESET",
+      "d": 1,
+      "x": 24.13,
+      "y": -1.27
+     },
+     {
+      "name": "電源: 3.3V",
+      "d": 1,
+      "x": 24.13,
+      "y": 1.27
+     },
+     {
+      "name": "電源: 5V",
+      "d": 1,
+      "x": 24.13,
+      "y": 3.81
+     },
+     {
+      "name": "電源: GND",
+      "d": 1,
+      "x": 24.13,
+      "y": 6.35
+     },
+     {
+      "name": "電源: GND",
+      "d": 1,
+      "x": 24.13,
+      "y": 8.89
+     },
+     {
+      "name": "電源: VIN",
+      "d": 1,
+      "x": 24.13,
+      "y": 11.43
+     },
+     {
+      "name": "A0",
+      "d": 1,
+      "x": 24.13,
+      "y": 16.51
+     },
+     {
+      "name": "A1",
+      "d": 1,
+      "x": 24.13,
+      "y": 19.05
+     },
+     {
+      "name": "A2",
+      "d": 1,
+      "x": 24.13,
+      "y": 21.59
+     },
+     {
+      "name": "A3",
+      "d": 1,
+      "x": 24.13,
+      "y": 24.13
+     },
+     {
+      "name": "A4",
+      "d": 1,
+      "x": 24.13,
+      "y": 26.67
+     },
+     {
+      "name": "A5",
+      "d": 1,
+      "x": 24.13,
+      "y": 29.21
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "10項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 68.58×53.34",
+    "基板の厚さ 1.6 (推定)",
+    "ソケットの上面までの高さ",
+    "USB と DC ジャックの張り出し"
+   ],
+   "official_cad": {
+    "label": "公式のCADデータ",
+    "url": "https://docs.arduino.cc/hardware/uno-rev3",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "uno_r4m",
+   "title": "Arduino UNO R4 Minima",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "118114",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g118114/"
+    }
+   ],
+   "mpn": "ABX00080",
+   "manufacturer": "Arduino",
+   "datasheet": {
+    "url": "https://docs.arduino.cc/resources/datasheets/ABX00080-datasheet.pdf",
+    "version": "公式データシート (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板・取付穴・ソケットの位置と高さは図面の数字どおり。ほかの部品は写真から採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y",
+   "terminals": "−X の列がデジタル (USB 側から SCL SDA AREF GND 13〜8、7〜0)、+X の列が電源 (BOOT IOREF RESET 3.3V 5V GND GND VIN) と A0〜A5。奥の 2×3 は ICSP",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形。抵抗などの一部は省略",
+    "ピンソケットは、並んだ2本を1本につないだ形"
+   ],
+   "estimated": [
+    "部品の位置と大きさ (公式の写真から採寸)",
+    "部品の高さ",
+    "DC ジャックの形と張り出し (MJ-179PH の形を使った)",
+    "端子の穴の径 1.0",
+    "角の丸み",
+    "USB の形 (5077CR の形を使った。図面の高さ 3 に対して 0.26 高い)"
+   ],
+   "cautions": [
+    "部品の高さは、USB などを除いて推定。ケースを作る前に実測する",
+    "無線の付いた UNO R4 WiFi は部品の並びが違う"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/uno_r4m.step"
+    ],
+    "stl": [
+     "STL/uno_r4m.stl"
+    ],
+    "source": [
+     "ソース/uno_r4m.asm.txt"
+    ],
+    "image": "画像/uno_r4m.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "uno_r4m",
+     "name": "幅",
+     "nominal": 53.34,
+     "tolerance": 0.02,
+     "model": 53.34,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "長さ",
+     "nominal": 68.58,
+     "tolerance": 0.02,
+     "model": 68.58,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "穴1 左から",
+     "nominal": 13.97,
+     "tolerance": 0.02,
+     "model": 13.97,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "穴1 上から",
+     "nominal": 50.8,
+     "tolerance": 0.02,
+     "model": 50.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "穴2 左から",
+     "nominal": 15.24,
+     "tolerance": 0.02,
+     "model": 15.24,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "穴2 上から",
+     "nominal": 2.54,
+     "tolerance": 0.02,
+     "model": 2.54,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "右の穴 左から",
+     "nominal": 66.04,
+     "tolerance": 0.02,
+     "model": 66.04,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "右の穴 上から (近い方)",
+     "nominal": 17.78,
+     "tolerance": 0.02,
+     "model": 17.78,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "右の穴 上から (遠い方)",
+     "nominal": 45.72,
+     "tolerance": 0.02,
+     "model": 45.72,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "基板の厚さ",
+     "nominal": 1.0,
+     "tolerance": 0.02,
+     "model": 1.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "ソケットの高さ",
+     "nominal": 8.5,
+     "tolerance": 0.02,
+     "model": 8.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "ソケットの右の端から",
+     "nominal": 1.02,
+     "tolerance": 0.02,
+     "model": 1.02,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "上のソケットの左端 (穴から)",
+     "nominal": 2.05,
+     "tolerance": 0.02,
+     "model": 2.05,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "下のソケットの左端 (穴から)",
+     "nominal": 12.45,
+     "tolerance": 0.02,
+     "model": 12.45,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "ソケットの幅",
+     "nominal": 2.5,
+     "tolerance": 0.02,
+     "model": 2.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "基板の端からソケット",
+     "nominal": 1.3,
+     "tolerance": 0.03,
+     "model": 1.29,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "USBの高さ (借りたコネクター。図は 3)",
+     "nominal": 3.0,
+     "tolerance": 0.3,
+     "model": 3.26,
+     "basis": "図面"
+    },
+    {
+     "variant": "uno_r4m",
+     "name": "USBの上の端 (0.73+6.4+3.88)",
+     "nominal": 11.01,
+     "tolerance": 0.05,
+     "model": 11.01,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "径は基板の穴 (端子の穴は推定)。上に重ねる基板では、同じ位置にピンが来る。10番と7番の間だけ 4.06 あく",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3.2,
+      "x": 24.13,
+      "y": -20.32
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3.2,
+      "x": -24.13,
+      "y": -19.05
+     },
+     {
+      "name": "取付穴 3",
+      "d": 3.2,
+      "x": -8.89,
+      "y": 31.75
+     },
+     {
+      "name": "取付穴 4",
+      "d": 3.2,
+      "x": 19.05,
+      "y": 31.75
+     },
+     {
+      "name": "D: SCL",
+      "d": 1,
+      "x": -24.13,
+      "y": -15.494
+     },
+     {
+      "name": "D: SDA",
+      "d": 1,
+      "x": -24.13,
+      "y": -12.954
+     },
+     {
+      "name": "D: AREF",
+      "d": 1,
+      "x": -24.13,
+      "y": -10.414
+     },
+     {
+      "name": "D: GND",
+      "d": 1,
+      "x": -24.13,
+      "y": -7.874
+     },
+     {
+      "name": "D: 13",
+      "d": 1,
+      "x": -24.13,
+      "y": -5.334
+     },
+     {
+      "name": "D: 12",
+      "d": 1,
+      "x": -24.13,
+      "y": -2.794
+     },
+     {
+      "name": "D: 11",
+      "d": 1,
+      "x": -24.13,
+      "y": -0.254
+     },
+     {
+      "name": "D: 10",
+      "d": 1,
+      "x": -24.13,
+      "y": 2.286
+     },
+     {
+      "name": "D: 9",
+      "d": 1,
+      "x": -24.13,
+      "y": 4.826
+     },
+     {
+      "name": "D: 8",
+      "d": 1,
+      "x": -24.13,
+      "y": 7.366
+     },
+     {
+      "name": "D: 7",
+      "d": 1,
+      "x": -24.13,
+      "y": 11.43
+     },
+     {
+      "name": "D: 6",
+      "d": 1,
+      "x": -24.13,
+      "y": 13.97
+     },
+     {
+      "name": "D: 5",
+      "d": 1,
+      "x": -24.13,
+      "y": 16.51
+     },
+     {
+      "name": "D: 4",
+      "d": 1,
+      "x": -24.13,
+      "y": 19.05
+     },
+     {
+      "name": "D: 3",
+      "d": 1,
+      "x": -24.13,
+      "y": 21.59
+     },
+     {
+      "name": "D: 2",
+      "d": 1,
+      "x": -24.13,
+      "y": 24.13
+     },
+     {
+      "name": "D: 1 TX",
+      "d": 1,
+      "x": -24.13,
+      "y": 26.67
+     },
+     {
+      "name": "D: 0 RX",
+      "d": 1,
+      "x": -24.13,
+      "y": 29.21
+     },
+     {
+      "name": "電源: BOOT",
+      "d": 1,
+      "x": 24.13,
+      "y": -6.35
+     },
+     {
+      "name": "電源: IOREF",
+      "d": 1,
+      "x": 24.13,
+      "y": -3.81
+     },
+     {
+      "name": "電源: RESET",
+      "d": 1,
+      "x": 24.13,
+      "y": -1.27
+     },
+     {
+      "name": "電源: 3.3V",
+      "d": 1,
+      "x": 24.13,
+      "y": 1.27
+     },
+     {
+      "name": "電源: 5V",
+      "d": 1,
+      "x": 24.13,
+      "y": 3.81
+     },
+     {
+      "name": "電源: GND",
+      "d": 1,
+      "x": 24.13,
+      "y": 6.35
+     },
+     {
+      "name": "電源: GND",
+      "d": 1,
+      "x": 24.13,
+      "y": 8.89
+     },
+     {
+      "name": "電源: VIN",
+      "d": 1,
+      "x": 24.13,
+      "y": 11.43
+     },
+     {
+      "name": "A0",
+      "d": 1,
+      "x": 24.13,
+      "y": 16.51
+     },
+     {
+      "name": "A1",
+      "d": 1,
+      "x": 24.13,
+      "y": 19.05
+     },
+     {
+      "name": "A2",
+      "d": 1,
+      "x": 24.13,
+      "y": 21.59
+     },
+     {
+      "name": "A3",
+      "d": 1,
+      "x": 24.13,
+      "y": 24.13
+     },
+     {
+      "name": "A4",
+      "d": 1,
+      "x": 24.13,
+      "y": 26.67
+     },
+     {
+      "name": "A5",
+      "d": 1,
+      "x": 24.13,
+      "y": 29.21
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "19項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 68.58×53.34×1.0",
+    "ソケットの上面までの高さ 8.5",
+    "USB と DC ジャックの張り出し"
+   ],
+   "official_cad": {
+    "label": "公式のCADデータ",
+    "url": "https://docs.arduino.cc/hardware/uno-r4-minima",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "nano",
+   "title": "Arduino Nano",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "109059",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g109059/"
+    }
+   ],
+   "mpn": "A000005",
+   "manufacturer": "Arduino",
+   "datasheet": {
+    "url": "https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf",
+    "version": "公式データシート (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "基板・端子・四隅の穴・全高は図面の数字どおり。部品は写真から採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y、ピンが −Z",
+   "terminals": "端子は 15本×2列、間隔 2.54、列の間 15.24。どの端子がどれかは、基板の表示と公式のピン配置図で確かめる",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形。抵抗などの一部は省略",
+    "基板の裏のランドは省略"
+   ],
+   "estimated": [
+    "部品の位置と大きさ (公式の写真から採寸)",
+    "部品の高さ",
+    "miniB の形と張り出し 1.9",
+    "下のピンの長さ 8.6 (図から採寸)"
+   ],
+   "cautions": [
+    "部品の高さは、USB などを除いて推定。ケースを作る前に実測する",
+    "ピンヘッダーを付けた形。奥の 2×3 (ICSP) は上向き",
+    "裏にも高さ約2の部品がある"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/nano.step"
+    ],
+    "stl": [
+     "STL/nano.stl"
+    ],
+    "source": [
+     "ソース/nano.asm.txt"
+    ],
+    "image": "画像/nano.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "nano",
+     "name": "幅",
+     "nominal": 18.0,
+     "tolerance": 0.02,
+     "model": 18.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "長さ",
+     "nominal": 43.2,
+     "tolerance": 0.02,
+     "model": 43.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "厚さ",
+     "nominal": 1.6,
+     "tolerance": 0.02,
+     "model": 1.6,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "四隅の穴 横",
+     "nominal": 15.24,
+     "tolerance": 0.02,
+     "model": 15.24,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "四隅の穴 縦",
+     "nominal": 40.64,
+     "tolerance": 0.02,
+     "model": 40.64,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "端子の列の間",
+     "nominal": 15.24,
+     "tolerance": 0.02,
+     "model": 15.24,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "端子の並び (2.54×14)",
+     "nominal": 35.56,
+     "tolerance": 0.02,
+     "model": 35.56,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "全高",
+     "nominal": 18.6,
+     "tolerance": 0.02,
+     "model": 18.6,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "樹脂の厚さ",
+     "nominal": 2.5,
+     "tolerance": 0.02,
+     "model": 2.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "ICSPの幅",
+     "nominal": 5.0,
+     "tolerance": 0.02,
+     "model": 5.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "nano",
+     "name": "ICSPの長さ",
+     "nominal": 7.62,
+     "tolerance": 0.02,
+     "model": 7.62,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "径は基板の穴 (端子の穴 φ1.0 は推定)",
+    "items": [
+     {
+      "name": "四隅の穴 1",
+      "d": 1.8,
+      "x": 7.62,
+      "y": -20.32
+     },
+     {
+      "name": "四隅の穴 2",
+      "d": 1.8,
+      "x": -7.62,
+      "y": -20.32
+     },
+     {
+      "name": "四隅の穴 3",
+      "d": 1.8,
+      "x": 7.62,
+      "y": 20.32
+     },
+     {
+      "name": "四隅の穴 4",
+      "d": 1.8,
+      "x": -7.62,
+      "y": 20.32
+     },
+     {
+      "name": "+X の列 1 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -17.78
+     },
+     {
+      "name": "+X の列 2 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -15.24
+     },
+     {
+      "name": "+X の列 3 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -12.7
+     },
+     {
+      "name": "+X の列 4 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -10.16
+     },
+     {
+      "name": "+X の列 5 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -7.62
+     },
+     {
+      "name": "+X の列 6 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -5.08
+     },
+     {
+      "name": "+X の列 7 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": -2.54
+     },
+     {
+      "name": "+X の列 8 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 0.0
+     },
+     {
+      "name": "+X の列 9 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 2.54
+     },
+     {
+      "name": "+X の列 10 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 5.08
+     },
+     {
+      "name": "+X の列 11 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 7.62
+     },
+     {
+      "name": "+X の列 12 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 10.16
+     },
+     {
+      "name": "+X の列 13 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 12.7
+     },
+     {
+      "name": "+X の列 14 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 15.24
+     },
+     {
+      "name": "+X の列 15 (USB 側から)",
+      "d": 1,
+      "x": 7.62,
+      "y": 17.78
+     },
+     {
+      "name": "−X の列 1 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -17.78
+     },
+     {
+      "name": "−X の列 2 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -15.24
+     },
+     {
+      "name": "−X の列 3 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -12.7
+     },
+     {
+      "name": "−X の列 4 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -10.16
+     },
+     {
+      "name": "−X の列 5 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -7.62
+     },
+     {
+      "name": "−X の列 6 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -5.08
+     },
+     {
+      "name": "−X の列 7 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": -2.54
+     },
+     {
+      "name": "−X の列 8 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 0.0
+     },
+     {
+      "name": "−X の列 9 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 2.54
+     },
+     {
+      "name": "−X の列 10 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 5.08
+     },
+     {
+      "name": "−X の列 11 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 7.62
+     },
+     {
+      "name": "−X の列 12 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 10.16
+     },
+     {
+      "name": "−X の列 13 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 12.7
+     },
+     {
+      "name": "−X の列 14 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 15.24
+     },
+     {
+      "name": "−X の列 15 (USB 側から)",
+      "d": 1,
+      "x": -7.62,
+      "y": 17.78
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "11項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 43.2×18×1.6",
+    "四隅の穴の間隔 40.64×15.24",
+    "端子の列の間 15.24",
+    "全高 18.6"
+   ],
+   "official_cad": {
+    "label": "公式のCADデータ",
+    "url": "https://docs.arduino.cc/hardware/nano",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "xiao_rp2040",
+   "title": "XIAO RP2040",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "117044",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g117044/"
+    }
+   ],
+   "mpn": "XIAO RP2040",
+   "manufacturer": "Seeed Studio",
+   "datasheet": {
+    "url": "https://wiki.seeedstudio.com/XIAO-RP2040/",
+    "version": "公式の説明ページ (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "公式ページの寸法と写真"
+   },
+   "datasheets_more": [
+    {
+     "url": "https://files.seeedstudio.com/wiki/Seeed-Studio-XIAO-ESP32/XIAO_ESP32C3_v1.2_Dimensioning.zip",
+     "version": "基板の形に使った XIAO ESP32C3 の公式図面",
+     "sha256": null
+    }
+   ],
+   "grade": "B",
+   "grade_reason": "外形は公式ページの数字 (21×17.8)。基板の穴は姉妹品の公式図面、部品は写真から採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y",
+   "terminals": "+X の列は USB 側から D0 D1 D2 D3 D4 D5 D6、−X の列は 5V GND 3V3 D10 D9 D8 D7",
+   "simplified": [
+    "印刷の文字と、裏面の部品・ランドは省略",
+    "シールドの上のラベルは白い無地",
+    "ピンヘッダーは付いていない形"
+   ],
+   "estimated": [
+    "基板の形と穴の位置 (大きさが同じ XIAO ESP32C3 の公式図面の値を使った)",
+    "基板の厚さ 1.0",
+    "部品の位置と大きさ (公式の写真から採寸)",
+    "部品の高さ",
+    "USB の形 (5077CR の形を使った)"
+   ],
+   "cautions": [
+    "高さは資料に数字がない。ケースを作る前に実測する",
+    "裏面にもランドがある。金属に直接置かない"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "公式ページの寸法と写真",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/xiao_rp2040.step"
+    ],
+    "stl": [
+     "STL/xiao_rp2040.stl"
+    ],
+    "source": [
+     "ソース/xiao_rp2040.asm.txt"
+    ],
+    "image": "画像/xiao_rp2040.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "xiao_rp2040",
+     "name": "幅 (商品ページ 17.8)",
+     "nominal": 17.8,
+     "tolerance": 0.05,
+     "model": 17.78,
+     "basis": "商品ページ"
+    },
+    {
+     "variant": "xiao_rp2040",
+     "name": "長さ (商品ページ 21)",
+     "nominal": 21.0,
+     "tolerance": 0.06,
+     "model": 20.955,
+     "basis": "商品ページ"
+    }
+   ],
+   "holes": {
+    "tolerance": "基板にある穴の位置 (姉妹品の公式図面)。端の半円の穴は x=±8.89",
+    "items": [
+     {
+      "name": "D0",
+      "d": 0.85,
+      "x": 7.62,
+      "y": -7.62
+     },
+     {
+      "name": "D1",
+      "d": 0.85,
+      "x": 7.62,
+      "y": -5.08
+     },
+     {
+      "name": "D2",
+      "d": 0.85,
+      "x": 7.62,
+      "y": -2.54
+     },
+     {
+      "name": "D3",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 0.0
+     },
+     {
+      "name": "D4",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 2.54
+     },
+     {
+      "name": "D5",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 5.08
+     },
+     {
+      "name": "D6 TX",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 7.62
+     },
+     {
+      "name": "5V",
+      "d": 0.85,
+      "x": -7.62,
+      "y": -7.62
+     },
+     {
+      "name": "GND",
+      "d": 0.85,
+      "x": -7.62,
+      "y": -5.08
+     },
+     {
+      "name": "3V3",
+      "d": 0.85,
+      "x": -7.62,
+      "y": -2.54
+     },
+     {
+      "name": "D10",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 0.0
+     },
+     {
+      "name": "D9",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 2.54
+     },
+     {
+      "name": "D8",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 5.08
+     },
+     {
+      "name": "D7 RX",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 7.62
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "2項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 21×17.8",
+    "基板の厚さ (推定 1.0)",
+    "シールドの高さ (推定 1.6)",
+    "USB の上面の高さ"
+   ],
+   "official_cad": {
+    "label": "公式の3Dデータ",
+    "url": "https://wiki.seeedstudio.com/XIAO-RP2040/",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "xiao_esp32s3",
+   "title": "XIAO ESP32S3",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "118078",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g118078/"
+    }
+   ],
+   "mpn": "XIAO ESP32S3",
+   "manufacturer": "Seeed Studio",
+   "datasheet": {
+    "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+    "version": "公式の説明ページ (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "公式ページの寸法と写真"
+   },
+   "datasheets_more": [
+    {
+     "url": "https://files.seeedstudio.com/wiki/Seeed-Studio-XIAO-ESP32/XIAO_ESP32C3_v1.2_Dimensioning.zip",
+     "version": "基板の形に使った XIAO ESP32C3 の公式図面",
+     "sha256": null
+    }
+   ],
+   "grade": "B",
+   "grade_reason": "外形は公式ページの数字 (21×17.8)。基板の穴は姉妹品の公式図面、部品は写真から採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB が −Y",
+   "terminals": "+X の列は USB 側から D0 D1 D2 D3 D4 D5 D6、−X の列は 5V GND 3V3 D10 D9 D8 D7",
+   "simplified": [
+    "印刷の文字と、裏面の部品・ランドは省略",
+    "シールドの上のラベルは白い無地",
+    "ピンヘッダーは付いていない形",
+    "アンテナと電線は含まない"
+   ],
+   "estimated": [
+    "基板の形と穴の位置 (大きさが同じ XIAO ESP32C3 の公式図面の値を使った)",
+    "基板の厚さ 1.0",
+    "部品の位置と大きさ (公式の写真から採寸)",
+    "部品の高さ",
+    "USB の形 (5077CR の形を使った)"
+   ],
+   "cautions": [
+    "高さは資料に数字がない。ケースを作る前に実測する",
+    "裏面にもランドがある。金属に直接置かない",
+    "カメラ付きの Sense は、上に拡張基板が重なるため高さが違う"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "公式ページの寸法と写真",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/xiao_esp32s3.step"
+    ],
+    "stl": [
+     "STL/xiao_esp32s3.stl"
+    ],
+    "source": [
+     "ソース/xiao_esp32s3.asm.txt"
+    ],
+    "image": "画像/xiao_esp32s3.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "xiao_esp32s3",
+     "name": "幅 (商品ページ 17.8)",
+     "nominal": 17.8,
+     "tolerance": 0.05,
+     "model": 17.78,
+     "basis": "商品ページ"
+    },
+    {
+     "variant": "xiao_esp32s3",
+     "name": "長さ (商品ページ 21)",
+     "nominal": 21.0,
+     "tolerance": 0.06,
+     "model": 20.955,
+     "basis": "商品ページ"
+    }
+   ],
+   "holes": {
+    "tolerance": "基板にある穴の位置 (姉妹品の公式図面)。端の半円の穴は x=±8.89",
+    "items": [
+     {
+      "name": "D0",
+      "d": 0.85,
+      "x": 7.62,
+      "y": -7.62
+     },
+     {
+      "name": "D1",
+      "d": 0.85,
+      "x": 7.62,
+      "y": -5.08
+     },
+     {
+      "name": "D2",
+      "d": 0.85,
+      "x": 7.62,
+      "y": -2.54
+     },
+     {
+      "name": "D3",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 0.0
+     },
+     {
+      "name": "D4",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 2.54
+     },
+     {
+      "name": "D5",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 5.08
+     },
+     {
+      "name": "D6 TX",
+      "d": 0.85,
+      "x": 7.62,
+      "y": 7.62
+     },
+     {
+      "name": "5V",
+      "d": 0.85,
+      "x": -7.62,
+      "y": -7.62
+     },
+     {
+      "name": "GND",
+      "d": 0.85,
+      "x": -7.62,
+      "y": -5.08
+     },
+     {
+      "name": "3V3",
+      "d": 0.85,
+      "x": -7.62,
+      "y": -2.54
+     },
+     {
+      "name": "D10",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 0.0
+     },
+     {
+      "name": "D9",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 2.54
+     },
+     {
+      "name": "D8",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 5.08
+     },
+     {
+      "name": "D7 RX",
+      "d": 0.85,
+      "x": -7.62,
+      "y": 7.62
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "2項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 21×17.8",
+    "基板の厚さ (推定 1.0)",
+    "シールドの高さ (推定 1.6)",
+    "USB の上面の高さ"
+   ],
+   "official_cad": {
+    "label": "公式の3Dデータ",
+    "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "fa130",
+   "title": "DCモーター FA-130RA-2270",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "106437",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g106437/"
+    }
+   ],
+   "mpn": "FA-130RA-2270",
+   "manufacturer": "MERCURY MOTOR",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/FA-130RA-2270_20190306.pdf",
+    "version": "ファイル名の日付 2019-03-06 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形と軸は図面の数字どおり",
+   "origin": "軸の中心と、前の取付面",
+   "orientation": "軸が +Z、平らな面が ±Y",
+   "terminals": "後ろの左右 (±X) に端子が1つずつ。極性で回る向きが変わる",
+   "simplified": [
+    "中の磁石・巻線・整流子は省略し、詰めた形",
+    "かしめと刻印は省略"
+   ],
+   "estimated": [
+    "缶の丸み",
+    "後ろの凸の高さ 1.9 (図から採寸)",
+    "端子の形"
+   ],
+   "cautions": [
+    "中が詰まっているので、体積から重さは計算できない",
+    "取付ねじの穴はない。平らな面と前の凸 (φ6.0) で位置を決める",
+    "130 の大きさのモーターでも、メーカーで軸の長さなどが違う"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "軸 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/fa130.step"
+    ],
+    "stl": [
+     "STL/fa130.stl"
+    ],
+    "source": [
+     "ソース/fa130.asm.txt"
+    ],
+    "image": "画像/fa130.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "fa130",
+     "name": "軸の全長",
+     "nominal": 38.0,
+     "tolerance": 0.02,
+     "model": 38.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "軸の出",
+     "nominal": 9.5,
+     "tolerance": 0.02,
+     "model": 9.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "軸の径",
+     "nominal": 2.0,
+     "tolerance": 0.02,
+     "model": 1.991,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "本体の径",
+     "nominal": 20.1,
+     "tolerance": 0.05,
+     "model": 20.1,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "平らな面の間",
+     "nominal": 15.0,
+     "tolerance": 0.02,
+     "model": 15.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "前の凸の高さ",
+     "nominal": 1.7,
+     "tolerance": 0.02,
+     "model": 1.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "前の凸の径",
+     "nominal": 6.0,
+     "tolerance": 0.05,
+     "model": 6.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "後ろの樹脂の長さ",
+     "nominal": 5.2,
+     "tolerance": 0.02,
+     "model": 5.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "上の突起の高さ",
+     "nominal": 1.04,
+     "tolerance": 0.02,
+     "model": 1.04,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "上の突起の幅",
+     "nominal": 8.5,
+     "tolerance": 0.02,
+     "model": 8.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "後ろの凸の径",
+     "nominal": 9.8,
+     "tolerance": 0.05,
+     "model": 9.791,
+     "basis": "図面"
+    },
+    {
+     "variant": "fa130",
+     "name": "後ろの凸の下",
+     "nominal": 4.0,
+     "tolerance": 0.02,
+     "model": 4.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "取付ねじの穴はない",
+    "items": []
+   },
+   "verification": {
+    "dimensions": "12項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "直径 20.1",
+    "平らな面の間 15.0",
+    "本体の長さ 24.8",
+    "前の凸 φ6.0×1.7",
+    "軸の出 9.5"
+   ]
+  },
+  {
+   "id": "re280",
+   "title": "DCモーター RE-280RA-2865",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "106438",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g106438/"
+    }
+   ],
+   "mpn": "RE-280RA-2865",
+   "manufacturer": "MERCURY MOTOR",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/RE-280.pdf",
+    "version": "12.10.22 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形・軸・取付穴の間隔は図面の数字どおり。前の凸の径は推定",
+   "origin": "軸の中心と、前の取付面",
+   "orientation": "軸が +Z",
+   "terminals": "後ろに端子が2つ (±Y)。極性で回る向きが変わる",
+   "simplified": [
+    "中の磁石・巻線・整流子は省略し、詰めた形",
+    "かしめと刻印は省略",
+    "缶の横の窓は省略"
+   ],
+   "estimated": [
+    "前の凸の径 6.15",
+    "取付穴の深さ 1.5",
+    "後ろの凸の高さ 1.8 (図から採寸)",
+    "端子の幅と長さ",
+    "缶と樹脂の境"
+   ],
+   "cautions": [
+    "中が詰まっているので、体積から重さは計算できない",
+    "前の凸の径は図面に数字がない。はめる穴を作る前に実測する",
+    "取付穴 φ2.3 のねじの種類は図面で確かめる"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "軸 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/re280.step"
+    ],
+    "stl": [
+     "STL/re280.stl"
+    ],
+    "source": [
+     "ソース/re280.asm.txt"
+    ],
+    "image": "画像/re280.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "re280",
+     "name": "軸の全長",
+     "nominal": 45.0,
+     "tolerance": 0.02,
+     "model": 45.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "軸の出",
+     "nominal": 11.5,
+     "tolerance": 0.02,
+     "model": 11.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "軸の径",
+     "nominal": 2.0,
+     "tolerance": 0.02,
+     "model": 1.991,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "本体の径",
+     "nominal": 24.2,
+     "tolerance": 0.05,
+     "model": 24.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "前の凸の高さ",
+     "nominal": 1.7,
+     "tolerance": 0.02,
+     "model": 1.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "本体の長さ",
+     "nominal": 30.5,
+     "tolerance": 0.02,
+     "model": 30.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "後ろの凸の径",
+     "nominal": 8.5,
+     "tolerance": 0.05,
+     "model": 8.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "端子の間 (外)",
+     "nominal": 18.5,
+     "tolerance": 0.02,
+     "model": 18.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "re280",
+     "name": "取付穴の間隔",
+     "nominal": 14.0,
+     "tolerance": 0.02,
+     "model": 14.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "モーター側の穴。相手の板に開ける穴は、使うねじに合わせる",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.3,
+      "x": 0,
+      "y": 7
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.3,
+      "x": 0,
+      "y": -7
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "9項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "直径 24.2",
+    "本体の長さ 30.5",
+    "前の凸の径 (推定 6.15)",
+    "取付穴の間隔 14.0",
+    "軸の出 11.5"
+   ]
+  },
+  {
+   "id": "ttmotor",
+   "title": "ギヤードモーター 1:48 (TTモーター)",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "118270",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g118270/"
+    }
+   ],
+   "mpn": "TTY1048D-06190",
+   "manufacturer": "TT MOTOR",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/TTY1048D_1120D.pdf",
+    "version": "資料に日付の記載を確認できず (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形・軸・穴の位置は図面の数字どおり。取付穴の径は採寸",
+   "origin": "出力軸の中心と、軸の出る面",
+   "orientation": "出力軸が +Z、モーターが +Y",
+   "terminals": "モーターの後ろに端子が2つ (モデルでは省略)",
+   "simplified": [
+    "中の歯車は省略し、詰めた形",
+    "モーターを押さえる帯と爪、リード線は省略"
+   ],
+   "estimated": [
+    "取付穴の径 3.0 (図から採寸)",
+    "角の丸み",
+    "モーターを抱える枠の厚さ 17.4 (図から採寸)",
+    "モーターの幅 20.1 (FA-130 と同じとした)",
+    "軸のねじ穴"
+   ],
+   "cautions": [
+    "中が詰まっているので、体積から重さは計算できない",
+    "同じ形の「TTモーター」は多くの会社が作っていて、軸や穴が少し違うことがある。使う品を測る",
+    "軸は片側だけに出る形"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "出力軸 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/ttmotor.step"
+    ],
+    "stl": [
+     "STL/ttmotor.stl"
+    ],
+    "source": [
+     "ソース/ttmotor.asm.txt"
+    ],
+    "image": "画像/ttmotor.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "ttmotor",
+     "name": "全長",
+     "nominal": 69.72,
+     "tolerance": 0.02,
+     "model": 69.721,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "幅",
+     "nominal": 22.4,
+     "tolerance": 0.02,
+     "model": 22.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "厚さ",
+     "nominal": 18.75,
+     "tolerance": 0.02,
+     "model": 18.75,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "背から軸の先",
+     "nominal": 27.58,
+     "tolerance": 0.02,
+     "model": 27.58,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "軸の径",
+     "nominal": 5.41,
+     "tolerance": 0.03,
+     "model": 5.41,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "二面幅",
+     "nominal": 3.73,
+     "tolerance": 0.02,
+     "model": 3.73,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "二面幅の長さ",
+     "nominal": 7.91,
+     "tolerance": 0.02,
+     "model": 7.91,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "耳の端から枠の上",
+     "nominal": 53.19,
+     "tolerance": 0.02,
+     "model": 53.19,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "耳の端から軸",
+     "nominal": 16.22,
+     "tolerance": 0.02,
+     "model": 16.22,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "耳の端から突起",
+     "nominal": 27.22,
+     "tolerance": 0.02,
+     "model": 27.22,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "突起の高さ",
+     "nominal": 1.97,
+     "tolerance": 0.02,
+     "model": 1.97,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "耳の端から取付穴",
+     "nominal": 36.23,
+     "tolerance": 0.02,
+     "model": 36.23,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "取付穴の横の端から",
+     "nominal": 2.43,
+     "tolerance": 0.02,
+     "model": 2.43,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "耳の端からねじ",
+     "nominal": 38.97,
+     "tolerance": 0.02,
+     "model": 38.97,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "ねじの横の端から",
+     "nominal": 5.08,
+     "tolerance": 0.02,
+     "model": 5.08,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "耳の穴の端から",
+     "nominal": 2.41,
+     "tolerance": 0.02,
+     "model": 2.41,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "後ろの凸と軸",
+     "nominal": 3.0,
+     "tolerance": 0.05,
+     "model": 3.001,
+     "basis": "図面"
+    },
+    {
+     "variant": "ttmotor",
+     "name": "モーターの厚さ",
+     "nominal": 15.0,
+     "tolerance": 0.02,
+     "model": 15.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "穴の位置は図面。取付穴の径は図から採寸",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3,
+      "x": -8.77,
+      "y": 20.01
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3,
+      "x": 8.77,
+      "y": 20.01
+     },
+     {
+      "name": "耳の穴",
+      "d": 3.04,
+      "x": 0,
+      "y": -13.81
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "18項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "軸の二面幅 3.73",
+    "軸の径 5.41",
+    "取付穴の間隔 17.54",
+    "取付穴の径 (推定 3.0)",
+    "厚さ 18.75",
+    "全長 69.72"
+   ]
+  },
+  {
+   "id": "mg996r",
+   "title": "サーボモーター MG996R",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "112534",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g112534/"
+    }
+   ],
+   "mpn": "MG996R",
+   "manufacturer": "Tower Pro",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/mg996r.pdf",
+    "version": "資料に日付の記載を確認できず (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "外形と取付穴は資料の数字どおり。資料の表と商品ページの大きさが少し違う",
+   "origin": "出力軸の軸線とフランジ下面の交点",
+   "orientation": "本体が −X 側に伸びる向き",
+   "terminals": "ケーブルの色と並びは資料で確かめる",
+   "simplified": [
+    "中のモーターと歯車は省略",
+    "ケーブルは根元だけ",
+    "銘板の文字は省略"
+   ],
+   "estimated": [
+    "フランジの幅 17.8 と厚さ 2.5",
+    "穴の切れ目の幅 2.8",
+    "上の面の段と、ボスの径",
+    "出力軸 25歯・外径 5.9 (この形のサーボで一般的な値)"
+   ],
+   "cautions": [
+    "中が詰まっているので、体積から重さは計算できない",
+    "商品ページの大きさは 40.7×19.7×42.9、資料の表は 40.9×20×42.7。取り付ける前に実測する",
+    "同じ名前で形の少し違う品が多い"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "出力軸 ±90° (動く範囲は資料で確かめる)",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/mg996r.step"
+    ],
+    "stl": [
+     "STL/mg996r.stl"
+    ],
+    "source": [
+     "ソース/mg996r.asm.txt"
+    ],
+    "image": "画像/mg996r.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "mg996r",
+     "name": "A 底から先",
+     "nominal": 42.7,
+     "tolerance": 0.02,
+     "model": 42.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "B 長さ",
+     "nominal": 40.9,
+     "tolerance": 0.02,
+     "model": 40.9,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "D 幅",
+     "nominal": 20.0,
+     "tolerance": 0.02,
+     "model": 20.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "E フランジ",
+     "nominal": 54.0,
+     "tolerance": 0.02,
+     "model": 54.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "F 底からフランジ",
+     "nominal": 26.8,
+     "tolerance": 0.02,
+     "model": 26.8,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "C 底から上の面",
+     "nominal": 37.0,
+     "tolerance": 0.02,
+     "model": 37.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "取付穴の横",
+     "nominal": 10.0,
+     "tolerance": 0.02,
+     "model": 10.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "取付穴の縦",
+     "nominal": 48.6,
+     "tolerance": 0.02,
+     "model": 48.6,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg996r",
+     "name": "軸から遠い穴",
+     "nominal": 34.35,
+     "tolerance": 0.02,
+     "model": 34.35,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "サーボ側の穴 (端まで切れ目がある)",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3.9,
+      "x": 14.25,
+      "y": 5
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3.9,
+      "x": 14.25,
+      "y": -5
+     },
+     {
+      "name": "取付穴 3",
+      "d": 3.9,
+      "x": -34.35,
+      "y": 5
+     },
+     {
+      "name": "取付穴 4",
+      "d": 3.9,
+      "x": -34.35,
+      "y": -5
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "9項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "本体 40.9×20",
+    "フランジの長さ 54",
+    "取付穴の間隔 48.6×10",
+    "穴から軸 14.25",
+    "底からフランジ下面 26.8",
+    "出力軸の外径 (推定 5.9)"
+   ]
+  },
+  {
+   "id": "fm90",
+   "title": "ギヤードモーター FM90 (サーボ形)",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "114801",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g114801/"
+    }
+   ],
+   "mpn": "FM90",
+   "manufacturer": "FEETECH",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/fm90.pdf",
+    "version": "V1.0 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "取付寸法は図面の数字どおり",
+   "origin": "出力軸の軸線とフランジ下面の交点",
+   "orientation": "本体が −X 側に伸びる向き",
+   "terminals": "2本線 (赤と黒)。制御回路はなく、DCモーターとして回す",
+   "simplified": [
+    "ケーブルは根元だけ",
+    "中のモーターと歯車は省略"
+   ],
+   "estimated": [
+    "スプラインの歯の深さと形",
+    "軸のねじ穴"
+   ],
+   "cautions": [
+    "外形の数字は FS90 と同じなので、同じ形を使った。角度は制御できない",
+    "中が詰まっているので、体積から重さは計算できない"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "出力軸 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/fm90.step"
+    ],
+    "stl": [
+     "STL/fm90.stl"
+    ],
+    "source": [
+     "ソース/fm90.asm.txt"
+    ],
+    "image": "画像/fm90.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "fm90",
+     "name": "長さ",
+     "nominal": 22.5,
+     "tolerance": 0.02,
+     "model": 22.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "幅",
+     "nominal": 12.1,
+     "tolerance": 0.02,
+     "model": 12.1,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "フランジ",
+     "nominal": 32.3,
+     "tolerance": 0.02,
+     "model": 32.3,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "底からフランジの下",
+     "nominal": 15.7,
+     "tolerance": 0.02,
+     "model": 15.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "底から軸の先",
+     "nominal": 29.7,
+     "tolerance": 0.02,
+     "model": 29.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "底から塔の上",
+     "nominal": 26.7,
+     "tolerance": 0.02,
+     "model": 26.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "取付穴の間隔",
+     "nominal": 27.7,
+     "tolerance": 0.02,
+     "model": 27.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "取付穴から軸",
+     "nominal": 8.7,
+     "tolerance": 0.02,
+     "model": 8.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "fm90",
+     "name": "軸の径",
+     "nominal": 4.86,
+     "tolerance": 0.05,
+     "model": 4.845,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "サーボ側の穴",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.2,
+      "x": 8.7,
+      "y": 0
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.2,
+      "x": -19,
+      "y": 0
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "9項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "取付穴の間隔 27.7",
+    "穴から軸 8.7",
+    "フランジ下から底 15.7",
+    "スプラインの外径 4.86"
+   ]
+  },
+  {
+   "id": "hcsr04",
+   "title": "超音波距離センサー HC-SR04",
+   "category": "センサー",
+   "akizuki": [
+    {
+     "code": "111009",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g111009/"
+    }
+   ],
+   "mpn": "HC-SR04",
+   "manufacturer": "Rainbow E-Technology",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/hc-sr04_v20.pdf",
+    "version": "V-2020 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板と穴の位置は図面の数字どおり。振動子の径と高さは一般的な値",
+   "origin": "基板の中心、裏の面",
+   "orientation": "振動子が +Z、ピンが −Y",
+   "terminals": "振動子側から見て左 (−X) から GND, Echo, Trig, VCC",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形",
+    "振動子の中の形は省略"
+   ],
+   "estimated": [
+    "基板の厚さ 1.6",
+    "振動子の径 16.0 と高さ 12.0",
+    "ピンの長さと、ピン・水晶の Y の位置",
+    "裏の IC と部品の位置 (写真から採寸)"
+   ],
+   "cautions": [
+    "同じ名前で作る会社と版が多く、基板の大きさや穴の位置が違うことがある。使う品を測る",
+    "パネルの穴は、振動子の実際の径を測ってから決める",
+    "部品の高さは推定。ケースを作る前に実測する"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/hcsr04.step"
+    ],
+    "stl": [
+     "STL/hcsr04.stl"
+    ],
+    "source": [
+     "ソース/hcsr04.asm.txt"
+    ],
+    "image": "画像/hcsr04.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "hcsr04",
+     "name": "長さ",
+     "nominal": 45.2,
+     "tolerance": 0.02,
+     "model": 45.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "幅",
+     "nominal": 20.4,
+     "tolerance": 0.02,
+     "model": 20.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "取付穴の横の間隔",
+     "nominal": 42.4,
+     "tolerance": 0.02,
+     "model": 42.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "取付穴の縦の間隔",
+     "nominal": 17.4,
+     "tolerance": 0.02,
+     "model": 17.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "振動子の足の横の間隔",
+     "nominal": 26.0,
+     "tolerance": 0.02,
+     "model": 26.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "振動子の足の縦の間隔",
+     "nominal": 10.0,
+     "tolerance": 0.02,
+     "model": 10.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "ピン4本の並び (2.54×3)",
+     "nominal": 7.62,
+     "tolerance": 0.02,
+     "model": 7.62,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "水晶の足の間",
+     "nominal": 5.08,
+     "tolerance": 0.02,
+     "model": 5.08,
+     "basis": "図面"
+    },
+    {
+     "variant": "hcsr04",
+     "name": "振動子の中心の間",
+     "nominal": 26.0,
+     "tolerance": 0.02,
+     "model": 26.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "ピンの Y の位置は図から採寸",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 1.8,
+      "x": -21.2,
+      "y": -8.7
+     },
+     {
+      "name": "取付穴 2",
+      "d": 1.8,
+      "x": 21.2,
+      "y": -8.7
+     },
+     {
+      "name": "取付穴 3",
+      "d": 1.8,
+      "x": -21.2,
+      "y": 8.7
+     },
+     {
+      "name": "取付穴 4",
+      "d": 1.8,
+      "x": 21.2,
+      "y": 8.7
+     },
+     {
+      "name": "GND",
+      "d": 1,
+      "x": -3.81,
+      "y": -8.6
+     },
+     {
+      "name": "Echo",
+      "d": 1,
+      "x": -1.27,
+      "y": -8.6
+     },
+     {
+      "name": "Trig",
+      "d": 1,
+      "x": 1.27,
+      "y": -8.6
+     },
+     {
+      "name": "VCC",
+      "d": 1,
+      "x": 3.81,
+      "y": -8.6
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "10項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 45.2×20.4",
+    "取付穴の間隔 42.4×17.4",
+    "振動子の径 (推定 16.0)",
+    "振動子の高さ (推定 12.0)",
+    "振動子の中心の間 26"
+   ]
+  },
+  {
+   "id": "pizero2w",
+   "title": "Raspberry Pi Zero 2 W",
+   "category": "マイコンボード",
+   "akizuki": [
+    {
+     "code": "117398",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g117398/"
+    }
+   ],
+   "mpn": "SC1176",
+   "manufacturer": "Raspberry Pi",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/raspberry-pi-zero-2-w-product-brief.pdf",
+    "version": "製品概要 (Product brief) (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板・取付穴・端子・コネクターの中心は図面の数字どおり。部品は図から採寸、高さは推定",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、USB と HDMI が −Y、microSD が −X",
+   "terminals": "2×20 の GPIO。1番は microSD 側の内側 (四角いめっき)、奇数番が内側の列",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形",
+    "microSD カードは含まない",
+    "カメラ用コネクターの端子は省略"
+   ],
+   "estimated": [
+    "基板の厚さ 1.4",
+    "取付穴の径 2.75 と、角の丸み 3",
+    "部品の位置と大きさ (図から採寸)",
+    "部品の高さ",
+    "mini HDMI の断面",
+    "microUSB の形 (ZX62 の形を使った)"
+   ],
+   "cautions": [
+    "公式の寸法図は PDF だけで、3Dデータは確認できなかった (2026-12-28)",
+    "ピンヘッダーは付いていない形。付いた品は Zero 2 WH",
+    "部品の高さは推定。ケースを作る前に実測する"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/pizero2w.step"
+    ],
+    "stl": [
+     "STL/pizero2w.stl"
+    ],
+    "source": [
+     "ソース/pizero2w.asm.txt"
+    ],
+    "image": "画像/pizero2w.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "pizero2w",
+     "name": "長さ",
+     "nominal": 65.0,
+     "tolerance": 0.02,
+     "model": 65.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "幅",
+     "nominal": 30.0,
+     "tolerance": 0.02,
+     "model": 30.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "取付穴の横の間隔 (29×2)",
+     "nominal": 58.0,
+     "tolerance": 0.02,
+     "model": 58.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "取付穴の縦の間隔",
+     "nominal": 23.0,
+     "tolerance": 0.02,
+     "model": 23.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "取付穴の端から",
+     "nominal": 3.5,
+     "tolerance": 0.02,
+     "model": 3.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "端子穴の数",
+     "nominal": 40.0,
+     "tolerance": 0.0,
+     "model": 40.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "端子の列の中心 (上の端から)",
+     "nominal": 3.5,
+     "tolerance": 0.02,
+     "model": 3.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "端子の中心 (取付穴から)",
+     "nominal": 29.0,
+     "tolerance": 0.02,
+     "model": 29.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "HDMIの中心 (左の端から)",
+     "nominal": 12.4,
+     "tolerance": 0.02,
+     "model": 12.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "USBの中心 (左の端から)",
+     "nominal": 41.4,
+     "tolerance": 0.02,
+     "model": 41.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "pizero2w",
+     "name": "電源の中心 (左の端から)",
+     "nominal": 54.0,
+     "tolerance": 0.02,
+     "model": 54.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "取付穴と端子の穴の径は採寸か推定",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.75,
+      "x": -29,
+      "y": -11.5
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.75,
+      "x": 29,
+      "y": -11.5
+     },
+     {
+      "name": "取付穴 3",
+      "d": 2.75,
+      "x": -29,
+      "y": 11.5
+     },
+     {
+      "name": "取付穴 4",
+      "d": 2.75,
+      "x": 29,
+      "y": 11.5
+     },
+     {
+      "name": "1",
+      "d": 1,
+      "x": -24.13,
+      "y": 10.23
+     },
+     {
+      "name": "2",
+      "d": 1,
+      "x": -24.13,
+      "y": 12.77
+     },
+     {
+      "name": "3",
+      "d": 1,
+      "x": -21.59,
+      "y": 10.23
+     },
+     {
+      "name": "4",
+      "d": 1,
+      "x": -21.59,
+      "y": 12.77
+     },
+     {
+      "name": "5",
+      "d": 1,
+      "x": -19.05,
+      "y": 10.23
+     },
+     {
+      "name": "6",
+      "d": 1,
+      "x": -19.05,
+      "y": 12.77
+     },
+     {
+      "name": "7",
+      "d": 1,
+      "x": -16.51,
+      "y": 10.23
+     },
+     {
+      "name": "8",
+      "d": 1,
+      "x": -16.51,
+      "y": 12.77
+     },
+     {
+      "name": "9",
+      "d": 1,
+      "x": -13.97,
+      "y": 10.23
+     },
+     {
+      "name": "10",
+      "d": 1,
+      "x": -13.97,
+      "y": 12.77
+     },
+     {
+      "name": "11",
+      "d": 1,
+      "x": -11.43,
+      "y": 10.23
+     },
+     {
+      "name": "12",
+      "d": 1,
+      "x": -11.43,
+      "y": 12.77
+     },
+     {
+      "name": "13",
+      "d": 1,
+      "x": -8.89,
+      "y": 10.23
+     },
+     {
+      "name": "14",
+      "d": 1,
+      "x": -8.89,
+      "y": 12.77
+     },
+     {
+      "name": "15",
+      "d": 1,
+      "x": -6.35,
+      "y": 10.23
+     },
+     {
+      "name": "16",
+      "d": 1,
+      "x": -6.35,
+      "y": 12.77
+     },
+     {
+      "name": "17",
+      "d": 1,
+      "x": -3.81,
+      "y": 10.23
+     },
+     {
+      "name": "18",
+      "d": 1,
+      "x": -3.81,
+      "y": 12.77
+     },
+     {
+      "name": "19",
+      "d": 1,
+      "x": -1.27,
+      "y": 10.23
+     },
+     {
+      "name": "20",
+      "d": 1,
+      "x": -1.27,
+      "y": 12.77
+     },
+     {
+      "name": "21",
+      "d": 1,
+      "x": 1.27,
+      "y": 10.23
+     },
+     {
+      "name": "22",
+      "d": 1,
+      "x": 1.27,
+      "y": 12.77
+     },
+     {
+      "name": "23",
+      "d": 1,
+      "x": 3.81,
+      "y": 10.23
+     },
+     {
+      "name": "24",
+      "d": 1,
+      "x": 3.81,
+      "y": 12.77
+     },
+     {
+      "name": "25",
+      "d": 1,
+      "x": 6.35,
+      "y": 10.23
+     },
+     {
+      "name": "26",
+      "d": 1,
+      "x": 6.35,
+      "y": 12.77
+     },
+     {
+      "name": "27",
+      "d": 1,
+      "x": 8.89,
+      "y": 10.23
+     },
+     {
+      "name": "28",
+      "d": 1,
+      "x": 8.89,
+      "y": 12.77
+     },
+     {
+      "name": "29",
+      "d": 1,
+      "x": 11.43,
+      "y": 10.23
+     },
+     {
+      "name": "30",
+      "d": 1,
+      "x": 11.43,
+      "y": 12.77
+     },
+     {
+      "name": "31",
+      "d": 1,
+      "x": 13.97,
+      "y": 10.23
+     },
+     {
+      "name": "32",
+      "d": 1,
+      "x": 13.97,
+      "y": 12.77
+     },
+     {
+      "name": "33",
+      "d": 1,
+      "x": 16.51,
+      "y": 10.23
+     },
+     {
+      "name": "34",
+      "d": 1,
+      "x": 16.51,
+      "y": 12.77
+     },
+     {
+      "name": "35",
+      "d": 1,
+      "x": 19.05,
+      "y": 10.23
+     },
+     {
+      "name": "36",
+      "d": 1,
+      "x": 19.05,
+      "y": 12.77
+     },
+     {
+      "name": "37",
+      "d": 1,
+      "x": 21.59,
+      "y": 10.23
+     },
+     {
+      "name": "38",
+      "d": 1,
+      "x": 21.59,
+      "y": 12.77
+     },
+     {
+      "name": "39",
+      "d": 1,
+      "x": 24.13,
+      "y": 10.23
+     },
+     {
+      "name": "40",
+      "d": 1,
+      "x": 24.13,
+      "y": 12.77
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "12項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 65×30",
+    "基板の厚さ (推定 1.4)",
+    "取付穴の間隔 58×23",
+    "HDMI の高さ (推定 3.3)",
+    "コネクターの張り出し"
+   ]
+  },
+  {
+   "id": "ae_pca9685",
+   "title": "16チャンネル サーボ&PWM駆動キット AE-PCA9685",
+   "category": "基板・モジュール",
+   "akizuki": [
+    {
+     "code": "110350",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g110350/"
+    }
+   ],
+   "mpn": "AE-PCA9685",
+   "manufacturer": "秋月電子通商",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/AE-PCA9685.pdf",
+    "version": "資料に日付の記載を確認できず (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板と取付穴は図面の数字どおり。端子と部品の位置は図から採寸",
+   "origin": "基板の中心、裏の面",
+   "orientation": "部品面が +Z、端子台が −Y",
+   "terminals": "CN1 は外側から GND, +5V, SIG が 0〜F の16組。左右の CN2・CN3 は奥から +5V, OE, SCL, SDA, GND, VCC",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形",
+    "ピンヘッダーの樹脂は、4組をつないだ箱の形"
+   ],
+   "estimated": [
+    "基板の厚さ 1.6",
+    "端子の位置 (図から採寸)",
+    "部品の位置と高さ",
+    "端子台の形 (同じ TB111 系の形を使った)",
+    "ピンの長さ"
+   ],
+   "cautions": [
+    "組み立てキット。ピンヘッダーと端子台を付けた形",
+    "部品の高さは推定。ケースを作る前に実測する"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/ae_pca9685.step"
+    ],
+    "stl": [
+     "STL/ae_pca9685.stl"
+    ],
+    "source": [
+     "ソース/ae_pca9685.asm.txt"
+    ],
+    "image": "画像/ae_pca9685.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "ae_pca9685",
+     "name": "長さ",
+     "nominal": 72.0,
+     "tolerance": 0.02,
+     "model": 72.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_pca9685",
+     "name": "幅",
+     "nominal": 33.0,
+     "tolerance": 0.02,
+     "model": 33.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_pca9685",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_pca9685",
+     "name": "取付穴の横の端から",
+     "nominal": 3.0,
+     "tolerance": 0.02,
+     "model": 3.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_pca9685",
+     "name": "取付穴の縦の端から",
+     "nominal": 3.0,
+     "tolerance": 0.02,
+     "model": 3.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_pca9685",
+     "name": "端子穴の数 (3×16+12)",
+     "nominal": 60.0,
+     "tolerance": 0.0,
+     "model": 60.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "端子の穴の径と位置は図から採寸",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3.2,
+      "x": -33,
+      "y": -13.5
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3.2,
+      "x": 33,
+      "y": -13.5
+     },
+     {
+      "name": "取付穴 3",
+      "d": 3.2,
+      "x": -33,
+      "y": 13.5
+     },
+     {
+      "name": "取付穴 4",
+      "d": 3.2,
+      "x": 33,
+      "y": 13.5
+     },
+     {
+      "name": "CN1 0 GND",
+      "d": 1,
+      "x": -22.7,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 0 +5V",
+      "d": 1,
+      "x": -22.7,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 0 SIG",
+      "d": 1,
+      "x": -22.7,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 1 GND",
+      "d": 1,
+      "x": -20.16,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 1 +5V",
+      "d": 1,
+      "x": -20.16,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 1 SIG",
+      "d": 1,
+      "x": -20.16,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 2 GND",
+      "d": 1,
+      "x": -17.62,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 2 +5V",
+      "d": 1,
+      "x": -17.62,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 2 SIG",
+      "d": 1,
+      "x": -17.62,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 3 GND",
+      "d": 1,
+      "x": -15.08,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 3 +5V",
+      "d": 1,
+      "x": -15.08,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 3 SIG",
+      "d": 1,
+      "x": -15.08,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 4 GND",
+      "d": 1,
+      "x": -10.0,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 4 +5V",
+      "d": 1,
+      "x": -10.0,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 4 SIG",
+      "d": 1,
+      "x": -10.0,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 5 GND",
+      "d": 1,
+      "x": -7.46,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 5 +5V",
+      "d": 1,
+      "x": -7.46,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 5 SIG",
+      "d": 1,
+      "x": -7.46,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 6 GND",
+      "d": 1,
+      "x": -4.92,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 6 +5V",
+      "d": 1,
+      "x": -4.92,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 6 SIG",
+      "d": 1,
+      "x": -4.92,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 7 GND",
+      "d": 1,
+      "x": -2.38,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 7 +5V",
+      "d": 1,
+      "x": -2.38,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 7 SIG",
+      "d": 1,
+      "x": -2.38,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 8 GND",
+      "d": 1,
+      "x": 2.65,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 8 +5V",
+      "d": 1,
+      "x": 2.65,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 8 SIG",
+      "d": 1,
+      "x": 2.65,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 9 GND",
+      "d": 1,
+      "x": 5.19,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 9 +5V",
+      "d": 1,
+      "x": 5.19,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 9 SIG",
+      "d": 1,
+      "x": 5.19,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 A GND",
+      "d": 1,
+      "x": 7.73,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 A +5V",
+      "d": 1,
+      "x": 7.73,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 A SIG",
+      "d": 1,
+      "x": 7.73,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 B GND",
+      "d": 1,
+      "x": 10.27,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 B +5V",
+      "d": 1,
+      "x": 10.27,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 B SIG",
+      "d": 1,
+      "x": 10.27,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 C GND",
+      "d": 1,
+      "x": 15.3,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 C +5V",
+      "d": 1,
+      "x": 15.3,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 C SIG",
+      "d": 1,
+      "x": 15.3,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 D GND",
+      "d": 1,
+      "x": 17.84,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 D +5V",
+      "d": 1,
+      "x": 17.84,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 D SIG",
+      "d": 1,
+      "x": 17.84,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 E GND",
+      "d": 1,
+      "x": 20.38,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 E +5V",
+      "d": 1,
+      "x": 20.38,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 E SIG",
+      "d": 1,
+      "x": 20.38,
+      "y": 7.01
+     },
+     {
+      "name": "CN1 F GND",
+      "d": 1,
+      "x": 22.92,
+      "y": 12.09
+     },
+     {
+      "name": "CN1 F +5V",
+      "d": 1,
+      "x": 22.92,
+      "y": 9.55
+     },
+     {
+      "name": "CN1 F SIG",
+      "d": 1,
+      "x": 22.92,
+      "y": 7.01
+     },
+     {
+      "name": "CN2 +5V",
+      "d": 1,
+      "x": -30.2,
+      "y": 4.58
+     },
+     {
+      "name": "CN2 OE",
+      "d": 1,
+      "x": -30.2,
+      "y": 2.04
+     },
+     {
+      "name": "CN2 SCL",
+      "d": 1,
+      "x": -30.2,
+      "y": -0.5
+     },
+     {
+      "name": "CN2 SDA",
+      "d": 1,
+      "x": -30.2,
+      "y": -3.04
+     },
+     {
+      "name": "CN2 GND",
+      "d": 1,
+      "x": -30.2,
+      "y": -5.58
+     },
+     {
+      "name": "CN2 VCC",
+      "d": 1,
+      "x": -30.2,
+      "y": -8.12
+     },
+     {
+      "name": "CN3 +5V",
+      "d": 1,
+      "x": 30.7,
+      "y": 4.58
+     },
+     {
+      "name": "CN3 OE",
+      "d": 1,
+      "x": 30.7,
+      "y": 2.04
+     },
+     {
+      "name": "CN3 SCL",
+      "d": 1,
+      "x": 30.7,
+      "y": -0.5
+     },
+     {
+      "name": "CN3 SDA",
+      "d": 1,
+      "x": 30.7,
+      "y": -3.04
+     },
+     {
+      "name": "CN3 GND",
+      "d": 1,
+      "x": 30.7,
+      "y": -5.58
+     },
+     {
+      "name": "CN3 VCC",
+      "d": 1,
+      "x": 30.7,
+      "y": -8.12
+     },
+     {
+      "name": "CN4 GND",
+      "d": 1.3,
+      "x": 15.8,
+      "y": -12.4
+     },
+     {
+      "name": "CN4 +5V",
+      "d": 1.3,
+      "x": 20.88,
+      "y": -12.4
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "6項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 72×33",
+    "取付穴の間隔 66×27",
+    "ピンの先までの高さ",
+    "端子台の高さ"
+   ]
+  },
+  {
+   "id": "ae_vl53l0x",
+   "title": "レーザー測距センサーモジュール AE-VL53L0X",
+   "category": "センサー",
+   "akizuki": [
+    {
+     "code": "112590",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g112590/"
+    }
+   ],
+   "mpn": "AE-VL53L0X",
+   "manufacturer": "秋月電子通商",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/AE-VL53L0X_20180112_01.pdf",
+    "version": "2018-01-12 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "基板と取付穴は図面の数字どおり。部品は図から採寸",
+   "origin": "2つの取付穴の中央、裏の面",
+   "orientation": "センサーが +Z、コネクターの口が −X",
+   "terminals": "コネクターは +Y 側から +V, GND, SDA, SCL, XSHUT, GPIO1",
+   "simplified": [
+    "印刷の文字、配線、細い通し穴は省略",
+    "小さい部品は箱の形",
+    "センサーの窓は、丸い印だけ"
+   ],
+   "estimated": [
+    "基板の厚さ 1.6",
+    "横に出た部分の高さ 14.2 (図から採寸)",
+    "コネクターの大きさ (幅10.5・奥行7・高さ4.3)",
+    "部品の位置と高さ"
+   ],
+   "cautions": [
+    "ロットにより外観が違うことがある (商品ページの注意書き)",
+    "VL53L1X の版 (114249) は基板の寸法が同じだが、センサーが違う",
+    "部品の高さは推定。ケースを作る前に実測する"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/ae_vl53l0x.step"
+    ],
+    "stl": [
+     "STL/ae_vl53l0x.stl"
+    ],
+    "source": [
+     "ソース/ae_vl53l0x.asm.txt"
+    ],
+    "image": "画像/ae_vl53l0x.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "ae_vl53l0x",
+     "name": "全体の幅",
+     "nominal": 20.0,
+     "tolerance": 0.02,
+     "model": 20.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_vl53l0x",
+     "name": "全体の長さ",
+     "nominal": 30.0,
+     "tolerance": 0.02,
+     "model": 30.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_vl53l0x",
+     "name": "縦の部分の幅",
+     "nominal": 12.0,
+     "tolerance": 0.02,
+     "model": 12.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_vl53l0x",
+     "name": "取付穴の数",
+     "nominal": 2.0,
+     "tolerance": 0.0,
+     "model": 2.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_vl53l0x",
+     "name": "取付穴の横の端から",
+     "nominal": 6.0,
+     "tolerance": 0.02,
+     "model": 6.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_vl53l0x",
+     "name": "取付穴の上の端から",
+     "nominal": 5.0,
+     "tolerance": 0.02,
+     "model": 5.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "ae_vl53l0x",
+     "name": "センサーの中心 (下の端から)",
+     "nominal": 15.0,
+     "tolerance": 0.03,
+     "model": 15.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "図面に穴の公差の指定がない",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3.2,
+      "x": 0,
+      "y": -10
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3.2,
+      "x": 0,
+      "y": 10
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "7項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "基板 20×30",
+    "縦の部分の幅 12",
+    "取付穴の間隔 20",
+    "コネクターの高さ (推定 4.3)",
+    "センサーの上面までの高さ"
+   ]
+  },
+  {
+   "id": "fs90r_wheel",
+   "title": "タイヤ FS90R-W (φ60)",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "113207",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g113207/"
+    }
+   ],
+   "mpn": "FS90R-W",
+   "manufacturer": "FEETECH",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/fs90r-w.pdf",
+    "version": "資料に日付の記載を確認できず (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "B",
+   "grade_reason": "直径・幅・取付穴の間隔は資料の数字どおり。ほかは図から採寸",
+   "origin": "軸の中心と、サーボ側の面",
+   "orientation": "軸が Z。サーボは −Z 側",
+   "terminals": "-",
+   "simplified": [
+    "サーボの軸をはめる歯は、φ4.9 の丸穴で代用",
+    "タイヤの細かい歯は近い形"
+   ],
+   "estimated": [
+    "ハブと縁の径",
+    "取付穴の径 3.3",
+    "軸をはめる穴の深さ 3.2",
+    "タイヤの内側の溝の形",
+    "タイヤの歯の数 90"
+   ],
+   "cautions": [
+    "資料には φ60 と φ56 がある。本文は「タイヤを含めて60」なので、56 はホイールだけの径と読んだ",
+    "軸にはめる部分はそのまま印刷に使えない。歯の形を実物に合わせる"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/fs90r_wheel.step"
+    ],
+    "stl": [
+     "STL/fs90r_wheel.stl"
+    ],
+    "source": [
+     "ソース/fs90r_wheel.asm.txt"
+    ],
+    "image": "画像/fs90r_wheel.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "fs90r_wheel",
+     "name": "直径",
+     "nominal": 60.0,
+     "tolerance": 0.05,
+     "model": 60.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fs90r_wheel",
+     "name": "幅 (商品ページ 8)",
+     "nominal": 8.0,
+     "tolerance": 0.02,
+     "model": 8.0,
+     "basis": "商品ページ"
+    },
+    {
+     "variant": "fs90r_wheel",
+     "name": "ホイールの幅",
+     "nominal": 8.0,
+     "tolerance": 0.02,
+     "model": 8.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fs90r_wheel",
+     "name": "ホイールの山の径",
+     "nominal": 56.0,
+     "tolerance": 0.05,
+     "model": 56.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fs90r_wheel",
+     "name": "取付穴の間隔 (1/2インチ)",
+     "nominal": 12.7,
+     "tolerance": 0.02,
+     "model": 12.7,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "径は図から採寸",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3.3,
+      "x": -6.35,
+      "y": 0
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3.3,
+      "x": 6.35,
+      "y": 0
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "5項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "タイヤの直径 60",
+    "ホイールだけの径 (56 と読んだ)",
+    "幅 8",
+    "取付穴の間隔 12.7"
+   ]
+  },
+  {
+   "id": "sol0420",
+   "title": "ソレノイド 5V ZHO-0420S-05A4.5 (プッシュ型)",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "110761",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g110761/"
+    }
+   ],
+   "mpn": "ZHO-0420S-05A4.5",
+   "manufacturer": "ZonHen",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/ZHO-0420S-05A4.5(5V).pdf",
+    "version": "版 B (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "枠・鉄心・穴の位置は図面の数字どおり。板の厚さなどは採寸",
+   "origin": "軸の中心と、枠の底の面",
+   "orientation": "押し棒が −Z へ出る。穴のある面が +X",
+   "terminals": "リード線2本 (黒)、PH 2.0 の2ピン。線とコネクターは省略",
+   "simplified": [
+    "コイルは詰めた形",
+    "戻しばねは、重ねた輪で代用",
+    "リード線は省略"
+   ],
+   "estimated": [
+    "枠の板の厚さ 1.0 と 1.1",
+    "爪の形",
+    "コイルの外形 (写真から採寸)",
+    "止め輪の大きさと位置",
+    "穴のねじの有無"
+   ],
+   "cautions": [
+    "通電して押し出した位置の形。切ると、ばねで +Z へ戻る",
+    "穴の片側だけを図のとおり作った。反対の面に穴があるかは図で確かめられない",
+    "中が詰まっているので、体積から重さは計算できない"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "モデルは固定 (押し出した位置)",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/sol0420.step"
+    ],
+    "stl": [
+     "STL/sol0420.stl"
+    ],
+    "source": [
+     "ソース/sol0420.asm.txt"
+    ],
+    "image": "画像/sol0420.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "sol0420",
+     "name": "枠の幅",
+     "nominal": 12.0,
+     "tolerance": 0.02,
+     "model": 12.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "枠の奥行",
+     "nominal": 11.0,
+     "tolerance": 0.02,
+     "model": 11.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "爪までの高さ",
+     "nominal": 20.5,
+     "tolerance": 0.02,
+     "model": 20.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "上の板までの高さ",
+     "nominal": 20.0,
+     "tolerance": 0.02,
+     "model": 20.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "鉄心の全長",
+     "nominal": 29.1,
+     "tolerance": 0.02,
+     "model": 29.1,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "板から鉄心の先",
+     "nominal": 4.2,
+     "tolerance": 0.02,
+     "model": 4.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "凸から頭まで",
+     "nominal": 3.5,
+     "tolerance": 0.02,
+     "model": 3.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "鉄心の径",
+     "nominal": 4.0,
+     "tolerance": 0.02,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "押し棒の頭の径",
+     "nominal": 3.0,
+     "tolerance": 0.03,
+     "model": 3.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "押し棒の径",
+     "nominal": 1.6,
+     "tolerance": 0.02,
+     "model": 1.6,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "穴の数",
+     "nominal": 2.0,
+     "tolerance": 0.0,
+     "model": 2.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "穴の横の間",
+     "nominal": 6.0,
+     "tolerance": 0.02,
+     "model": 6.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "穴の縦の間",
+     "nominal": 10.0,
+     "tolerance": 0.02,
+     "model": 10.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sol0420",
+     "name": "底から下の穴",
+     "nominal": 5.0,
+     "tolerance": 0.02,
+     "model": 5.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "穴は枠の横の面 (+X) にある。中心は (Y,Z)=(−3,5) と (3,15)、φ1.5",
+    "items": []
+   },
+   "verification": {
+    "dimensions": "14項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "枠 12×11×20.5",
+    "穴の間隔 6 と 10",
+    "穴の径 1.5",
+    "押し棒の出る長さ"
+   ]
+  },
+  {
+   "id": "loadcell_sc616c",
+   "title": "ロードセル SC616C 500g (ビーム型)",
+   "category": "センサー",
+   "akizuki": [
+    {
+     "code": "112532",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g112532/"
+    }
+   ],
+   "mpn": "SC616C-500g",
+   "manufacturer": "Sensor and Control",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/SC616C-500g%20load%20cell.pdf",
+    "version": "2024 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形とねじ穴の位置は図面の数字どおり。中のくり抜きは採寸",
+   "origin": "梁の中心、下の面",
+   "orientation": "長手が X、荷重の向きが Z",
+   "terminals": "赤 = 電源+、黒 = 電源−、緑 = 信号+、白 = 信号−",
+   "simplified": [
+    "ひずみゲージは省略",
+    "ねじ穴は、ねじ山なしの φ2.5",
+    "リード線は根元だけ"
+   ],
+   "estimated": [
+    "くり抜きの円の径 4.9 と、首の高さ 3.2",
+    "シリコーンの厚さ 1.0 (図面は上下 1.3 未満、横 2 未満)",
+    "ねじの下穴の径"
+   ],
+   "cautions": [
+    "幅は図面に 9.3 (旧) と 9.0 (新) の2つがある。モデルは 9.0",
+    "くり抜きの形は推定を含むので、たわみや強さの計算には使えない",
+    "同じ形で定格の違う品 (1kg・3kg) がある"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/loadcell_sc616c.step"
+    ],
+    "stl": [
+     "STL/loadcell_sc616c.stl"
+    ],
+    "source": [
+     "ソース/loadcell_sc616c.asm.txt"
+    ],
+    "image": "画像/loadcell_sc616c.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "loadcell_sc616c",
+     "name": "長さ",
+     "nominal": 45.0,
+     "tolerance": 0.02,
+     "model": 45.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "loadcell_sc616c",
+     "name": "幅 (新しい方)",
+     "nominal": 9.0,
+     "tolerance": 0.02,
+     "model": 9.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "loadcell_sc616c",
+     "name": "厚さ",
+     "nominal": 6.0,
+     "tolerance": 0.02,
+     "model": 6.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "loadcell_sc616c",
+     "name": "ねじ穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "loadcell_sc616c",
+     "name": "ねじ穴の間隔 端",
+     "nominal": 7.4,
+     "tolerance": 0.02,
+     "model": 7.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "loadcell_sc616c",
+     "name": "ねじ穴の間隔 中",
+     "nominal": 22.0,
+     "tolerance": 0.02,
+     "model": 22.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "loadcell_sc616c",
+     "name": "くり抜きの円の間",
+     "nominal": 7.0,
+     "tolerance": 0.02,
+     "model": 7.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "M3 のねじ穴。径は下穴の一般的な値。相手の板に開ける穴は、使うねじに合わせる",
+    "items": [
+     {
+      "name": "M3 1",
+      "d": 2.5,
+      "x": -18.4,
+      "y": 0
+     },
+     {
+      "name": "M3 2",
+      "d": 2.5,
+      "x": -11,
+      "y": 0
+     },
+     {
+      "name": "M3 3",
+      "d": 2.5,
+      "x": 11,
+      "y": 0
+     },
+     {
+      "name": "M3 4",
+      "d": 2.5,
+      "x": 18.4,
+      "y": 0
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "7項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "45×9.0×6 (旧は幅 9.3)",
+    "ねじ穴の間隔 7.4 / 22 / 7.4",
+    "シリコーンを含む厚さ"
+   ]
+  },
+  {
+   "id": "matrix8x8",
+   "title": "8×8 ドットマトリクスLED OSL641501-ARA (38mm角)",
+   "category": "表示器",
+   "akizuki": [
+    {
+     "code": "105163",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g105163/"
+    }
+   ],
+   "mpn": "OSL641501-ARA",
+   "manufacturer": "OptoSupply",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/OSL641501-XX_VER_A.1.2.pdf",
+    "version": "VER A.1.2 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形・点・ピンの位置は図面の数字どおり。裏の足の形は採寸",
+   "origin": "中央、基板に当たる面",
+   "orientation": "光る面が +Z、ピン1〜8 が −Y",
+   "terminals": "点の側から見て、−Y の列が左 (−X) から 1〜8、+Y の列が右から 9〜16",
+   "simplified": [
+    "横の小さな印と凸は省略",
+    "点は消えた時の色"
+   ],
+   "estimated": [
+    "裏の四隅の足 4×4 と高さ 2.4 (図から採寸)",
+    "ピンの中の長さ"
+   ],
+   "cautions": [
+    "±0.25 (図面の共通の公差)",
+    "同じ形で色と極性の違う品がある: 青・緑・黄など (OSL641501-xx)"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": null,
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/matrix8x8.step"
+    ],
+    "stl": [
+     "STL/matrix8x8.stl"
+    ],
+    "source": [
+     "ソース/matrix8x8.asm.txt"
+    ],
+    "image": "画像/matrix8x8.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "matrix8x8",
+     "name": "横",
+     "nominal": 37.9,
+     "tolerance": 0.02,
+     "model": 37.9,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "縦",
+     "nominal": 37.9,
+     "tolerance": 0.02,
+     "model": 37.9,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "高さ",
+     "nominal": 10.2,
+     "tolerance": 0.02,
+     "model": 10.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "点の数",
+     "nominal": 64.0,
+     "tolerance": 0.0,
+     "model": 64.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "点の並び (4.76×7)",
+     "nominal": 33.32,
+     "tolerance": 0.02,
+     "model": 33.32,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "ピンの数",
+     "nominal": 16.0,
+     "tolerance": 0.0,
+     "model": 16.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "ピンの並び (2.54×7)",
+     "nominal": 17.78,
+     "tolerance": 0.02,
+     "model": 17.78,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "ピンの列の間",
+     "nominal": 28.4,
+     "tolerance": 0.02,
+     "model": 28.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "matrix8x8",
+     "name": "ピンの出 (最小)",
+     "nominal": 3.0,
+     "tolerance": 0.02,
+     "model": 3.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "基板に開ける穴の目安。ピンは φ0.5",
+    "items": [
+     {
+      "name": "1",
+      "d": 0.8,
+      "x": -8.89,
+      "y": -14.2
+     },
+     {
+      "name": "2",
+      "d": 0.8,
+      "x": -6.35,
+      "y": -14.2
+     },
+     {
+      "name": "3",
+      "d": 0.8,
+      "x": -3.81,
+      "y": -14.2
+     },
+     {
+      "name": "4",
+      "d": 0.8,
+      "x": -1.27,
+      "y": -14.2
+     },
+     {
+      "name": "5",
+      "d": 0.8,
+      "x": 1.27,
+      "y": -14.2
+     },
+     {
+      "name": "6",
+      "d": 0.8,
+      "x": 3.81,
+      "y": -14.2
+     },
+     {
+      "name": "7",
+      "d": 0.8,
+      "x": 6.35,
+      "y": -14.2
+     },
+     {
+      "name": "8",
+      "d": 0.8,
+      "x": 8.89,
+      "y": -14.2
+     },
+     {
+      "name": "16",
+      "d": 0.8,
+      "x": -8.89,
+      "y": 14.2
+     },
+     {
+      "name": "15",
+      "d": 0.8,
+      "x": -6.35,
+      "y": 14.2
+     },
+     {
+      "name": "14",
+      "d": 0.8,
+      "x": -3.81,
+      "y": 14.2
+     },
+     {
+      "name": "13",
+      "d": 0.8,
+      "x": -1.27,
+      "y": 14.2
+     },
+     {
+      "name": "12",
+      "d": 0.8,
+      "x": 1.27,
+      "y": 14.2
+     },
+     {
+      "name": "11",
+      "d": 0.8,
+      "x": 3.81,
+      "y": 14.2
+     },
+     {
+      "name": "10",
+      "d": 0.8,
+      "x": 6.35,
+      "y": 14.2
+     },
+     {
+      "name": "9",
+      "d": 0.8,
+      "x": 8.89,
+      "y": 14.2
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "9項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "外形 37.90×37.90",
+    "高さ 10.2",
+    "ピンの列の間 28.40",
+    "ピンの長さ (3.0 以上)"
+   ]
+  },
+  {
+   "id": "fan3010",
+   "title": "DCファン 5V 30×30×10mm YDH3010C05",
+   "category": "放熱",
+   "akizuki": [
+    {
+     "code": "114183",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g114183/"
+    }
+   ],
+   "mpn": "YDH3010C05",
+   "manufacturer": "YCCFAN",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/YDH3010C05.pdf",
+    "version": "20190122006-1 (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形と取付穴は図面の数字どおり。羽根の形は見た目に合わせた",
+   "origin": "中央、ラベル側の面",
+   "orientation": "風は +Z から −Z (ラベル側) へ。リード線が −Y",
+   "terminals": "赤 = +5V、黒 = GND",
+   "simplified": [
+    "リード線は根元だけ",
+    "ラベルの文字は省略",
+    "中のモーターは省略"
+   ],
+   "estimated": [
+    "口の径 28.6",
+    "羽根の形",
+    "羽根車の軸の径 16.5",
+    "支えの幅と厚さ"
+   ],
+   "cautions": [
+    "厚さは図面が 10.5±0.3、商品名と仕様の表は 10。モデルは 10.5",
+    "羽根の形は推定なので、風の計算には使えない"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "羽根 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/fan3010.step"
+    ],
+    "stl": [
+     "STL/fan3010.stl"
+    ],
+    "source": [
+     "ソース/fan3010.asm.txt"
+    ],
+    "image": "画像/fan3010.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "fan3010",
+     "name": "横",
+     "nominal": 30.0,
+     "tolerance": 0.02,
+     "model": 30.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fan3010",
+     "name": "縦",
+     "nominal": 30.0,
+     "tolerance": 0.02,
+     "model": 30.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fan3010",
+     "name": "厚さ",
+     "nominal": 10.5,
+     "tolerance": 0.02,
+     "model": 10.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "fan3010",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fan3010",
+     "name": "取付穴の横の間隔",
+     "nominal": 24.0,
+     "tolerance": 0.02,
+     "model": 24.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "fan3010",
+     "name": "取付穴の縦の間隔",
+     "nominal": 24.0,
+     "tolerance": 0.02,
+     "model": 24.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "図面 φ3.0±0.2、間隔 24±0.3",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 3,
+      "x": -12,
+      "y": -12
+     },
+     {
+      "name": "取付穴 2",
+      "d": 3,
+      "x": 12,
+      "y": -12
+     },
+     {
+      "name": "取付穴 3",
+      "d": 3,
+      "x": -12,
+      "y": 12
+     },
+     {
+      "name": "取付穴 4",
+      "d": 3,
+      "x": 12,
+      "y": 12
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "6項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "外形 30×30",
+    "厚さ (図面 10.5)",
+    "取付穴の間隔 24",
+    "取付穴の径 3.0"
+   ]
+  },
+  {
+   "id": "sts3032",
+   "title": "シリアルサーボ STS3032",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "116311",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g116311/"
+    }
+   ],
+   "mpn": "STS3032",
+   "manufacturer": "FEETECH",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/STS3032%20SPEC.pdf",
+    "version": "A/0 (2020-06-08) (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形と、軸から穴までの距離は図面の数字どおり。穴の横の間隔は採寸",
+   "origin": "出力軸の軸線とフランジ下面の交点",
+   "orientation": "本体が −X 側に伸びる向き",
+   "terminals": "3本線 (信号・電源・GND)。並びは資料で確かめる",
+   "simplified": [
+    "ケーブルは根元だけ",
+    "中のモーターと歯車は省略",
+    "付属のホーンは含まない"
+   ],
+   "estimated": [
+    "取付穴の横の間隔 7.1",
+    "穴の横の切れ目 2.1×3.4",
+    "軸のまわりの台 φ9.0",
+    "歯の形と、軸のねじ穴の深さ"
+   ],
+   "cautions": [
+    "取付穴の横の間隔は図面に数字がない。取付部品を作る前に実測する",
+    "中が詰まっているので、体積から重さは計算できない"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "出力軸 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/sts3032.step"
+    ],
+    "stl": [
+     "STL/sts3032.stl"
+    ],
+    "source": [
+     "ソース/sts3032.asm.txt"
+    ],
+    "image": "画像/sts3032.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "sts3032",
+     "name": "本体の長さ",
+     "nominal": 23.0,
+     "tolerance": 0.02,
+     "model": 23.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "幅",
+     "nominal": 12.0,
+     "tolerance": 0.02,
+     "model": 12.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "フランジの長さ",
+     "nominal": 32.0,
+     "tolerance": 0.02,
+     "model": 32.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "底からフランジの下",
+     "nominal": 20.5,
+     "tolerance": 0.02,
+     "model": 20.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "底からフランジの上",
+     "nominal": 22.0,
+     "tolerance": 0.02,
+     "model": 22.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "底から軸の先",
+     "nominal": 31.9,
+     "tolerance": 0.02,
+     "model": 31.9,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "軸の出",
+     "nominal": 3.4,
+     "tolerance": 0.02,
+     "model": 3.4,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "底から上の面",
+     "nominal": 27.5,
+     "tolerance": 0.02,
+     "model": 27.5,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "軸から本体の端",
+     "nominal": 5.71,
+     "tolerance": 0.02,
+     "model": 5.71,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "取付穴の数",
+     "nominal": 4.0,
+     "tolerance": 0.0,
+     "model": 4.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "軸から近い穴",
+     "nominal": 8.21,
+     "tolerance": 0.02,
+     "model": 8.21,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "軸から遠い穴",
+     "nominal": 19.79,
+     "tolerance": 0.02,
+     "model": 19.79,
+     "basis": "図面"
+    },
+    {
+     "variant": "sts3032",
+     "name": "軸の外径",
+     "nominal": 4.95,
+     "tolerance": 0.05,
+     "model": 4.941,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "サーボ側の穴。Y は図から採寸",
+    "items": [
+     {
+      "name": "取付穴 1",
+      "d": 2.5,
+      "x": 8.21,
+      "y": -3.55
+     },
+     {
+      "name": "取付穴 2",
+      "d": 2.5,
+      "x": 8.21,
+      "y": 3.55
+     },
+     {
+      "name": "取付穴 3",
+      "d": 2.5,
+      "x": -19.79,
+      "y": -3.55
+     },
+     {
+      "name": "取付穴 4",
+      "d": 2.5,
+      "x": -19.79,
+      "y": 3.55
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "13項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "本体 23×12",
+    "フランジ 32×1.5",
+    "取付穴の横の間隔 (推定 7.1)",
+    "軸から穴 8.21 / 19.79",
+    "底から軸の先 31.9"
+   ]
+  },
+  {
+   "id": "mg1012",
+   "title": "DCギヤードモーター 1:50 MG1012 (N20 サイズ)",
+   "category": "モーター",
+   "akizuki": [
+    {
+     "code": "115141",
+     "note": "",
+     "url": "https://akizukidenshi.com/catalog/g/g115141/"
+    }
+   ],
+   "mpn": "MG1012-06208-50L",
+   "manufacturer": "MERCURY MOTOR",
+   "datasheet": {
+    "url": "https://akizukidenshi.com/goodsaffix/MG1012-06208-50L.pdf",
+    "version": "A (200318) (2026-12-28 に確認)",
+    "sha256": null,
+    "retrieved": "2026-12-28",
+    "kind": "データシート"
+   },
+   "datasheets_more": [],
+   "grade": "A",
+   "grade_reason": "外形・軸・取付ねじの位置は図面の数字どおり。歯車は見た目に合わせた形",
+   "origin": "軸の中心と、前の取付面",
+   "orientation": "軸が +Z",
+   "terminals": "後ろに端子が2つ (±Y)。極性で回る向きが変わる",
+   "simplified": [
+    "歯車の歯の一部、刻印は省略",
+    "モーターの中は詰めた形",
+    "取付ねじ穴は、ねじ山なしの φ1.3"
+   ],
+   "estimated": [
+    "板の厚さと、中の板の位置 (図から採寸)",
+    "歯車の数・径・位置",
+    "後ろの凸と端子の形"
+   ],
+   "cautions": [
+    "歯車は飾り。減速比 50:1 は再現していない",
+    "同じ形で減速比と軸の長さの違う品が多い",
+    "中が詰まっているので、体積から重さは計算できない"
+   ],
+   "poles": null,
+   "variants": null,
+   "motion": "軸 360°",
+   "color_basis": "秋月の商品写真を見て合わせた近似",
+   "shape_source": "データシート",
+   "model_version": "1.14.0",
+   "same_shape_as": null,
+   "files": {
+    "step": [
+     "STEP/mg1012.step"
+    ],
+    "stl": [
+     "STL/mg1012.stl"
+    ],
+    "source": [
+     "ソース/mg1012.asm.txt"
+    ],
+    "image": "画像/mg1012.jpg"
+   },
+   "dimensions": [
+    {
+     "variant": "mg1012",
+     "name": "板の幅",
+     "nominal": 10.0,
+     "tolerance": 0.02,
+     "model": 10.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "板の高さ",
+     "nominal": 12.0,
+     "tolerance": 0.02,
+     "model": 12.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "前の面から後ろまで",
+     "nominal": 24.2,
+     "tolerance": 0.02,
+     "model": 24.2,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "前の面から歯車部の後ろ",
+     "nominal": 9.0,
+     "tolerance": 0.02,
+     "model": 9.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "前の凸の高さ",
+     "nominal": 0.7,
+     "tolerance": 0.02,
+     "model": 0.7,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "モーターの径",
+     "nominal": 12.0,
+     "tolerance": 0.03,
+     "model": 12.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "軸の出",
+     "nominal": 10.0,
+     "tolerance": 0.02,
+     "model": 10.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "Dカットの厚さ",
+     "nominal": 2.5,
+     "tolerance": 0.02,
+     "model": 2.495,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "軸の径",
+     "nominal": 3.0,
+     "tolerance": 0.03,
+     "model": 3.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "Dカットの長さ",
+     "nominal": 9.0,
+     "tolerance": 0.02,
+     "model": 9.0,
+     "basis": "図面"
+    },
+    {
+     "variant": "mg1012",
+     "name": "取付ねじの間隔",
+     "nominal": 9.0,
+     "tolerance": 0.02,
+     "model": 9.0,
+     "basis": "図面"
+    }
+   ],
+   "holes": {
+    "tolerance": "M1.6 のねじ穴。径は下穴の一般的な値",
+    "items": [
+     {
+      "name": "取付ねじ M1.6 1",
+      "d": 1.3,
+      "x": 0,
+      "y": -4.5
+     },
+     {
+      "name": "取付ねじ M1.6 2",
+      "d": 1.3,
+      "x": 0,
+      "y": 4.5
+     }
+    ]
+   },
+   "verification": {
+    "dimensions": "11項目すべて許容内",
+    "interference": "部品どうしの重なりなし",
+    "overlay": "図との重ね合わせはしていない (寸法表の数字で照合)",
+    "measured_on_real_part": false
+   },
+   "to_measure": [
+    "板 10×12",
+    "前の面から後ろまで 24.2",
+    "軸 φ3、D カット 2.5",
+    "軸の出 10",
+    "取付ねじの間隔 9.0"
    ]
   }
  ]

@@ -1,0 +1,10 @@
+partdown 2
+assembly "DCモーター FA-130RA-2270" {
+  use can = part("fa_can.part")
+  use cap = part("fa_cap.part")
+  use term = part("fa_term.part")
+  use shaft = part("fa_shaft.part")
+  joint j1 = fixed(can.o, cap.o, same_way: true)
+  joint j2 = fixed(can.o, term.o, same_way: true)
+  joint turn = revolute(can.o, shaft.o, same_way: true, limit: -180..180 deg, at: 0 deg)
+}

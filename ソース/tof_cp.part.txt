@@ -1,0 +1,14 @@
+partdown 2
+part "ZH コネクターの端子" {
+  material "360 brass"
+  color "#c9ccd0"
+  made by stamp
+  // 1.5 間隔。rough: 形は簡略
+  sketch p0 on xy(3.6) { r = repeat(rect(5.2, 0.5), at: [[-11.6, -3.75], [-11.6, -2.25], [-11.6, -0.75], [-11.6, 0.75], [-11.6, 2.25], [-11.6, 3.75]]) }
+  b0 = extrude(p0, 0.5)
+  sketch p1 on xy(1.6) { r = repeat(rect(1, 0.5), at: [[-7, -3.75], [-7, -2.25], [-7, -0.75], [-7, 0.75], [-7, 2.25], [-7, 3.75]]) }
+  b1 = extrude(p1, 0.3)
+  sketch p2 on xy(1.6) { r = repeat(rect(3.6, 1), at: [[-12, -5.75], [-12, 5.75]]) }
+  b2 = extrude(p2, 1.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,1164 @@
+{
+ "source": "https://github.com/m5stack/M5_Hardware",
+ "commit": "474c5e498428eec6858982a409cc14f008bc7fd8",
+ "retrieved": "2026-12-28",
+ "license": "MIT",
+ "copyright": "Copyright (c) 2021 M5Stack",
+ "changes": "元のSTLには、組んだ状態と、ばらした部品が並んでいる。組んだ状態だけを取り出し、向きと原点を直した。形は変えていない",
+ "added": "3MFと画像には、製品写真に合わせた色と、画面・端子・つまみなどを sin1's studio が足した。足した部品は見た目用で、寸法は目安",
+ "units": "mm",
+ "parts": [
+  {
+   "id": "m5_fire_v27",
+   "title": "M5Stack Fire v2.7",
+   "sku": "K007-V27",
+   "kind": "本体",
+   "size_mm": [
+    54.189998626708984,
+    54.0,
+    28.600000381469727
+   ],
+   "note": "下に付く M5GO の台 (Bottom) を含む",
+   "stl": "M5Stack/STL/m5_fire_v27.stl",
+   "color_3mf": "M5Stack/3MF/m5_fire_v27.3mf",
+   "image": "M5Stack/画像/m5_fire_v27.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K007-V27_Fire_v2.7/Structures/Fire_v2.7.stl",
+   "original_path": "Products/K007-V27_Fire_v2.7/Structures/Fire_v2.7.stl",
+   "original_git_blob": "1791181938963264ad1f5b795270e76ec9c8f8a5"
+  },
+  {
+   "id": "m5_core2_v11",
+   "title": "M5Stack Core2 v1.1",
+   "sku": "K010-V11",
+   "kind": "本体",
+   "size_mm": [
+    54.0,
+    54.0,
+    16.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_core2_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_core2_v11.3mf",
+   "image": "M5Stack/画像/m5_core2_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K010-V11_Core2_v1.1/Structures/Core2_v1.1.stl",
+   "original_path": "Products/K010-V11_Core2_v1.1/Structures/Core2_v1.1.stl",
+   "original_git_blob": "ce417b483b0ce6e1359a3e8687cae75894db6816"
+  },
+  {
+   "id": "m5_core2_v13",
+   "title": "M5Stack Core2 v1.3",
+   "sku": "K010-V13",
+   "kind": "本体",
+   "size_mm": [
+    54.0,
+    54.0,
+    16.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_core2_v13.stl",
+   "color_3mf": "M5Stack/3MF/m5_core2_v13.3mf",
+   "image": "M5Stack/画像/m5_core2_v13.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K010-V13_Core2_v1.3/Structures/Core2_v1.3.stl",
+   "original_path": "Products/K010-V13_Core2_v1.3/Structures/Core2_v1.3.stl",
+   "original_git_blob": "baff97f042fbcbdb1f2a8e10ca8d8aa14eff742e"
+  },
+  {
+   "id": "m5_cores3",
+   "title": "M5Stack CoreS3",
+   "sku": "K128",
+   "kind": "本体",
+   "size_mm": [
+    69.27999877929688,
+    54.0,
+    31.5
+   ],
+   "note": "下に付く DIN レール用の台 (DinBase) を含む",
+   "stl": "M5Stack/STL/m5_cores3.stl",
+   "color_3mf": "M5Stack/3MF/m5_cores3.3mf",
+   "image": "M5Stack/画像/m5_cores3.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K128_CoreS3/Structures/CoreS3.stl",
+   "original_path": "Products/K128_CoreS3/Structures/CoreS3.stl",
+   "original_git_blob": "838a4d9b6328dc9dfe1034c52a66b53d349c615b"
+  },
+  {
+   "id": "m5_cores3_se",
+   "title": "M5Stack CoreS3 SE",
+   "sku": "K128-SE",
+   "kind": "本体",
+   "size_mm": [
+    54.0,
+    54.0,
+    16.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_cores3_se.stl",
+   "color_3mf": "M5Stack/3MF/m5_cores3_se.3mf",
+   "image": "M5Stack/画像/m5_cores3_se.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K128-SE_CoreS3-SE/Structures/CoreS3-SE.stl",
+   "original_path": "Products/K128-SE_CoreS3-SE/Structures/CoreS3-SE.stl",
+   "original_git_blob": "01c025bc4610eba8f1993d37684b723238504848"
+  },
+  {
+   "id": "m5_cores3_lite",
+   "title": "M5Stack CoreS3 Lite",
+   "sku": "K128-Lite",
+   "kind": "本体",
+   "size_mm": [
+    54.0,
+    54.0,
+    16.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_cores3_lite.stl",
+   "color_3mf": "M5Stack/3MF/m5_cores3_lite.3mf",
+   "image": "M5Stack/画像/m5_cores3_lite.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K128-Lite_CoreS3-Lite/Structures/CoreS3-Lite.stl",
+   "original_path": "Products/K128-Lite_CoreS3-Lite/Structures/CoreS3-Lite.stl",
+   "original_git_blob": "01c025bc4610eba8f1993d37684b723238504848"
+  },
+  {
+   "id": "m5_tough",
+   "title": "M5Stack Tough",
+   "sku": "K034",
+   "kind": "本体",
+   "size_mm": [
+    75.93000030517578,
+    58.0,
+    41.900001525878906
+   ],
+   "note": "取付用の耳を含む",
+   "stl": "M5Stack/STL/m5_tough.stl",
+   "color_3mf": "M5Stack/3MF/m5_tough.3mf",
+   "image": "M5Stack/画像/m5_tough.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K034_Tough/Structures/Tough.stl",
+   "original_path": "Products/K034_Tough/Structures/Tough.stl",
+   "original_git_blob": "50561ec738eadbedce609c7f80c8d5d35824ff36"
+  },
+  {
+   "id": "m5_coreink",
+   "title": "M5Stack CoreInk",
+   "sku": "K048",
+   "kind": "本体",
+   "size_mm": [
+    40.0,
+    56.0,
+    16.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_coreink.stl",
+   "color_3mf": "M5Stack/3MF/m5_coreink.3mf",
+   "image": "M5Stack/画像/m5_coreink.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K048_CoreInk/Structures/CoreInk.stl",
+   "original_path": "Products/K048_CoreInk/Structures/CoreInk.stl",
+   "original_git_blob": "0ae79eeb3196b215f9dd167658406540d49537f2"
+  },
+  {
+   "id": "m5_papers3",
+   "title": "M5Stack PaperS3",
+   "sku": "C139",
+   "kind": "本体",
+   "size_mm": [
+    67.69999694824219,
+    127.5,
+    7.699999809265137
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_papers3.stl",
+   "color_3mf": "M5Stack/3MF/m5_papers3.3mf",
+   "image": "M5Stack/画像/m5_papers3.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C139_PaperS3/Structures/PaperS3.stl",
+   "original_path": "Products/C139_PaperS3/Structures/PaperS3.stl",
+   "original_git_blob": "fd96671c0af1b1ab7d8338a8e0d4264729298b3b"
+  },
+  {
+   "id": "m5_tab5",
+   "title": "M5Stack Tab5",
+   "sku": "C145",
+   "kind": "本体",
+   "size_mm": [
+    128.0,
+    80.0,
+    12.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_tab5.stl",
+   "color_3mf": "M5Stack/3MF/m5_tab5.3mf",
+   "image": "M5Stack/画像/m5_tab5.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C145_Tab5/Structures/Tab5.stl",
+   "original_path": "Products/C145_Tab5/Structures/Tab5.stl",
+   "original_git_blob": "4cc142875bffa18c0ad5e2843deb308eac5f987d"
+  },
+  {
+   "id": "m5_stickc_plus",
+   "title": "M5StickC Plus",
+   "sku": "K016-P",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    48.0,
+    13.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stickc_plus.stl",
+   "color_3mf": "M5Stack/3MF/m5_stickc_plus.3mf",
+   "image": "M5Stack/画像/m5_stickc_plus.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K016-P_StickC-Plus/Structures/StickC-Plus.stl",
+   "original_path": "Products/K016-P_StickC-Plus/Structures/StickC-Plus.stl",
+   "original_git_blob": "34ca1eb16724fab265eeb6dc9a004e547ddb408c"
+  },
+  {
+   "id": "m5_stickt2",
+   "title": "M5Stack StickT2",
+   "sku": "K016-T2",
+   "kind": "本体",
+   "size_mm": [
+    30.399999618530273,
+    48.0,
+    23.899999618530273
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stickt2.stl",
+   "color_3mf": "M5Stack/3MF/m5_stickt2.3mf",
+   "image": "M5Stack/画像/m5_stickt2.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K016-T2_StickT2/Structures/StickT2.stl",
+   "original_path": "Products/K016-T2_StickT2/Structures/StickT2.stl",
+   "original_git_blob": "02d628266bc29ab7c59e31ff8456fa1ea5b6c0af"
+  },
+  {
+   "id": "m5_sticks3",
+   "title": "M5Stack StickS3",
+   "sku": "K150",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    48.0,
+    15.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_sticks3.stl",
+   "color_3mf": "M5Stack/3MF/m5_sticks3.3mf",
+   "image": "M5Stack/画像/m5_sticks3.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K150_StickS3/Structures/StickS3.stl",
+   "original_path": "Products/K150_StickS3/Structures/StickS3.stl",
+   "original_git_blob": "5da93e9c27ee78cfc8a3586a8125d2bf2698cfef"
+  },
+  {
+   "id": "m5_atom_lite",
+   "title": "ATOM Lite",
+   "sku": "C008",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    9.510000228881836
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atom_lite.stl",
+   "color_3mf": "M5Stack/3MF/m5_atom_lite.3mf",
+   "image": "M5Stack/画像/m5_atom_lite.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C008_Atom-Lite/Structures/Atom-Lite.stl",
+   "original_path": "Products/C008_Atom-Lite/Structures/Atom-Lite.stl",
+   "original_git_blob": "61a7357a74af5f4e01f8fd30d00ae2cbfd0b2470"
+  },
+  {
+   "id": "m5_atom_matrix_v11",
+   "title": "ATOM Matrix v1.1",
+   "sku": "C008-B-V11",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    13.800000190734863
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atom_matrix_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_atom_matrix_v11.3mf",
+   "image": "M5Stack/画像/m5_atom_matrix_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C008-B-V11_Atom-Matrix_v1.1/Structures/Atom-Matrix_v1.1.stl",
+   "original_path": "Products/C008-B-V11_Atom-Matrix_v1.1/Structures/Atom-Matrix_v1.1.stl",
+   "original_git_blob": "010c5240ec93f29034782b9b94fd5f22e1b8f7fb"
+  },
+  {
+   "id": "m5_atoms3",
+   "title": "AtomS3",
+   "sku": "C123",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    12.899999618530273
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atoms3.stl",
+   "color_3mf": "M5Stack/3MF/m5_atoms3.3mf",
+   "image": "M5Stack/画像/m5_atoms3.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C123_AtomS3/Structures/AtomS3.stl",
+   "original_path": "Products/C123_AtomS3/Structures/AtomS3.stl",
+   "original_git_blob": "1ab203db30109f57494648c1ebe64e7ebb7f1859"
+  },
+  {
+   "id": "m5_atoms3_lite",
+   "title": "AtomS3 Lite",
+   "sku": "C124",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    9.510000228881836
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atoms3_lite.stl",
+   "color_3mf": "M5Stack/3MF/m5_atoms3_lite.3mf",
+   "image": "M5Stack/画像/m5_atoms3_lite.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C124_AtomS3-Lite/Structures/AtomS3-Lite.stl",
+   "original_path": "Products/C124_AtomS3-Lite/Structures/AtomS3-Lite.stl",
+   "original_git_blob": "61a7357a74af5f4e01f8fd30d00ae2cbfd0b2470"
+  },
+  {
+   "id": "m5_atoms3r",
+   "title": "AtomS3R",
+   "sku": "C126",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    12.899999618530273
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atoms3r.stl",
+   "color_3mf": "M5Stack/3MF/m5_atoms3r.3mf",
+   "image": "M5Stack/画像/m5_atoms3r.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C126_AtomS3R/Structures/AtomS3R.stl",
+   "original_path": "Products/C126_AtomS3R/Structures/AtomS3R.stl",
+   "original_git_blob": "1ab203db30109f57494648c1ebe64e7ebb7f1859"
+  },
+  {
+   "id": "m5_atoms3r_cam",
+   "title": "AtomS3R-CAM",
+   "sku": "C126-CAM",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    13.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atoms3r_cam.stl",
+   "color_3mf": "M5Stack/3MF/m5_atoms3r_cam.3mf",
+   "image": "M5Stack/画像/m5_atoms3r_cam.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C126-CAM_AtomS3R-CAM/Structures/AtomS3R-CAM.stl",
+   "original_path": "Products/C126-CAM_AtomS3R-CAM/Structures/AtomS3R-CAM.stl",
+   "original_git_blob": "41a95a5981833c2ba6700773483091785972f262"
+  },
+  {
+   "id": "m5_atoms3r_m12",
+   "title": "AtomS3R-M12",
+   "sku": "C126-M12",
+   "kind": "本体",
+   "size_mm": [
+    26.399999618530273,
+    24.0,
+    22.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atoms3r_m12.stl",
+   "color_3mf": "M5Stack/3MF/m5_atoms3r_m12.3mf",
+   "image": "M5Stack/画像/m5_atoms3r_m12.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C126-M12_AtomS3R-M12/Structures/AtomS3R-M12.stl",
+   "original_path": "Products/C126-M12_AtomS3R-M12/Structures/AtomS3R-M12.stl",
+   "original_git_blob": "139b5cbac32e9a86477f19b0343984f8c47c0e4f"
+  },
+  {
+   "id": "m5_atoms3u",
+   "title": "AtomS3U",
+   "sku": "K125",
+   "kind": "本体",
+   "size_mm": [
+    20.709999084472656,
+    40.31999969482422,
+    10.300000190734863
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atoms3u.stl",
+   "color_3mf": "M5Stack/3MF/m5_atoms3u.3mf",
+   "image": "M5Stack/画像/m5_atoms3u.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K125_AtomS3U/Structures/AtomS3U.stl",
+   "original_path": "Products/K125_AtomS3U/Structures/AtomS3U.stl",
+   "original_git_blob": "ff6cbad56a166cc9fcd6bb479f6afbf3e6322c58"
+  },
+  {
+   "id": "m5_atom_voices3r",
+   "title": "Atom VoiceS3R",
+   "sku": "C126-ECHO",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    24.0,
+    16.799999237060547
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atom_voices3r.stl",
+   "color_3mf": "M5Stack/3MF/m5_atom_voices3r.3mf",
+   "image": "M5Stack/画像/m5_atom_voices3r.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C126-ECHO_Atom_VoiceS3R/Structures/Atom_VoiceS3R.stl",
+   "original_path": "Products/C126-ECHO_Atom_VoiceS3R/Structures/Atom_VoiceS3R.stl",
+   "original_git_blob": "e3456fc357a7f59bed988b3220b3266c72bb42f1"
+  },
+  {
+   "id": "m5_nanoc6",
+   "title": "M5NanoC6",
+   "sku": "C125",
+   "kind": "本体",
+   "size_mm": [
+    23.469999313354492,
+    12.0,
+    9.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_nanoc6.stl",
+   "color_3mf": "M5Stack/3MF/m5_nanoc6.3mf",
+   "image": "M5Stack/画像/m5_nanoc6.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C125_NanoC6/Structures/NanoC6.stl",
+   "original_path": "Products/C125_NanoC6/Structures/NanoC6.stl",
+   "original_git_blob": "ca4e8e1d87ad5b75ba579f0cd12c7e3d10da32c9"
+  },
+  {
+   "id": "m5_stamp_pico",
+   "title": "M5Stamp Pico",
+   "sku": "C050-B",
+   "kind": "本体",
+   "size_mm": [
+    18.0,
+    24.030000686645508,
+    4.400000095367432
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stamp_pico.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamp_pico.3mf",
+   "image": "M5Stack/画像/m5_stamp_pico.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C050-B_Stamp-Pico/Structures/Stamp-Pico.stl",
+   "original_path": "Products/C050-B_Stamp-Pico/Structures/Stamp-Pico.stl",
+   "original_git_blob": "80b4bd5ad70491fdf4f5e2e978783bf88c605b85"
+  },
+  {
+   "id": "m5_stamp_c3",
+   "title": "M5Stamp C3",
+   "sku": "C056-B",
+   "kind": "本体",
+   "size_mm": [
+    20.0,
+    34.0,
+    4.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stamp_c3.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamp_c3.3mf",
+   "image": "M5Stack/画像/m5_stamp_c3.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C056-B_Stamp-C3/Structures/Stamp-C3.stl",
+   "original_path": "Products/C056-B_Stamp-C3/Structures/Stamp-C3.stl",
+   "original_git_blob": "6a5c01d78c9046e78e7897d419341d4744860edf"
+  },
+  {
+   "id": "m5_stamp_c3u",
+   "title": "M5Stamp C3U",
+   "sku": "C122-B",
+   "kind": "本体",
+   "size_mm": [
+    20.0,
+    34.0,
+    4.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stamp_c3u.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamp_c3u.3mf",
+   "image": "M5Stack/画像/m5_stamp_c3u.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C122-B_Stamp-C3U/Structures/Stamp-C3U.stl",
+   "original_path": "Products/C122-B_Stamp-C3U/Structures/Stamp-C3U.stl",
+   "original_git_blob": "6a5c01d78c9046e78e7897d419341d4744860edf"
+  },
+  {
+   "id": "m5_stamp_s3",
+   "title": "M5Stamp S3",
+   "sku": "S007",
+   "kind": "本体",
+   "size_mm": [
+    18.0,
+    24.0,
+    4.699999809265137
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stamp_s3.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamp_s3.3mf",
+   "image": "M5Stack/画像/m5_stamp_s3.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/S007_Stamp-S3/Structures/Stamp-S3.stl",
+   "original_path": "Products/S007_Stamp-S3/Structures/Stamp-S3.stl",
+   "original_git_blob": "3f82f659a0699a353660c4fa9f5f6fc20c518023"
+  },
+  {
+   "id": "m5_stamp_s3a",
+   "title": "M5Stamp S3A",
+   "sku": "S007-V033",
+   "kind": "本体",
+   "size_mm": [
+    18.0,
+    24.0,
+    4.699999809265137
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stamp_s3a.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamp_s3a.3mf",
+   "image": "M5Stack/画像/m5_stamp_s3a.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/S007-V033_Stamp-S3A/Structures/Stamp-S3A.stl",
+   "original_path": "Products/S007-V033_Stamp-S3A/Structures/Stamp-S3A.stl",
+   "original_git_blob": "3f82f659a0699a353660c4fa9f5f6fc20c518023"
+  },
+  {
+   "id": "m5_stamp_s3bat",
+   "title": "Stamp-S3Bat",
+   "sku": "S015",
+   "kind": "本体",
+   "size_mm": [
+    17.760000228881836,
+    29.6200008392334,
+    5.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stamp_s3bat.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamp_s3bat.3mf",
+   "image": "M5Stack/画像/m5_stamp_s3bat.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/S015_Stamp-S3Bat/Structures/Stamp-S3Bat.stl",
+   "original_path": "Products/S015_Stamp-S3Bat/Structures/Stamp-S3Bat.stl",
+   "original_git_blob": "b52f7f645bac1f8c64040c3a59d6b7842b666eee"
+  },
+  {
+   "id": "m5_capsule_v11",
+   "title": "M5Capsule v1.1",
+   "sku": "K129-V11",
+   "kind": "本体",
+   "size_mm": [
+    24.0,
+    40.0,
+    16.200000762939453
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_capsule_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_capsule_v11.3mf",
+   "image": "M5Stack/画像/m5_capsule_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K129-V11_Capsule_v1.1/Structures/Capsule_v1.1.stl",
+   "original_path": "Products/K129-V11_Capsule_v1.1/Structures/Capsule_v1.1.stl",
+   "original_git_blob": "ec737b4cfa09d9537bc694b79c051b9c6e21ea50"
+  },
+  {
+   "id": "m5_dial_v11",
+   "title": "M5Dial v1.1",
+   "sku": "K130-V11",
+   "kind": "本体",
+   "size_mm": [
+    50.81999969482422,
+    50.81999969482422,
+    30.31999969482422
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_dial_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_dial_v11.3mf",
+   "image": "M5Stack/画像/m5_dial_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K130-V11_Dial_v1.1/Structures/Dial_v1.1.stl",
+   "original_path": "Products/K130-V11_Dial_v1.1/Structures/Dial_v1.1.stl",
+   "original_git_blob": "31459b686c483817a31ceb237811b7dae2c29422"
+  },
+  {
+   "id": "m5_dinmeter_v11",
+   "title": "M5DinMeter v1.1",
+   "sku": "K134-V11",
+   "kind": "本体",
+   "size_mm": [
+    38.5,
+    53.0,
+    31.399999618530273
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_dinmeter_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_dinmeter_v11.3mf",
+   "image": "M5Stack/画像/m5_dinmeter_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K134-V11_DinMeter_v1.1/Structures/DinMeter_v1.1.stl",
+   "original_path": "Products/K134-V11_DinMeter_v1.1/Structures/DinMeter_v1.1.stl",
+   "original_git_blob": "0928d71c3e47902883148cea680f3be910585c85"
+  },
+  {
+   "id": "m5_cardputer_v11",
+   "title": "M5Cardputer v1.1",
+   "sku": "K132-V11",
+   "kind": "本体",
+   "size_mm": [
+    84.0,
+    54.0,
+    19.68000030517578
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_cardputer_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_cardputer_v11.3mf",
+   "image": "M5Stack/画像/m5_cardputer_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl",
+   "original_path": "Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl",
+   "original_git_blob": "2f9f89ae9fa3637bd5c59ea2de43b3b26e70a423"
+  },
+  {
+   "id": "m5_cardputer_adv",
+   "title": "M5Cardputer Adv",
+   "sku": "K132-Adv",
+   "kind": "本体",
+   "size_mm": [
+    84.06999969482422,
+    54.0,
+    19.68000030517578
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_cardputer_adv.stl",
+   "color_3mf": "M5Stack/3MF/m5_cardputer_adv.3mf",
+   "image": "M5Stack/画像/m5_cardputer_adv.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K132-Adv_Cardputer-Adv/Structures/Cardputer-Adv.stl",
+   "original_path": "Products/K132-Adv_Cardputer-Adv/Structures/Cardputer-Adv.stl",
+   "original_git_blob": "a0c3f6964b471dceefee917edcbd194f52c80833"
+  },
+  {
+   "id": "m5_stopwatch",
+   "title": "M5Stack StopWatch",
+   "sku": "C152",
+   "kind": "本体",
+   "size_mm": [
+    51.95000076293945,
+    51.95000076293945,
+    15.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_stopwatch.stl",
+   "color_3mf": "M5Stack/3MF/m5_stopwatch.3mf",
+   "image": "M5Stack/画像/m5_stopwatch.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/C152_StopWatch/Structures/StopWatch.stl",
+   "original_path": "Products/C152_StopWatch/Structures/StopWatch.stl",
+   "original_git_blob": "e4ff3f7febe0116d817950ee3effbeba5005dd00"
+  },
+  {
+   "id": "m5_vameter",
+   "title": "M5Stack VAMeter",
+   "sku": "K136",
+   "kind": "本体",
+   "size_mm": [
+    48.0,
+    51.40999984741211,
+    40.5
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_vameter.stl",
+   "color_3mf": "M5Stack/3MF/m5_vameter.3mf",
+   "image": "M5Stack/画像/m5_vameter.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K136_VAMeter/Structures/VAMeter.stl",
+   "original_path": "Products/K136_VAMeter/Structures/VAMeter.stl",
+   "original_git_blob": "9f63efbea87827d09a84897a4bb8fc9b2d005dc5"
+  },
+  {
+   "id": "m5_stamplc",
+   "title": "M5Stack StamPLC",
+   "sku": "K141",
+   "kind": "本体",
+   "size_mm": [
+    72.0,
+    80.0,
+    33.400001525878906
+   ],
+   "note": "DIN レール用のつめを含む",
+   "stl": "M5Stack/STL/m5_stamplc.stl",
+   "color_3mf": "M5Stack/3MF/m5_stamplc.3mf",
+   "image": "M5Stack/画像/m5_stamplc.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/K141_StamPLC/Structures/StamPLC.stl",
+   "original_path": "Products/K141_StamPLC/Structures/StamPLC.stl",
+   "original_git_blob": "9d94e2cca317df4e5bc4d453066403a87f40dd0d"
+  },
+  {
+   "id": "m5_atomic_battery_base",
+   "title": "Atomic Battery Base",
+   "sku": "A151",
+   "kind": "ベース",
+   "size_mm": [
+    24.0,
+    24.0,
+    18.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atomic_battery_base.stl",
+   "color_3mf": "M5Stack/3MF/m5_atomic_battery_base.3mf",
+   "image": "M5Stack/画像/m5_atomic_battery_base.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/A151_Atomic_Battery_Base/Structures/Atomic_Battery_Base.stl",
+   "original_path": "Products/A151_Atomic_Battery_Base/Structures/Atomic_Battery_Base.stl",
+   "original_git_blob": "c327739e30e0c4cbd3f2500b695dd7da3dafe183"
+  },
+  {
+   "id": "m5_atomic_voice_base",
+   "title": "Atomic Voice Base",
+   "sku": "A149",
+   "kind": "ベース",
+   "size_mm": [
+    24.0,
+    24.0,
+    10.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_atomic_voice_base.stl",
+   "color_3mf": "M5Stack/3MF/m5_atomic_voice_base.3mf",
+   "image": "M5Stack/画像/m5_atomic_voice_base.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/A149_Atomic_Voice_Base/Structures/Atomic_Voice_Base.stl",
+   "original_path": "Products/A149_Atomic_Voice_Base/Structures/Atomic_Voice_Base.stl",
+   "original_git_blob": "8ccede00982ddba87cef2ee09734de2f43738160"
+  },
+  {
+   "id": "m5_unit_env_iii",
+   "title": "Unit ENV-III (温湿度・気圧)",
+   "sku": "U001-C",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_env_iii.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_env_iii.3mf",
+   "image": "M5Stack/画像/m5_unit_env_iii.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U001-C_Unit_ENV-III/Structures/Unit_ENV-III.stl",
+   "original_path": "Products/U001-C_Unit_ENV-III/Structures/Unit_ENV-III.stl",
+   "original_git_blob": "0dbaad62c8d3f327f6dbbef455acdbc2963275eb"
+  },
+  {
+   "id": "m5_unit_pir",
+   "title": "Unit PIR (人感センサー)",
+   "sku": "U004",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_pir.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_pir.3mf",
+   "image": "M5Stack/画像/m5_unit_pir.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U004_Unit_PIR/Structures/Unit_PIR.stl",
+   "original_path": "Products/U004_Unit_PIR/Structures/Unit_PIR.stl",
+   "original_git_blob": "92670c66ace1c3cfb1187152ae855fd5944e12aa"
+  },
+  {
+   "id": "m5_unit_tof",
+   "title": "Unit ToF (測距)",
+   "sku": "U010",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_tof.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_tof.3mf",
+   "image": "M5Stack/画像/m5_unit_tof.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U010_Unit_ToF/Structures/Unit_ToF.stl",
+   "original_path": "Products/U010_Unit_ToF/Structures/Unit_ToF.stl",
+   "original_git_blob": "d38d50efc5a293443c8958e7f431a85879774aee"
+  },
+  {
+   "id": "m5_unit_tof4m",
+   "title": "Unit ToF4M (測距)",
+   "sku": "U172",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_tof4m.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_tof4m.3mf",
+   "image": "M5Stack/画像/m5_unit_tof4m.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U172_Unit_ToF4M/Structures/Unit_ToF4M.stl",
+   "original_path": "Products/U172_Unit_ToF4M/Structures/Unit_ToF4M.stl",
+   "original_git_blob": "e0847551ad8f3b2f9bc662a08e2b67ebfc2dc81a"
+  },
+  {
+   "id": "m5_unit_ultrasonic_i2c",
+   "title": "Unit Ultrasonic-I2C (超音波測距)",
+   "sku": "U098-B1",
+   "kind": "ユニット",
+   "size_mm": [
+    24.030000686645508,
+    56.029998779296875,
+    9.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_ultrasonic_i2c.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_ultrasonic_i2c.3mf",
+   "image": "M5Stack/画像/m5_unit_ultrasonic_i2c.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U098-B1_Unit_Ultrasonic-I2C/Structures/Unit_Ultrasonic-I2C.stl",
+   "original_path": "Products/U098-B1_Unit_Ultrasonic-I2C/Structures/Unit_Ultrasonic-I2C.stl",
+   "original_git_blob": "23a2558de1ee46ddee2c2a8f82df60907934c158"
+  },
+  {
+   "id": "m5_unit_mini_imu",
+   "title": "Unit Mini IMU (6軸)",
+   "sku": "U095",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    24.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_mini_imu.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_mini_imu.3mf",
+   "image": "M5Stack/画像/m5_unit_mini_imu.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U095_Unit_Mini_IMU/Structures/Unit_Mini_IMU.stl",
+   "original_path": "Products/U095_Unit_Mini_IMU/Structures/Unit_Mini_IMU.stl",
+   "original_git_blob": "2dbedc50fbf88e556b0d15171d316f0b220029d2"
+  },
+  {
+   "id": "m5_unit_co2l",
+   "title": "Unit CO2L (CO2・温湿度)",
+   "sku": "U104",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    48.0,
+    16.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_co2l.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_co2l.3mf",
+   "image": "M5Stack/画像/m5_unit_co2l.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U104_Unit_CO2L/Structures/Unit_CO2L.stl",
+   "original_path": "Products/U104_Unit_CO2L/Structures/Unit_CO2L.stl",
+   "original_git_blob": "7c2829ed80aed79770d05479ad6519f04d346b8e"
+  },
+  {
+   "id": "m5_unit_color",
+   "title": "Unit Color (色センサー)",
+   "sku": "U009",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_color.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_color.3mf",
+   "image": "M5Stack/画像/m5_unit_color.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U009_Unit_Color/Structures/Unit_Color.stl",
+   "original_path": "Products/U009_Unit_Color/Structures/Unit_Color.stl",
+   "original_git_blob": "6497db85de6bc1d918147dfa37bce6dbbe6f09a8"
+  },
+  {
+   "id": "m5_unit_light",
+   "title": "Unit Light (明るさ)",
+   "sku": "U021",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_light.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_light.3mf",
+   "image": "M5Stack/画像/m5_unit_light.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U021_Unit_Light/Structures/Unit_Light.stl",
+   "original_path": "Products/U021_Unit_Light/Structures/Unit_Light.stl",
+   "original_git_blob": "f1dc9670e78e7db4fd6a091b5dd2038c251842ae"
+  },
+  {
+   "id": "m5_unit_angle",
+   "title": "Unit Angle (ボリューム)",
+   "sku": "U005",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_angle.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_angle.3mf",
+   "image": "M5Stack/画像/m5_unit_angle.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U005_Unit_Angle/Structures/Unit_Angle.stl",
+   "original_path": "Products/U005_Unit_Angle/Structures/Unit_Angle.stl",
+   "original_git_blob": "891e985ed1a84c290a65932a8c929453aeead5aa"
+  },
+  {
+   "id": "m5_unit_button",
+   "title": "Unit Button",
+   "sku": "U027",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_button.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_button.3mf",
+   "image": "M5Stack/画像/m5_unit_button.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U027_Unit_Button/Structures/Unit_Button.stl",
+   "original_path": "Products/U027_Unit_Button/Structures/Unit_Button.stl",
+   "original_git_blob": "51bc10515715fbfc9a65321e124a2bbfaa9d388d"
+  },
+  {
+   "id": "m5_unit_dual_button",
+   "title": "Unit Dual Button",
+   "sku": "U025",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    48.0,
+    12.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_dual_button.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_dual_button.3mf",
+   "image": "M5Stack/画像/m5_unit_dual_button.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U025_Unit_Dual_Button/Structures/Unit_Dual_Button.stl",
+   "original_path": "Products/U025_Unit_Dual_Button/Structures/Unit_Dual_Button.stl",
+   "original_git_blob": "3cd80ce4cf1845feb82de0a568b54c810fececc8"
+  },
+  {
+   "id": "m5_unit_key",
+   "title": "Unit Key",
+   "sku": "U144",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    40.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_key.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_key.3mf",
+   "image": "M5Stack/画像/m5_unit_key.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U144_Unit_Key/Structures/Unit_Key.stl",
+   "original_path": "Products/U144_Unit_Key/Structures/Unit_Key.stl",
+   "original_git_blob": "20c728a339792e647488979492e278be33dc9bff"
+  },
+  {
+   "id": "m5_unit_encoder",
+   "title": "Unit Encoder",
+   "sku": "U135",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    12.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_encoder.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_encoder.3mf",
+   "image": "M5Stack/画像/m5_unit_encoder.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U135_Unit_Encoder/Structures/Unit_Encoder.stl",
+   "original_path": "Products/U135_Unit_Encoder/Structures/Unit_Encoder.stl",
+   "original_git_blob": "80fe76b08428fd63646417f1c3ad7630c91adf49"
+  },
+  {
+   "id": "m5_unit_joystick2",
+   "title": "Unit Joystick2",
+   "sku": "U024-V2",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    40.0,
+    23.8799991607666
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_joystick2.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_joystick2.3mf",
+   "image": "M5Stack/画像/m5_unit_joystick2.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U024-V2_Unit_Joystick2/Structures/Unit_Joystick2.stl",
+   "original_path": "Products/U024-V2_Unit_Joystick2/Structures/Unit_Joystick2.stl",
+   "original_git_blob": "429ac18dcc4e6f4a41e1ed6ad55a51562b872804"
+  },
+  {
+   "id": "m5_unit_relay",
+   "title": "Unit Relay",
+   "sku": "U023",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    48.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_relay.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_relay.3mf",
+   "image": "M5Stack/画像/m5_unit_relay.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U023_Unit_Relay/Structures/Unit_Relay.stl",
+   "original_path": "Products/U023_Unit_Relay/Structures/Unit_Relay.stl",
+   "original_git_blob": "1d150812085808c3ad6d3b3f3f1c8904e07007c8"
+  },
+  {
+   "id": "m5_unit_buzzer",
+   "title": "Unit Buzzer",
+   "sku": "U132",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    24.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_buzzer.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_buzzer.3mf",
+   "image": "M5Stack/画像/m5_unit_buzzer.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U132_Unit_Buzzer/Structures/Unit_Buzzer.stl",
+   "original_path": "Products/U132_Unit_Buzzer/Structures/Unit_Buzzer.stl",
+   "original_git_blob": "a37b3ac3ff1013593bfcbf7839d8f55e4edf1fe0"
+  },
+  {
+   "id": "m5_unit_oled",
+   "title": "Unit OLED",
+   "sku": "U119",
+   "kind": "ユニット",
+   "size_mm": [
+    24.010000228881836,
+    56.0099983215332,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_oled.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_oled.3mf",
+   "image": "M5Stack/画像/m5_unit_oled.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U119_Unit_OLED/Structures/Unit_OLED.stl",
+   "original_path": "Products/U119_Unit_OLED/Structures/Unit_OLED.stl",
+   "original_git_blob": "2bda7a98d6fb9e335bb13f633b6312fb50cd5bc1"
+  },
+  {
+   "id": "m5_unit_lcd",
+   "title": "Unit LCD",
+   "sku": "U120",
+   "kind": "ユニット",
+   "size_mm": [
+    24.030000686645508,
+    48.02000045776367,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_lcd.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_lcd.3mf",
+   "image": "M5Stack/画像/m5_unit_lcd.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U120_Unit_LCD/Structures/Unit_LCD.stl",
+   "original_path": "Products/U120_Unit_LCD/Structures/Unit_LCD.stl",
+   "original_git_blob": "8fc349139eb922bc7385c4a15f21a15d202597b3"
+  },
+  {
+   "id": "m5_unit_fan",
+   "title": "Unit Fan",
+   "sku": "U063",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    12.199999809265137
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_fan.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_fan.3mf",
+   "image": "M5Stack/画像/m5_unit_fan.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U063_Unit_Fan/Structures/Unit_Fan.stl",
+   "original_path": "Products/U063_Unit_Fan/Structures/Unit_Fan.stl",
+   "original_git_blob": "6135c2c1b1a0b0b002703b8106a3244e5cdf4eaf"
+  },
+  {
+   "id": "m5_unit_8servos",
+   "title": "Unit 8Servos",
+   "sku": "U165",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    55.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_8servos.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_8servos.3mf",
+   "image": "M5Stack/画像/m5_unit_8servos.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U165_Unit_8Servos/Structures/Unit_8Servos.stl",
+   "original_path": "Products/U165_Unit_8Servos/Structures/Unit_8Servos.stl",
+   "original_git_blob": "75f623c91c55731e74258473814725898a1039bf"
+  },
+  {
+   "id": "m5_unit_hbridge_v11",
+   "title": "Unit HBridge v1.1",
+   "sku": "U160-V11",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    56.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_hbridge_v11.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_hbridge_v11.3mf",
+   "image": "M5Stack/画像/m5_unit_hbridge_v11.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U160-V11_Unit_HBridge_v1.1/Structures/Unit_HBridge_v1.1.stl",
+   "original_path": "Products/U160-V11_Unit_HBridge_v1.1/Structures/Unit_HBridge_v1.1.stl",
+   "original_git_blob": "653b0c9a5ea8565089f589aa1a377fe80cab0e5f"
+  },
+  {
+   "id": "m5_unit_roller485_lite",
+   "title": "Unit Roller485 Lite",
+   "sku": "U182-Lite",
+   "kind": "ユニット",
+   "size_mm": [
+    40.02000045776367,
+    40.0,
+    15.199999809265137
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_roller485_lite.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_roller485_lite.3mf",
+   "image": "M5Stack/画像/m5_unit_roller485_lite.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U182-Lite_Unit_Roller485-Lite/Structures/Unit_Roller485-Lite.stl",
+   "original_path": "Products/U182-Lite_Unit_Roller485-Lite/Structures/Unit_Roller485-Lite.stl",
+   "original_git_blob": "6484387244c7ec1418910a03f286d4c4c26bed2a"
+  },
+  {
+   "id": "m5_unit_hub",
+   "title": "Unit Hub",
+   "sku": "U006",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    32.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_hub.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_hub.3mf",
+   "image": "M5Stack/画像/m5_unit_hub.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U006_Unit_Hub/Structures/Unit_Hub.stl",
+   "original_path": "Products/U006_Unit_Hub/Structures/Unit_Hub.stl",
+   "original_git_blob": "30386d3830df45088f4c5f879e4ccb0db15c6e53"
+  },
+  {
+   "id": "m5_unit_pahub_v21",
+   "title": "Unit PaHub v2.1",
+   "sku": "U040-B-V21",
+   "kind": "ユニット",
+   "size_mm": [
+    24.0,
+    48.0,
+    8.0
+   ],
+   "note": "",
+   "stl": "M5Stack/STL/m5_unit_pahub_v21.stl",
+   "color_3mf": "M5Stack/3MF/m5_unit_pahub_v21.3mf",
+   "image": "M5Stack/画像/m5_unit_pahub_v21.jpg",
+   "original": "https://github.com/m5stack/M5_Hardware/blob/474c5e498428eec6858982a409cc14f008bc7fd8/Products/U040-B-V21_Unit_PaHub_v2.1/Structures/Unit_PaHub_v2.1.stl",
+   "original_path": "Products/U040-B-V21_Unit_PaHub_v2.1/Structures/Unit_PaHub_v2.1.stl",
+   "original_git_blob": "6207e09668335761cb1f265daa8349f20c6f69d1"
+  }
+ ]
+}

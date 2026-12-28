@@ -3,3 +3,6 @@ Copyright (c) 2026 sin1's studio
 
 This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exception: the M5Stack/ folder is taken from https://github.com/m5stack/M5_Hardware and is licensed under
+the MIT License, Copyright (c) 2021 M5Stack. See M5Stack/LICENSE.

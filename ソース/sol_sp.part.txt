@@ -1,0 +1,18 @@
+partdown 2
+part "戻しばね" {
+  material "SPCC" (density: 0.00785 g/mm3)
+  color "#d8d9da"
+  made by wind
+  // rough: らせんを、重ねた輪で代用
+  sketch c0_plan on xy(20.05) { s = circle(d: 4.9, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  c0 = extrude(c0_plan, 0.3)
+  sketch c1_plan on xy(20.55) { s = circle(d: 4.9, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  c1 = extrude(c1_plan, 0.3)
+  sketch c2_plan on xy(21.05) { s = circle(d: 4.9, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  c2 = extrude(c2_plan, 0.3)
+  sketch c3_plan on xy(21.55) { s = circle(d: 4.9, center: [0, 0]) - circle(d: 4.1, center: [0, 0]) }
+  c3 = extrude(c3_plan, 0.3)
+  sketch u_plan on xy(20) { s = (circle(d: 4.9, center: [0, 0]) - circle(d: 4.1, center: [0, 0])) & rect(0.8, 0.5, center: [2.2, 0]) }
+  u = extrude(u_plan, 2.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

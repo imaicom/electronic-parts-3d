@@ -1,0 +1,10 @@
+partdown 2
+part "金属の部品と足" {
+  material "Tin" (density: 0.0073 g/mm3)
+  color "#c9ccd0"
+  made by plate
+  // rough: 位置は図からの採寸。センサーは VL53L0X の 4.4×2.4×1.0
+  sketch p0 on xy(1.6) { r = repeat(rect(0.78, 0.45), at: [[-6.09, 1.38], [-6.09, -0.08], [-6.09, -1.54]]) + repeat(rect(0.8, 0.45), at: [[-3.46, 1.38], [-3.46, -0.08], [-3.46, -1.54]]) }
+  b0 = extrude(p0, 0.25)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

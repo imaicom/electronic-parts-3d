@@ -1,0 +1,15 @@
+partdown 2
+part "アルミの梁" {
+  material "6061 aluminum"
+  color "#c9ccd0"
+  made by cnc_mill
+  // 原点は梁の中心、下の面。45×9.0×6、ねじ穴 4×M3 が 7.4・22・7.4 の間隔、くり抜きの円の中心の間 7 (図面。幅は新しい方の 9.0)
+  // rough: ねじ穴は下穴の φ2.5、くり抜きの円 φ4.9 と首 3.2 は図からの採寸
+  sketch b_plan on xy(0) { s = rect(45, 9, center: [0, 0]) }
+  b = extrude(b_plan, 6)
+  sketch m3_plan on xy(6) { s = repeat(circle(d: 2.5), at: [[-11, 0], [-18.4, 0], [11, 0], [18.4, 0]]) }
+  m3 = cut(m3_plan, depth: 6)
+  sketch hole_plan on xz(4.5) { s = circle(d: 4.9, center: [-3.5, 3]) + circle(d: 4.9, center: [3.5, 3]) + rect(5, 3.2, center: [0, 3]) }
+  hole = cut(hole_plan, depth: 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -41,3 +41,9 @@ button,input,select{font:inherit;color:inherit}img{display:block;max-width:100%;
 .rel{padding:26px 0 60px}
 @media(max-width:900px){.n{flex-wrap:wrap;gap:0 14px}.n strong,.n button{white-space:nowrap}.nt{font-size:13px}.wrap{padding:0 16px}.top{padding-top:22px;padding-bottom:12px}.body{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:12px}.cats{position:static;flex-direction:row;overflow-x:auto;margin:0 -16px;padding:2px 16px 8px}.cats button{flex:none;background:#fff;border:1px solid var(--line)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.lb{padding:8px 9px 10px}.lb b{font-size:14px}.find select{flex:1 1 0;min-width:0;height:44px;font-size:14px}.q{flex:1 1 100%;height:48px;font-size:16px}.part,.more{grid-template-columns:minmax(0,1fr);gap:22px}}
 @media(max-width:600px){.top .br{display:none}}
+.log{margin-top:10px;font-size:14px;color:var(--sub)}
+.log summary{cursor:pointer;width:fit-content;padding:4px 0}
+.log ul{list-style:none;margin:4px 0 0;padding:0}
+.log li{padding:3px 0;display:flex;gap:1em}
+.log time{flex:none;font-variant-numeric:tabular-nums}
+.log p{margin:6px 0 0;font-size:14px}

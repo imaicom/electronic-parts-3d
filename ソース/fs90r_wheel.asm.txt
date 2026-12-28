@@ -1,0 +1,6 @@
+partdown 2
+assembly "タイヤ FS90R-W (φ60)" {
+  use rim = part("whl_rim.part")
+  use tire = part("whl_tire.part")
+  joint j1 = fixed(rim.o, tire.o, same_way: true)
+}

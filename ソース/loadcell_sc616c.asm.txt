@@ -1,0 +1,14 @@
+partdown 2
+assembly "ロードセル SC616C 500g" {
+  use bar = part("lc6_bar.part")
+  use coat = part("lc6_coat.part")
+  use wr = part("lc6_wr.part")
+  use ww = part("lc6_ww.part")
+  use wg = part("lc6_wg.part")
+  use wb = part("lc6_wb.part")
+  joint j1 = fixed(bar.o, coat.o, same_way: true)
+  joint j2 = fixed(bar.o, wr.o, same_way: true)
+  joint j3 = fixed(bar.o, ww.o, same_way: true)
+  joint j4 = fixed(bar.o, wg.o, same_way: true)
+  joint j5 = fixed(bar.o, wb.o, same_way: true)
+}
